@@ -507,15 +507,16 @@
 
 
 
+
 /* ==========================================
    C.G. OKAFOR CO.
-   WHAT WE DO — EDITORIAL REDESIGN
-   Image-led | Overlapping text panels
+   WHAT WE DO — EDITORIAL DESIGN
+   Larger cards | Improved readability
    ========================================== */
 
 .what-we-do-section {
   position: relative;
-  padding: 95px 6% 110px;
+  padding: 100px 6% 115px;
   background: #F5F8F5;
   color: #074540;
   font-family: 'Comfortaa', sans-serif;
@@ -523,7 +524,7 @@
 }
 
 .what-we-do-container {
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
 }
 
@@ -532,34 +533,32 @@
    ========================================== */
 
 .what-we-do-heading {
-  position: relative;
-  max-width: 850px;
+  max-width: 900px;
   margin: 0 auto 100px 0;
-  padding: 0;
 }
 
 .what-we-do-heading .eyebrow {
   color: #01998E;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 3px;
+  letter-spacing: 2.5px;
   margin: 0 0 24px;
 }
 
 .what-we-do-heading h2 {
-  max-width: 780px;
+  max-width: 850px;
   color: #074540;
-  font-size: clamp(34px, 4.5vw, 55px);
-  line-height: 1.35;
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.3;
   letter-spacing: -1.8px;
-  margin: 0 0 25px;
+  margin: 0 0 28px;
 }
 
 .what-we-do-heading > p:last-child {
-  max-width: 690px;
-  color: #657A74;
-  font-size: 12px;
-  line-height: 2.2;
+  max-width: 780px;
+  color: #435F57;
+  font-size: 15px;
+  line-height: 2;
   margin: 0;
 }
 
@@ -569,37 +568,36 @@
 
 .subsection-heading {
   position: relative;
-  margin-bottom: 42px;
+  margin-bottom: 45px;
 }
 
 .subsection-heading .eyebrow {
   color: #01998E !important;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 3px;
-  margin: 0 0 15px;
+  letter-spacing: 2.5px;
+  margin: 0 0 16px;
 }
 
 .subsection-heading h3 {
-  max-width: 650px;
+  max-width: 750px;
   color: #074540;
-  font-size: clamp(28px, 3.5vw, 42px);
-  line-height: 1.35;
+  font-size: clamp(30px, 3.5vw, 44px);
+  line-height: 1.3;
   letter-spacing: -1px;
-  margin: 0 0 15px;
+  margin: 0 0 18px;
 }
 
 .subsection-heading > p:last-child {
-  max-width: 650px;
-  color: #71847E;
-  font-size: 11px;
-  line-height: 2;
+  max-width: 750px;
+  color: #526C63;
+  font-size: 14px;
+  line-height: 1.9;
   margin: 0;
 }
 
 /* ==========================================
    PRODUCTS
-   IMAGE-LED OVERLAPPING TEXT CARDS
    ========================================== */
 
 .what-we-supply {
@@ -610,19 +608,19 @@
 .products-track {
   display: flex;
   align-items: stretch;
-  gap: 27px;
+  gap: 32px;
   overflow-x: auto;
   overflow-y: visible;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
-  padding: 10px 5px 35px;
+  padding: 12px 5px 40px;
   scrollbar-width: thin;
   scrollbar-color: #01998E #DFEAE5;
   -webkit-overflow-scrolling: touch;
 }
 
 .products-track::-webkit-scrollbar {
-  height: 4px;
+  height: 5px;
 }
 
 .products-track::-webkit-scrollbar-track {
@@ -638,7 +636,7 @@
 
 .product-card {
   position: relative;
-  flex: 0 0 290px;
+  flex: 0 0 340px;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -662,12 +660,12 @@
   position: relative;
   display: block;
   width: 100%;
-  height: 265px;
+  height: 290px;
   overflow: hidden;
   background-color: #DDEAE4;
   background-position: center;
   background-size: cover;
-  border-radius: 3px;
+  border-radius: 4px;
   text-decoration: none;
 }
 
@@ -697,8 +695,7 @@
   background-image: url('business-foods.jpg');
 }
 
-/* REMOVE PRODUCT SVGs.
-   SERVICES KEEP THEIR SVGs. */
+/* PRODUCT SVGs REMAIN HIDDEN */
 
 .product-image svg {
   display: none !important;
@@ -710,34 +707,34 @@
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(7,69,64,.02) 45%,
-    rgba(7,69,64,.28) 100%
+    rgba(7,69,64,.02) 40%,
+    rgba(7,69,64,.30) 100%
   );
   pointer-events: none;
 }
 
-/* OVERLAPPING TEXT PANEL */
+/* OVERLAPPING TEXT PANELS */
 
 .product-card-body {
   position: relative;
   z-index: 2;
-  width: 87%;
-  min-height: 170px;
-  margin-top: -58px;
+  width: 89%;
+  min-height: 205px;
+  margin-top: -62px;
   margin-right: 0;
-  padding: 24px 22px 22px;
+  padding: 27px 25px 24px;
   display: flex;
   flex-direction: column;
   align-self: flex-end;
   background: #FFFFFF;
-  border: 1px solid rgba(7,69,64,.08);
-  border-left: 3px solid #01998E;
-  box-shadow: 0 12px 32px rgba(7,69,64,.09);
+  border: 1px solid rgba(7,69,64,.10);
+  border-left: 5px solid #01998E;
+  box-shadow: 0 14px 35px rgba(7,69,64,.11);
   transition: box-shadow .3s ease, transform .3s ease;
 }
 
 .product-card:hover .product-card-body {
-  box-shadow: 0 18px 38px rgba(7,69,64,.14);
+  box-shadow: 0 19px 42px rgba(7,69,64,.16);
   transform: translateY(-3px);
 }
 
@@ -748,7 +745,7 @@
 }
 
 .product-card:nth-child(2) .product-card-body {
-  border-left-color: #FFE500;
+  border-left-color: #C4A800;
 }
 
 .product-card:nth-child(3) .product-card-body {
@@ -771,10 +768,10 @@
 
 .product-card-body h4 {
   color: #074540;
-  font-size: 14px;
+  font-size: 19px;
   font-weight: 700;
-  line-height: 1.6;
-  margin: 0 0 12px;
+  line-height: 1.5;
+  margin: 0 0 13px;
 }
 
 .product-card:nth-child(1) h4 {
@@ -782,7 +779,7 @@
 }
 
 .product-card:nth-child(2) h4 {
-  color: #A58C00;
+  color: #897500;
 }
 
 .product-card:nth-child(3) h4 {
@@ -801,29 +798,33 @@
   color: #074540;
 }
 
+/* PRODUCT DESCRIPTIONS */
+
 .product-card-body p {
-  color: #71817B;
-  font-size: 10px;
-  line-height: 2;
-  margin: 0 0 19px;
+  color: #405A51;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 22px;
   flex: 1;
 }
+
+/* PRODUCT LINKS */
 
 .product-link {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 13px;
-  border-top: 1px solid #E9EFEB;
-  color: #01998E;
-  font-size: 9px;
+  padding-top: 15px;
+  border-top: 1px solid #E2EBE6;
+  color: #007F76;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .5px;
   text-decoration: none;
 }
 
 .product-link span {
-  font-size: 17px;
+  font-size: 21px;
   transition: transform .25s ease;
 }
 
@@ -836,27 +837,27 @@
 .products-scroll-note {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 10px;
   margin-top: 12px;
-  color: #788A83;
-  font-size: 9px;
-  letter-spacing: 1px;
+  color: #526C63;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .5px;
 }
 
 .products-scroll-note span {
   color: #01998E;
-  font-size: 17px;
+  font-size: 20px;
 }
 
 /* ==========================================
    OUR SERVICES
-   SVG-BASED SERVICE PRESENTATION
    ========================================== */
 
 .our-services {
   position: relative;
-  margin-top: 105px;
-  padding: 70px 0 20px;
+  margin-top: 110px;
+  padding: 75px 0 25px;
   background: transparent;
   color: #074540;
   border-top: 1px solid #DCE8E2;
@@ -870,8 +871,8 @@
 }
 
 .our-services .subsection-heading {
-  max-width: 720px;
-  margin-bottom: 45px;
+  max-width: 800px;
+  margin-bottom: 48px;
 }
 
 .our-services .subsection-heading .eyebrow {
@@ -880,18 +881,18 @@
 
 .our-services .subsection-heading h3 {
   color: #074540;
-  max-width: 650px;
+  max-width: 750px;
 }
 
 .our-services .subsection-heading > p:last-child {
-  color: #71847E;
+  color: #526C63;
 }
 
 /* SERVICES GRID */
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0;
   border-top: 1px solid #DCE8E2;
   border-left: 1px solid #DCE8E2;
@@ -899,7 +900,7 @@
 
 .service-item {
   position: relative;
-  padding: 32px 24px 30px;
+  padding: 38px 34px 36px;
   background: transparent;
   border-right: 1px solid #DCE8E2;
   border-bottom: 1px solid #DCE8E2;
@@ -910,19 +911,19 @@
   background: #EAF3EF;
 }
 
-/* SERVICE SVG */
+/* SERVICE ICONS */
 
 .service-icon {
-  width: 68px;
-  height: 68px;
+  width: 82px;
+  height: 82px;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 25px;
   padding: 8px;
-  background: transparent;
-  border: none;
-  border-radius: 0;
+  background: #E5F1EC;
+  border: 1px solid #D2E5DC;
+  border-radius: 50%;
 }
 
 .service-icon svg {
@@ -935,16 +936,19 @@
 /* SERVICE TITLES */
 
 .service-item h4 {
+  max-width: 400px;
   color: #074540;
-  font-size: 12px;
-  line-height: 1.8;
-  margin: 0 0 12px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.6;
+  margin: 0 0 14px;
 }
 
 .service-item p {
-  color: #71847E;
-  font-size: 10px;
-  line-height: 2;
+  max-width: 460px;
+  color: #435F57;
+  font-size: 14px;
+  line-height: 1.95;
   margin: 0;
 }
 
@@ -960,7 +964,11 @@
   }
 
   .what-we-do-heading {
-    margin-bottom: 75px;
+    margin-bottom: 80px;
+  }
+
+  .product-card {
+    flex-basis: 320px;
   }
 
   .services-grid {
@@ -968,7 +976,7 @@
   }
 
   .service-item {
-    padding: 28px 20px;
+    padding: 32px 25px;
   }
 
 }
@@ -980,108 +988,120 @@
 @media(max-width: 700px) {
 
   .what-we-do-section {
-    padding: 75px 6% 75px;
+    padding: 75px 6% 80px;
   }
 
   .what-we-do-heading {
-    margin-bottom: 70px;
+    margin-bottom: 75px;
   }
 
   .what-we-do-heading .eyebrow {
-    font-size: 9px;
+    font-size: 10px;
     line-height: 1.8;
   }
 
   .what-we-do-heading h2 {
-    font-size: 31px;
-    line-height: 1.4;
+    font-size: 34px;
+    line-height: 1.35;
     letter-spacing: -1px;
   }
 
   .what-we-do-heading > p:last-child {
-    font-size: 10px;
-    line-height: 2.1;
+    font-size: 14px;
+    line-height: 1.95;
   }
 
   .subsection-heading {
-    margin-bottom: 30px;
+    margin-bottom: 35px;
+  }
+
+  .subsection-heading .eyebrow {
+    font-size: 11px;
   }
 
   .subsection-heading h3 {
-    font-size: 28px;
+    font-size: 30px;
+    line-height: 1.4;
   }
 
   .subsection-heading > p:last-child {
-    font-size: 10px;
+    font-size: 13px;
+    line-height: 1.9;
   }
 
-  /* MOBILE PRODUCT TRACK */
+  /* MOBILE PRODUCT CARDS */
 
   .products-track {
-    gap: 17px;
+    gap: 20px;
     margin-right: -6.8%;
-    padding: 8px 6.8% 30px 2px;
+    padding: 8px 6.8% 35px 2px;
   }
 
   .product-card {
-    flex: 0 0 83%;
+    flex: 0 0 88%;
   }
 
   .product-image {
-    height: 250px;
+    height: 275px;
   }
 
   .product-card-body {
-    width: 88%;
-    min-height: 165px;
-    margin-top: -48px;
-    padding: 22px 18px;
+    width: 89%;
+    min-height: 195px;
+    margin-top: -52px;
+    padding: 24px 21px;
   }
 
   .product-card-body h4 {
-    font-size: 13px;
+    font-size: 19px;
+    line-height: 1.5;
   }
 
   .product-card-body p {
-    font-size: 10px;
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .product-link {
+    font-size: 12px;
   }
 
   /* SERVICES */
 
   .our-services {
-    margin-top: 75px;
-    padding-top: 55px;
+    margin-top: 80px;
+    padding-top: 60px;
   }
 
   .our-services .subsection-heading {
-    margin-bottom: 30px;
+    margin-bottom: 35px;
   }
 
   .our-services .subsection-heading h3 {
-    font-size: 28px;
+    font-size: 29px;
   }
 
   .services-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
 
   .service-item {
-    padding: 23px 13px;
+    padding: 30px 24px;
   }
 
   .service-icon {
-    width: 57px;
-    height: 57px;
-    margin-bottom: 17px;
-    padding: 5px;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 20px;
   }
 
   .service-item h4 {
-    font-size: 10px;
+    font-size: 17px;
+    line-height: 1.6;
   }
 
   .service-item p {
-    font-size: 9px;
+    font-size: 14px;
     line-height: 1.9;
   }
 
@@ -1093,20 +1113,32 @@
 
 @media(max-width: 380px) {
 
+  .what-we-do-heading h2 {
+    font-size: 31px;
+  }
+
   .product-card {
-    flex-basis: 88%;
+    flex-basis: 91%;
   }
 
   .product-image {
-    height: 225px;
+    height: 245px;
   }
 
-  .services-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .product-card-body {
+    padding: 21px 18px;
+  }
+
+  .product-card-body h4 {
+    font-size: 18px;
+  }
+
+  .product-card-body p {
+    font-size: 13px;
   }
 
   .service-item {
-    padding: 20px 10px;
+    padding: 26px 20px;
   }
 
 }
@@ -1129,6 +1161,7 @@
   }
 
 }
+
 
 
 </style>
