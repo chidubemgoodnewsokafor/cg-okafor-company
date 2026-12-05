@@ -2827,3 +2827,1061 @@ h2 {
   display: inline-block;
   margin-top: 18px;
 }
+
+/* =========================================================
+   C.G. OKAFOR CO.
+   CORPORATE DESIGN REFINEMENT
+   Editorial agricultural identity
+   Add this section at the VERY END of the stylesheet.
+   ========================================================= */
+
+
+/* =========================================================
+   1. DESIGN TOKENS
+   ========================================================= */
+
+:root {
+  --yellow: #FFE500;
+  --teal: #01998E;
+  --dark-teal: #074540;
+  --red: #99010C;
+  --dark-red: #360005;
+
+  --white: #ffffff;
+  --black: #111111;
+
+  --body-text: #405650;
+  --muted-text: #64756f;
+  --soft: #f5f7f6;
+  --line: #dfe6e3;
+
+  --soft-teal: #f0f8f7;
+  --light-teal: #d9efec;
+
+  --max-width: 1280px;
+
+  --shadow-soft:
+    0 12px 35px rgba(7, 69, 64, 0.08);
+
+  --shadow-card:
+    0 22px 55px rgba(7, 69, 64, 0.14);
+
+  --shadow-deep:
+    0 30px 70px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================================================
+   2. TYPOGRAPHY — CLEARER FOR EVERY AGE GROUP
+   ========================================================= */
+
+body {
+  color: var(--body-text);
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+h2 {
+  color: var(--dark-teal);
+  letter-spacing: -0.045em;
+}
+
+p {
+  line-height: 1.8;
+}
+
+.eyebrow {
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.13em;
+  font-weight: 800;
+}
+
+.large-text {
+  color: #334d49;
+  font-size: clamp(21px, 2.3vw, 32px);
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.section-content p {
+  color: var(--body-text);
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.text-link {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   3. GENERAL SECTION RHYTHM
+   ========================================================= */
+
+.section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.section-heading {
+  margin-bottom: 38px;
+}
+
+.section-heading h2 {
+  max-width: 850px;
+}
+
+.primary-button {
+  padding: 15px 25px;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  box-shadow: 0 7px 20px rgba(7, 69, 64, 0.12);
+}
+
+.primary-button:hover {
+  background: var(--teal);
+  box-shadow: 0 12px 25px rgba(1, 153, 142, 0.2);
+}
+
+
+/* =========================================================
+   4. HERO — STRONGER CORPORATE PRESENTATION
+   ========================================================= */
+
+.hero {
+  background: var(--dark-teal);
+}
+
+.hero-content {
+  background: var(--hero-panel, var(--dark-teal));
+}
+
+.hero-content h1 {
+  max-width: 680px;
+  font-size: clamp(43px, 5.7vw, 84px);
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+  font-weight: 800;
+}
+
+.hero-content p {
+  max-width: 550px;
+  font-size: clamp(16px, 1.4vw, 19px);
+  line-height: 1.8;
+  font-weight: 500;
+}
+
+.hero-link {
+  border-radius: 3px;
+  padding: 15px 23px;
+  font-weight: 800;
+}
+
+.hero-link:hover {
+  transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   5. COMPANY NUMBERS — CLEANER STATISTICS
+   ========================================================= */
+
+.company-numbers {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.number-item {
+  min-height: 190px;
+  padding: 25px 15px;
+  transition: background 0.25s ease;
+}
+
+.number-item:hover {
+  background: var(--soft-teal);
+}
+
+.number-item strong {
+  color: var(--dark-teal);
+  font-size: clamp(43px, 5vw, 68px);
+  font-weight: 800;
+}
+
+.number-item span {
+  color: var(--body-text);
+  font-size: 12px;
+  letter-spacing: 0.09em;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   6. ABOUT SECTION — EDITORIAL IMAGE TREATMENT
+   ========================================================= */
+
+.about-section {
+  gap: clamp(40px, 7vw, 100px);
+}
+
+.circle-image {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 5 / 5.2;
+  overflow: hidden;
+  background: var(--light-teal);
+  box-shadow: var(--shadow-soft);
+}
+
+.circle-image img {
+  transition: transform 0.7s ease;
+}
+
+.circle-image:hover img {
+  transform: scale(1.035);
+}
+
+.section-content {
+  position: relative;
+}
+
+.section-content .eyebrow {
+  color: var(--teal);
+}
+
+.section-content h2 {
+  max-width: 650px;
+  font-size: clamp(39px, 5vw, 66px);
+}
+
+.large-text {
+  margin-top: 25px;
+  max-width: 650px;
+}
+
+
+/* =========================================================
+   7. OUR BUSINESSES
+   Editorial image cards with overlapping text panels.
+
+   Brand colours are used as accents, NOT as full card fills.
+   ========================================================= */
+
+.businesses-section {
+  width: 94%;
+  max-width: 1450px;
+  padding-top: 105px;
+  padding-bottom: 105px;
+}
+
+.businesses-section .section-heading {
+  margin-bottom: 40px;
+}
+
+.businesses-section .eyebrow {
+  color: var(--teal);
+}
+
+.businesses-section .section-heading h2 {
+  max-width: 800px;
+  font-size: clamp(42px, 5.5vw, 72px);
+}
+
+
+/* Horizontal carousel */
+
+.business-grid {
+  grid-auto-columns: calc((100% - 54px) / 3);
+  gap: 27px;
+  padding: 15px 5px 35px;
+  scrollbar-color: var(--teal) #e8eeec;
+}
+
+
+/* Card foundation */
+
+.business-card {
+  --card-accent: var(--teal);
+
+  position: relative;
+  min-height: 560px;
+  height: 560px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  background: #e8efec;
+  color: var(--dark-teal);
+
+  border: 0;
+  box-shadow: none;
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+
+/* Division-specific accent colours */
+
+.business-card:nth-child(1) {
+  --card-accent: var(--teal);
+}
+
+.business-card:nth-child(2) {
+  --card-accent: var(--red);
+}
+
+.business-grid > .business-card:nth-child(3) {
+  --card-accent: #a18400;
+  background: #e8e1c3 !important;
+  color: var(--dark-teal);
+}
+
+.business-card:nth-child(4) {
+  --card-accent: #43B02A;
+}
+
+
+/* Full-height photograph */
+
+.business-card .card-image {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: -2;
+  overflow: hidden;
+
+  background: #dce9e6;
+}
+
+.business-card .card-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.02) 20%,
+      rgba(0, 0, 0, 0.08) 48%,
+      rgba(0, 0, 0, 0.40) 100%
+    );
+
+  pointer-events: none;
+}
+
+.business-card .card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+
+  transition: transform 0.8s cubic-bezier(.2,.7,.2,1);
+}
+
+.business-card:hover .card-image img {
+  transform: scale(1.07);
+}
+
+
+/* Overlapping text panel */
+
+.business-card .card-body {
+  position: relative;
+
+  width: calc(100% - 34px);
+  margin: 0 17px 17px;
+
+  padding: 27px 25px 25px;
+
+  background: rgba(255,255,255,0.96);
+  color: var(--dark-teal);
+
+  border-left: 5px solid var(--card-accent);
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.business-card:hover .card-body {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.16);
+}
+
+
+/* Number / division marker */
+
+.business-card .card-number {
+  margin-bottom: 13px;
+
+  color: var(--card-accent);
+  opacity: 1;
+
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+
+/* Division name */
+
+.business-card .card-body h3 {
+  min-height: auto;
+  margin: 0;
+
+  color: var(--dark-teal);
+
+  font-size: clamp(20px, 2vw, 27px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+
+/* Link */
+
+.business-card .card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  width: fit-content;
+  margin-top: 20px;
+
+  color: var(--card-accent);
+
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+
+  transition: gap 0.25s ease;
+}
+
+.business-card .card-link:hover {
+  gap: 19px;
+}
+
+
+/* Carousel controls */
+
+.card-carousel-controls {
+  margin-top: 18px;
+}
+
+.card-carousel-button {
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+
+  background: var(--white);
+  border: 1px solid #cbd8d3;
+
+  color: var(--dark-teal);
+}
+
+.card-carousel-button:hover {
+  background: var(--dark-teal);
+  border-color: var(--dark-teal);
+}
+
+
+/* =========================================================
+   8. FARMERS SECTION — STRONGER IMAGE AND TEXT BALANCE
+   ========================================================= */
+
+.farmers-section {
+  position: relative;
+  grid-template-columns: 1fr 0.95fr;
+  gap: clamp(35px, 6vw, 85px);
+
+  padding: 100px 8%;
+  background: var(--dark-teal);
+}
+
+.farmers-content .eyebrow {
+  color: #8CD8D0;
+}
+
+.farmers-content h2 {
+  max-width: 650px;
+  font-size: clamp(40px, 5.2vw, 70px);
+  line-height: 1.1;
+}
+
+.farmers-content > p:not(.eyebrow) {
+  max-width: 520px;
+  color: rgba(255,255,255,0.88);
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.farmers-image {
+  position: relative;
+  height: 500px;
+  background: #dce9e6;
+  box-shadow: var(--shadow-deep);
+}
+
+.farmers-image img {
+  transition: transform 0.7s ease;
+}
+
+.farmers-image:hover img {
+  transform: scale(1.035);
+}
+
+.light-button {
+  padding: 15px 25px;
+  border-radius: 3px;
+  background: var(--teal);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.light-button:hover {
+  background: var(--white);
+  color: var(--dark-teal);
+}
+
+
+/* =========================================================
+   9. CAREERS — CONTRAST AND TYPOGRAPHY
+   ========================================================= */
+
+.careers-section {
+  background: var(--dark-red);
+}
+
+.careers-content {
+  padding: 75px 10%;
+}
+
+.careers-content .eyebrow {
+  color: #f1b7ba;
+}
+
+.careers-content h2 {
+  font-size: clamp(48px, 6.5vw, 88px);
+  letter-spacing: -0.055em;
+}
+
+.careers-content p:not(.eyebrow) {
+  max-width: 500px;
+  font-size: 17px;
+  line-height: 1.85;
+  color: rgba(255,255,255,0.88);
+}
+
+.careers-image img {
+  transition: transform 0.7s ease;
+}
+
+.careers-image:hover img {
+  transform: scale(1.035);
+}
+
+
+/* =========================================================
+   10. FOOTER — CLEAN CORPORATE FINISH
+   ========================================================= */
+
+.site-footer {
+  background: #031f1d;
+}
+
+.footer-main {
+  padding-top: 85px;
+  padding-bottom: 70px;
+  gap: 38px;
+}
+
+.footer-brand p {
+  color: rgba(255,255,255,0.78);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.footer-column h4 {
+  color: #59c9bd;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+.footer-column a {
+  color: rgba(255,255,255,0.78);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.footer-column a:hover {
+  color: var(--white);
+}
+
+.footer-social-label {
+  color: #59c9bd;
+}
+
+.footer-whatsapp {
+  color: rgba(255,255,255,0.85);
+  font-size: 14px;
+}
+
+.footer-bottom {
+  color: rgba(255,255,255,0.62);
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   11. ABOUT PAGE — MORE EDITORIAL CHARACTER
+   ========================================================= */
+
+.about-header-content h1 {
+  color: #72d2c7;
+  font-weight: 800;
+  line-height: 1.08;
+}
+
+.about-header-content .eyebrow {
+  color: #a3e2db;
+}
+
+.about-continuation-inner > h1 {
+  font-size: clamp(39px, 5vw, 68px);
+  line-height: 1.1;
+}
+
+.about-continuation-copy p {
+  color: var(--body-text);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.history-cards-section {
+  background: #f1f7f5;
+}
+
+.history-cards-heading h2 {
+  font-size: clamp(42px, 5.5vw, 72px);
+}
+
+.history-card {
+  background: var(--dark-teal);
+  box-shadow: var(--shadow-soft);
+}
+
+.history-card-body h3 {
+  font-size: 22px;
+  line-height: 1.35;
+}
+
+.history-card-body span {
+  color: #b2e5df;
+  font-size: 13px;
+}
+
+.about-faq-item summary {
+  color: var(--dark-teal);
+  font-size: clamp(17px, 2vw, 22px);
+  line-height: 1.5;
+}
+
+.about-faq-answer p {
+  color: var(--body-text);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   12. HISTORY STORY — REFINED READING EXPERIENCE
+   ========================================================= */
+
+.history-story-content {
+  gap: 65px;
+}
+
+.history-story-text h3 {
+  font-size: clamp(29px, 3.5vw, 44px);
+  line-height: 1.25;
+}
+
+.history-story-text p {
+  color: var(--body-text);
+  font-size: 16px;
+  line-height: 1.95;
+}
+
+.history-story-gallery .history-card-image {
+  background: var(--light-teal);
+}
+
+.history-story-ending {
+  padding: 65px 8%;
+  background: var(--dark-teal);
+}
+
+.history-story-ending .eyebrow {
+  color: #8CD8D0;
+}
+
+.history-story-ending h3 {
+  font-size: clamp(29px, 3.5vw, 43px);
+}
+
+.history-story-ending p:not(.eyebrow) {
+  color: rgba(255,255,255,0.88);
+  font-size: 16px;
+  line-height: 1.95;
+}
+
+.history-story-ending h3:last-child {
+  color: #8CD8D0;
+}
+
+
+/* =========================================================
+   13. CAREERS PAGE — JOB DETAILS
+   ========================================================= */
+
+.job-card .job-status {
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.07em;
+}
+
+.job-card .about-faq-answer li {
+  color: var(--body-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   14. ACCESSIBILITY AND INTERACTION
+   ========================================================= */
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--teal);
+  color: var(--white);
+}
+
+
+/* =========================================================
+   15. TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .business-grid {
+    grid-auto-columns: calc((100% - 27px) / 2);
+    gap: 27px;
+  }
+
+  .business-card {
+    height: 530px;
+    min-height: 530px;
+  }
+
+  .business-card .card-image {
+    height: 100%;
+  }
+
+  .farmers-section {
+    padding: 80px 6%;
+  }
+
+  .footer-main {
+    gap: 35px 25px;
+  }
+}
+
+
+/* =========================================================
+   16. MOBILE — IMPROVED READABILITY
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+  .section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .about-section {
+    gap: 35px;
+  }
+
+  .circle-image {
+    max-width: 100%;
+    aspect-ratio: 16 / 11;
+  }
+
+  .farmers-section {
+    min-height: auto;
+    padding: 75px 7%;
+  }
+
+  .farmers-content h2 {
+    font-size: clamp(38px, 7vw, 58px);
+  }
+
+  .farmers-content > p:not(.eyebrow) {
+    font-size: 16px;
+  }
+
+  .farmers-image {
+    height: 390px;
+  }
+
+  .careers-content {
+    padding: 55px 7%;
+  }
+
+  .footer-main {
+    padding-top: 65px;
+    padding-bottom: 55px;
+  }
+}
+
+
+/* =========================================================
+   17. SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 560px) {
+
+  body {
+    font-size: 15px;
+  }
+
+  .section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.11em;
+  }
+
+  .section-content h2 {
+    font-size: clamp(36px, 9vw, 48px);
+  }
+
+  .section-content p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .large-text {
+    font-size: 21px;
+    line-height: 1.45;
+  }
+
+  .number-item {
+    min-height: 135px;
+    padding: 20px 10px;
+  }
+
+  .number-item strong {
+    font-size: 42px;
+  }
+
+  .number-item span {
+    font-size: 10px;
+    line-height: 1.5;
+    letter-spacing: 0.07em;
+  }
+
+
+  /* BUSINESS CARDS */
+
+  .businesses-section {
+    width: 100%;
+    padding: 70px 20px;
+  }
+
+  .businesses-section .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .businesses-section .section-heading h2 {
+    font-size: 43px;
+  }
+
+  .business-grid {
+    grid-auto-columns: 88%;
+    gap: 17px;
+    padding: 8px 2px 25px;
+  }
+
+  .business-card {
+    height: 470px;
+    min-height: 470px;
+  }
+
+  .business-card .card-body {
+    width: calc(100% - 26px);
+    margin: 0 13px 13px;
+    padding: 23px 20px 22px;
+    border-left-width: 4px;
+  }
+
+  .business-card .card-body h3 {
+    font-size: 23px;
+  }
+
+  .business-card .card-number {
+    font-size: 10px;
+  }
+
+  .business-card .card-link {
+    margin-top: 17px;
+    font-size: 12px;
+  }
+
+  .card-carousel-controls {
+    margin-top: 8px;
+  }
+
+
+  /* FARMERS */
+
+  .farmers-section {
+    padding: 65px 25px;
+  }
+
+  .farmers-content h2 {
+    font-size: 40px;
+  }
+
+  .farmers-content > p:not(.eyebrow) {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .farmers-image {
+    width: 100%;
+    height: 310px;
+    margin-top: 30px;
+  }
+
+
+  /* CAREERS */
+
+  .careers-content {
+    padding: 50px 25px;
+  }
+
+  .careers-content h2 {
+    font-size: 53px;
+  }
+
+  .careers-content p:not(.eyebrow) {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .careers-image {
+    height: 320px;
+  }
+
+
+  /* FOOTER */
+
+  .footer-main {
+    padding-top: 55px;
+    padding-bottom: 45px;
+    gap: 32px 20px;
+  }
+
+  .footer-brand p {
+    font-size: 13px;
+  }
+
+  .footer-column h4 {
+    font-size: 11px;
+  }
+
+  .footer-column a {
+    font-size: 13px;
+  }
+
+  .footer-contact-social {
+    padding-bottom: 30px;
+  }
+
+  .footer-bottom {
+    font-size: 11px;
+  }
+
+
+  /* HISTORY */
+
+  .history-story-text p,
+  .history-story-ending p:not(.eyebrow) {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .history-story-ending {
+    padding: 40px 25px;
+  }
+}
+
+
+/* =========================================================
+   18. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+   }
