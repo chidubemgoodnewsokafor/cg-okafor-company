@@ -322,7 +322,7 @@ const heroSlides = [
     title: "Okafor<br>Agriscience",
 
     description:
-  "We do the research, science, and innovate solutions that make farming better.",
+  "We do the research, science, and provide solutions for protecting crops.",
     link: "agriscience.html",
     showLink: true
   },
@@ -346,10 +346,10 @@ image: "hero-grain-oilseeds.jpg",
 background: "#F1C400",
 textColor: "#074540",
 
-title: "Okafor Grain &<br>Oilseeds",
+title: "Okafor Animal<br>Health",
 
 description:
-  "Grain and oilseed sourcing, trade and value addition.",
+  "Solutions for healtheir livestocks.",
 
 link: "grain.html",
 showLink: true
