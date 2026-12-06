@@ -927,6 +927,692 @@ body.nav-open {
 }
 
 
+
+/* =========================================================
+   C.G. OKAFOR CO.
+   WHAT WE DO — PRODUCTS & SERVICES
+   ========================================================= */
+
+
+/* =========================================================
+   SECTION FOUNDATION
+   ========================================================= */
+
+.what-we-do-section {
+  position: relative;
+  padding: 100px 6% 115px;
+  background: #F5F8F5;
+  color: #074540;
+  font-family: 'Comfortaa', sans-serif;
+  overflow: hidden;
+}
+
+.what-we-do-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   INTRODUCTION
+   ========================================================= */
+
+.what-we-do-heading {
+  max-width: 900px;
+  margin: 0 auto 100px 0;
+}
+
+.what-we-do-heading .eyebrow {
+  color: #01998E;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin: 0 0 24px;
+}
+
+.what-we-do-heading h2 {
+  max-width: 850px;
+  color: #074540;
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.3;
+  letter-spacing: -1.8px;
+  margin: 0 0 28px;
+}
+
+.what-we-do-heading > p:last-child {
+  max-width: 780px;
+  color: #435F57;
+  font-size: 15px;
+  line-height: 2;
+  margin: 0;
+}
+
+
+/* =========================================================
+   SUBSECTION HEADINGS
+   ========================================================= */
+
+.subsection-heading {
+  position: relative;
+  margin-bottom: 45px;
+}
+
+.subsection-heading .eyebrow {
+  color: #01998E !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin: 0 0 16px;
+}
+
+.subsection-heading h3 {
+  max-width: 750px;
+  color: #074540;
+  font-size: clamp(30px, 3.5vw, 44px);
+  line-height: 1.3;
+  letter-spacing: -1px;
+  margin: 0 0 18px;
+}
+
+.subsection-heading > p:last-child {
+  max-width: 750px;
+  color: #526C63;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+
+/* =========================================================
+   PRODUCTS SECTION
+   ========================================================= */
+
+.what-we-supply {
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.products-track {
+  display: flex;
+  align-items: stretch;
+  gap: 32px;
+  overflow-x: auto;
+  overflow-y: visible;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 12px 5px 40px;
+  scrollbar-width: thin;
+  scrollbar-color: #01998E #DFEAE5;
+  -webkit-overflow-scrolling: touch;
+}
+
+.products-track::-webkit-scrollbar {
+  height: 5px;
+}
+
+.products-track::-webkit-scrollbar-track {
+  background: #DFEAE5;
+}
+
+.products-track::-webkit-scrollbar-thumb {
+  background: #01998E;
+  border-radius: 10px;
+}
+
+
+/* =========================================================
+   PRODUCT CARDS
+   ========================================================= */
+
+.product-card {
+  position: relative;
+  flex: 0 0 340px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  overflow: visible;
+  scroll-snap-align: start;
+  box-shadow: none;
+  transition: transform .35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+
+/* =========================================================
+   PRODUCT IMAGES
+   ========================================================= */
+
+.product-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 290px;
+  overflow: hidden;
+  background-color: #DDEAE4;
+  background-position: center;
+  background-size: cover;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* Existing temporary photographs */
+
+.product-card:nth-child(1) .product-image {
+  background-image: url('business-agriscience.jpg');
+}
+
+.product-card:nth-child(2) .product-image {
+  background-image: url('hero-agriscience.jpg');
+}
+
+.product-card:nth-child(3) .product-image {
+  background-image: url('farmers-by-okafor.jpg');
+}
+
+.product-card:nth-child(4) .product-image {
+  background-image: url('business-soileva.jpg');
+}
+
+.product-card:nth-child(5) .product-image {
+  background-image: url('business-farm-technology.jpg');
+}
+
+.product-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(7,69,64,.02) 40%,
+    rgba(7,69,64,.30) 100%
+  );
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   OVERLAPPING PRODUCT TEXT PANELS
+   ========================================================= */
+
+.product-card-body {
+  position: relative;
+  z-index: 2;
+  width: 89%;
+  min-height: 205px;
+  margin-top: -62px;
+  margin-right: 0;
+  padding: 27px 25px 24px;
+  display: flex;
+  flex-direction: column;
+  align-self: flex-end;
+  background: #FFFFFF;
+  border: 1px solid rgba(7,69,64,.10);
+  border-left: 5px solid #01998E;
+  box-shadow: 0 14px 35px rgba(7,69,64,.11);
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+
+.product-card:hover .product-card-body {
+  box-shadow: 0 19px 42px rgba(7,69,64,.16);
+  transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   PRODUCT CARD COLOUR ACCENTS
+   ========================================================= */
+
+.product-card:nth-child(1) .product-card-body {
+  border-left-color: #01998E;
+}
+
+.product-card:nth-child(2) .product-card-body {
+  border-left-color: #C4A800;
+}
+
+.product-card:nth-child(3) .product-card-body {
+  border-left-color: #99010C;
+}
+
+.product-card:nth-child(4) .product-card-body {
+  border-left-color: #43B02A;
+}
+
+.product-card:nth-child(5) .product-card-body {
+  border-left-color: #074540;
+}
+
+
+/* =========================================================
+   PRODUCT TITLES
+   ========================================================= */
+
+.product-card-body h4 {
+  color: #074540;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0 0 13px;
+}
+
+.product-card:nth-child(1) h4 {
+  color: #01998E;
+}
+
+.product-card:nth-child(2) h4 {
+  color: #897500;
+}
+
+.product-card:nth-child(3) h4 {
+  color: #99010C;
+}
+
+.product-card:nth-child(4) h4 {
+  color: #287A31;
+}
+
+.product-card:nth-child(5) h4 {
+  color: #074540;
+}
+
+
+/* =========================================================
+   PRODUCT DESCRIPTIONS
+   ========================================================= */
+
+.product-card-body p {
+  color: #405A51;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 22px;
+  flex: 1;
+}
+
+
+/* =========================================================
+   PRODUCT LINKS
+   ========================================================= */
+
+.product-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 15px;
+  border-top: 1px solid #E2EBE6;
+  color: #007F76;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  text-decoration: none;
+}
+
+.product-link span {
+  font-size: 21px;
+  transition: transform .25s ease;
+}
+
+.product-link:hover span {
+  transform: translateX(5px);
+}
+
+
+/* =========================================================
+   PRODUCT SCROLL INDICATOR
+   ========================================================= */
+
+.products-scroll-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  color: #526C63;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .5px;
+}
+
+.products-scroll-note span {
+  color: #01998E;
+  font-size: 20px;
+}
+
+
+/* =========================================================
+   OUR SERVICES
+   ========================================================= */
+
+.our-services {
+  position: relative;
+  margin-top: 110px;
+  padding: 75px 0 25px;
+  background: transparent;
+  color: #074540;
+  border-top: 1px solid #DCE8E2;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.our-services::before,
+.our-services::after {
+  display: none;
+}
+
+.our-services .subsection-heading {
+  max-width: 800px;
+  margin-bottom: 48px;
+}
+
+.our-services .subsection-heading .eyebrow {
+  color: #01998E !important;
+}
+
+.our-services .subsection-heading h3 {
+  color: #074540;
+  max-width: 750px;
+}
+
+.our-services .subsection-heading > p:last-child {
+  color: #526C63;
+}
+
+
+/* =========================================================
+   SERVICES GRID
+   ========================================================= */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid #DCE8E2;
+  border-left: 1px solid #DCE8E2;
+}
+
+.service-item {
+  position: relative;
+  padding: 38px 34px 36px;
+  background: transparent;
+  border-right: 1px solid #DCE8E2;
+  border-bottom: 1px solid #DCE8E2;
+  transition: background .3s ease;
+}
+
+.service-item:hover {
+  background: #EAF3EF;
+}
+
+
+/* =========================================================
+   SERVICE ICONS
+   ========================================================= */
+
+.service-icon {
+  width: 82px;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  padding: 8px;
+  background: #E5F1EC;
+  border: 1px solid #D2E5DC;
+  border-radius: 50%;
+}
+
+.service-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: #01998E;
+}
+
+
+/* =========================================================
+   SERVICE TITLES AND DESCRIPTIONS
+   ========================================================= */
+
+.service-item h4 {
+  max-width: 400px;
+  color: #074540;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.6;
+  margin: 0 0 14px;
+}
+
+.service-item p {
+  max-width: 460px;
+  color: #435F57;
+  font-size: 14px;
+  line-height: 1.95;
+  margin: 0;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .what-we-do-section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .what-we-do-heading {
+    margin-bottom: 80px;
+  }
+
+  .product-card {
+    flex-basis: 320px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .service-item {
+    padding: 32px 25px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .what-we-do-section {
+    padding: 75px 6% 80px;
+  }
+
+  .what-we-do-heading {
+    margin-bottom: 75px;
+  }
+
+  .what-we-do-heading .eyebrow {
+    font-size: 10px;
+    line-height: 1.8;
+  }
+
+  .what-we-do-heading h2 {
+    font-size: 34px;
+    line-height: 1.35;
+    letter-spacing: -1px;
+  }
+
+  .what-we-do-heading > p:last-child {
+    font-size: 14px;
+    line-height: 1.95;
+  }
+
+  .subsection-heading {
+    margin-bottom: 35px;
+  }
+
+  .subsection-heading .eyebrow {
+    font-size: 11px;
+  }
+
+  .subsection-heading h3 {
+    font-size: 30px;
+    line-height: 1.4;
+  }
+
+  .subsection-heading > p:last-child {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+
+  /* MOBILE PRODUCT CARDS */
+
+  .products-track {
+    gap: 20px;
+    margin-right: -6.8%;
+    padding: 8px 6.8% 35px 2px;
+  }
+
+  .product-card {
+    flex: 0 0 88%;
+  }
+
+  .product-image {
+    height: 275px;
+  }
+
+  .product-card-body {
+    width: 89%;
+    min-height: 195px;
+    margin-top: -52px;
+    padding: 24px 21px;
+  }
+
+  .product-card-body h4 {
+    font-size: 19px;
+    line-height: 1.5;
+  }
+
+  .product-card-body p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .product-link {
+    font-size: 12px;
+  }
+
+
+  /* MOBILE SERVICES */
+
+  .our-services {
+    margin-top: 80px;
+    padding-top: 60px;
+  }
+
+  .our-services .subsection-heading {
+    margin-bottom: 35px;
+  }
+
+  .our-services .subsection-heading h3 {
+    font-size: 29px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-item {
+    padding: 30px 24px;
+  }
+
+  .service-icon {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 20px;
+  }
+
+  .service-item h4 {
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .service-item p {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+  .what-we-do-heading h2 {
+    font-size: 31px;
+  }
+
+  .product-card {
+    flex-basis: 91%;
+  }
+
+  .product-image {
+    height: 245px;
+  }
+
+  .product-card-body {
+    padding: 21px 18px;
+  }
+
+  .product-card-body h4 {
+    font-size: 18px;
+  }
+
+  .product-card-body p {
+    font-size: 13px;
+  }
+
+  .service-item {
+    padding: 26px 20px;
+  }
+
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .product-card,
+  .product-card-body,
+  .product-link span,
+  .service-item {
+    transition: none;
+  }
+
+  .products-track {
+    scroll-behavior: auto;
+  }
+
+}
+
+
+
 /* =========================================================
    11. OUR BUSINESSES
    Editorial image cards with overlapping text panels
