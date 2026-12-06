@@ -6,9 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#074540">
 
-  <title>Okafor Grain and Oilseeds | C.G. Okafor Co.</title>
+  <title>Okafor Animal Health | C.G. Okafor Co.</title>
 
-  <meta name="description" content="Okafor Grain and Oilseeds sources, trades and adds value to agricultural produce, connecting farmers' harvests to food markets.">
+  <meta name="description" content="Okafor Animal Health provides animal health and nutrition solutions for poultry, swine and ruminants. Explore our products through Soileva Farmcare.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,30 +18,29 @@
 
   <style>
     /* =====================================================
-       GRAIN AND OILSEEDS PAGE HEADER
-       Matching the AGRISCIENCE page presentation
+       OKAFOR ANIMAL HEALTH PAGE
        ===================================================== */
 
-    .grain-page {
+    .animal-health-page {
       font-family: 'Comfortaa', sans-serif;
       color: #074540;
       overflow: hidden;
     }
 
-    .grain-page * {
+    .animal-health-page * {
       box-sizing: border-box;
     }
 
-    .grain-page .grain-page-hero {
+    .animal-health-page .animal-health-hero {
       min-height: 650px;
       background:
         linear-gradient(
           90deg,
-          rgba(3, 43, 39, .91) 0%,
-          rgba(3, 43, 39, .75) 48%,
+          rgba(3, 43, 39, .92) 0%,
+          rgba(3, 43, 39, .76) 48%,
           rgba(3, 43, 39, .30) 100%
         ),
-        url("hero-grain-oilseeds.jpg") center 45% / cover no-repeat;
+        url("hero-animal-health.jpg") center 45% / cover no-repeat;
       color: #ffffff;
       display: flex;
       align-items: center;
@@ -50,11 +49,10 @@
       isolation: isolate;
     }
 
-    .grain-page .grain-page-hero::before {
+    .animal-health-page .animal-health-hero::before,
+    .animal-health-page .animal-health-hero::after {
       content: "";
       position: absolute;
-      width: 480px;
-      height: 480px;
       border: 1px solid rgba(255,255,255,.12);
       border-radius: 50%;
       right: -100px;
@@ -63,24 +61,22 @@
       z-index: -1;
     }
 
-    .grain-page .grain-page-hero::after {
-      content: "";
-      position: absolute;
-      width: 340px;
-      height: 340px;
-      border: 1px solid rgba(255,255,255,.12);
-      border-radius: 50%;
-      right: -30px;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: -1;
+    .animal-health-page .animal-health-hero::before {
+      width: 480px;
+      height: 480px;
     }
 
-    .grain-page .grain-hero-content {
+    .animal-health-page .animal-health-hero::after {
+      width: 340px;
+      height: 340px;
+      right: -30px;
+    }
+
+    .animal-health-page .animal-health-hero-content {
       max-width: 850px;
     }
 
-    .grain-page .grain-hero-eyebrow {
+    .animal-health-page .animal-health-eyebrow {
       color: #8ED7CE;
       font-size: 11px;
       font-weight: 700;
@@ -89,7 +85,7 @@
       margin: 0 0 20px;
     }
 
-    .grain-page .grain-page-hero h1 {
+    .animal-health-page .animal-health-hero h1 {
       font-size: clamp(42px, 7vw, 82px);
       line-height: 1.12;
       letter-spacing: -3px;
@@ -99,7 +95,7 @@
       color: #ffffff;
     }
 
-    .grain-page .grain-hero-bottom {
+    .animal-health-page .animal-health-hero-bottom {
       position: absolute;
       bottom: 38px;
       left: 8%;
@@ -112,47 +108,144 @@
       color: rgba(255,255,255,.85);
     }
 
-    .grain-page .grain-hero-bottom span {
+    .animal-health-page .animal-health-hero-bottom span {
       display: block;
       width: 40px;
       height: 1px;
       background: #01998E;
     }
 
+    /* ANIMAL GROUPS */
+
+    .animal-health-page .animal-groups-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 25px;
+    }
+
+    .animal-health-page .animal-group-card {
+      overflow: hidden;
+      border-radius: 12px;
+      background: #ffffff;
+      box-shadow: 0 8px 28px rgba(7, 69, 64, .08);
+    }
+
+    .animal-health-page .animal-group-card img {
+      display: block;
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .animal-health-page .animal-group-card .card-body {
+      padding: 25px;
+    }
+
+    .animal-health-page .animal-group-card h3 {
+      color: #074540;
+      margin: 0 0 12px;
+    }
+
+    .animal-health-page .animal-group-card p {
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    /* PRODUCT STORE */
+
+    .animal-health-page .animal-store-section {
+      background: #074540;
+      color: #ffffff;
+      padding: 85px 8%;
+      text-align: center;
+    }
+
+    .animal-health-page .animal-store-section .eyebrow {
+      color: #8ED7CE;
+    }
+
+    .animal-health-page .animal-store-section h2 {
+      color: #ffffff;
+      max-width: 800px;
+      margin: 0 auto 20px;
+    }
+
+    .animal-health-page .animal-store-section p {
+      color: rgba(255,255,255,.85);
+      max-width: 720px;
+      line-height: 1.9;
+      margin: 0 auto 30px;
+    }
+
+    .animal-health-page .animal-store-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 28px;
+      border-radius: 5px;
+      background: #FFE500;
+      color: #074540;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: .25s ease;
+    }
+
+    .animal-health-page .animal-store-button:hover {
+      background: #ffffff;
+      transform: translateY(-3px);
+    }
+
     @media (max-width: 800px) {
-      .grain-page .grain-page-hero {
+      .animal-health-page .animal-health-hero {
         min-height: 570px;
+      }
+
+      .animal-health-page .animal-groups-grid {
+        grid-template-columns: 1fr 1fr;
       }
     }
 
     @media (max-width: 600px) {
-      .grain-page .grain-page-hero {
+      .animal-health-page .animal-health-hero {
         min-height: 520px;
-        padding: 100px 7% 100px;
+        padding: 100px 7%;
         background-position: center center;
       }
 
-      .grain-page .grain-page-hero h1 {
+      .animal-health-page .animal-health-hero h1 {
         font-size: clamp(39px, 11vw, 58px);
         letter-spacing: -2px;
       }
 
-      .grain-page .grain-page-hero::before {
+      .animal-health-page .animal-health-hero::before {
         width: 300px;
         height: 300px;
         right: -180px;
       }
 
-      .grain-page .grain-page-hero::after {
+      .animal-health-page .animal-health-hero::after {
         width: 220px;
         height: 220px;
         right: -140px;
+      }
+
+      .animal-health-page .animal-groups-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .animal-health-page .animal-group-card img {
+        height: 220px;
+      }
+
+      .animal-health-page .animal-store-section {
+        padding: 70px 7%;
       }
     }
   </style>
 </head>
 
-<body class="grain-page">
+<body class="animal-health-page">
 
   <!-- FLOATING CORPORATE MENU -->
   <button class="menu-button" aria-label="Open menu" aria-expanded="false" type="button">
@@ -232,24 +325,25 @@
 
   <main>
 
-    <!-- GRAIN AND OILSEEDS HEADER -->
-    <section class="grain-page-hero" id="top">
+    <!-- ANIMAL HEALTH HERO -->
+    <section class="animal-health-hero" id="top">
 
-      <div class="grain-hero-content">
+      <div class="animal-health-hero-content">
 
-        <p class="grain-hero-eyebrow">
+        <p class="animal-health-eyebrow">
           C.G. OKAFOR CO. BUSINESS
         </p>
 
         <h1>
-          Okafor Grain and Oilseeds
+          Better health.<br>
+          Better livestock.
         </h1>
 
       </div>
 
-      <div class="grain-hero-bottom">
+      <div class="animal-health-hero-bottom">
         <span></span>
-        CONNECTING FARM OUTPUT TO FOOD VALUE
+        ANIMAL HEALTH AND NUTRITION SOLUTIONS
       </div>
 
     </section>
@@ -259,13 +353,14 @@
 
       <p class="eyebrow">WHO WE ARE</p>
 
-      <h2>Connecting agricultural produce to food markets.</h2>
+      <h2>Supporting healthier and more productive livestock.</h2>
 
       <p>
-        Okafor Grain and Oilseeds focuses on sourcing,
-        trading and value addition. We work with farmers,
-        suppliers and buyers to move agricultural produce
-        from farms into the markets and industries that need it.
+        Okafor Animal Health provides animal health and nutrition
+        solutions to support livestock farmers. Our focus is on
+        helping farmers care for their animals, support healthy
+        growth and improve productivity through appropriate
+        veterinary and nutritional products.
       </p>
 
     </section>
@@ -277,7 +372,13 @@
 
         <p class="eyebrow">WHAT WE DO</p>
 
-        <h2>We source. We trade. We add value.</h2>
+        <h2>Animal health and nutrition solutions.</h2>
+
+        <p>
+          We focus on the health, nutrition and wellbeing of
+          livestock through products that support their care
+          and productivity.
+        </p>
 
       </div>
 
@@ -289,11 +390,12 @@
 
             <span class="card-number">01</span>
 
-            <h3>Sourcing</h3>
+            <h3>Animal Health</h3>
 
             <p>
-              Working with farmers, producers and suppliers
-              to source quality agricultural produce.
+              Veterinary products and health solutions that
+              support livestock care, disease prevention
+              and responsible animal health management.
             </p>
 
           </div>
@@ -306,28 +408,12 @@
 
             <span class="card-number">02</span>
 
-            <h3>Trading and Supply</h3>
+            <h3>Animal Nutrition</h3>
 
             <p>
-              Connecting agricultural produce with food
-              businesses, processors, distributors and buyers.
-            </p>
-
-          </div>
-
-        </article>
-
-        <article class="business-card">
-
-          <div class="card-body">
-
-            <span class="card-number">03</span>
-
-            <h3>Processing and Value Addition</h3>
-
-            <p>
-              Creating more value through the processing,
-              preparation and packaging of agricultural products.
+              Nutritional products and supplements that help
+              support healthy development, growth and
+              productive livestock.
             </p>
 
           </div>
@@ -338,114 +424,87 @@
 
     </section>
 
-    <!-- OUR PRODUCTS -->
-    <section class="section businesses-section agriscience-solution-list" id="products">
+    <!-- ANIMALS WE SERVE -->
+    <section class="section businesses-section" id="animals">
 
       <div class="section-heading">
 
-        <p class="eyebrow">OUR PRODUCTS</p>
+        <p class="eyebrow">OUR ANIMALS</p>
 
-        <h2>From agricultural harvests to everyday food.</h2>
+        <h2>Solutions across three livestock groups.</h2>
 
         <p>
-          Our focus includes selected agricultural products
-          with value across food markets and processing.
+          Our animal health and nutrition focus covers
+          poultry, swine and ruminants.
         </p>
 
       </div>
 
-      <div class="business-grid">
+      <div class="animal-groups-grid">
 
-        <!-- RICE -->
-        <article class="business-card">
+        <!-- POULTRY -->
+        <article class="animal-group-card">
+
+          <img
+            src="animal-health-poultry.jpg"
+            alt="Healthy poultry on a farm"
+            loading="lazy">
 
           <div class="card-body">
-
-            <img
-              src="https://images.pexels.com/photos/7232901/pexels-photo-7232901.jpeg?auto=compress&cs=tinysrgb&w=900"
-              alt="Close-up of uncooked rice grains"
-              loading="lazy"
-              style="display:block;width:100%;height:140px;object-fit:cover;">
 
             <span class="card-number">01</span>
 
-            <h3>Rice</h3>
+            <h3>Poultry</h3>
 
             <p>
-              Sourcing and supplying rice for food markets,
-              distributors and other buyers.
+              Health and nutrition products supporting
+              the care and productivity of poultry.
             </p>
 
           </div>
 
         </article>
 
-        <!-- EGUSI -->
-        <article class="business-card">
+        <!-- SWINE -->
+        <article class="animal-group-card">
+
+          <img
+            src="animal-health-swine.jpg"
+            alt="Healthy pigs on a livestock farm"
+            loading="lazy">
 
           <div class="card-body">
-
-            <img
-              src="https://s.alicdn.com/@sc04/kf/A997986ada0d64edcbd61c7e204468d4fF.jpg"
-              alt="Shelled egusi melon seeds"
-              loading="lazy"
-              style="display:block;width:100%;height:140px;object-fit:cover;">
 
             <span class="card-number">02</span>
 
-            <h3>Melon Seed (Egusi)</h3>
+            <h3>Swine</h3>
 
             <p>
-              Sourcing and trading melon seeds for food
-              preparation, processing and distribution.
+              Health and nutrition solutions for the
+              wellbeing, growth and management of pigs.
             </p>
 
           </div>
 
         </article>
 
-        <!-- AKIDI -->
-        <article class="business-card">
+        <!-- RUMINANTS -->
+        <article class="animal-group-card">
+
+          <img
+            src="animal-health-ruminants.jpg"
+            alt="Cattle and other ruminant livestock"
+            loading="lazy">
 
           <div class="card-body">
-
-            <img
-              src="https://miro.medium.com/v2/resize:fit:1358/1*Nmap8T2_MzT7JUTFNm_sQA@2x.jpeg"
-              alt="Akidi beans drying on a woven tray"
-              loading="lazy"
-              style="display:block;width:100%;height:140px;object-fit:cover;">
 
             <span class="card-number">03</span>
 
-            <h3>Yam Bean (Akidi)</h3>
+            <h3>Ruminants</h3>
 
             <p>
-              Connecting producers and buyers of akidi,
-              an indigenous agricultural product with food value.
-            </p>
-
-          </div>
-
-        </article>
-
-        <!-- OIL PALM -->
-        <article class="business-card">
-
-          <div class="card-body">
-
-            <img
-              src="https://tastehub.decorexpro.com/images/article/thumb/715-0/2018/09/palmovoe-maslo-chto-eto-takoe-i-v-kakih-produktah-soderzhitsya-5.jpg"
-              alt="Fresh oil palm fruits"
-              loading="lazy"
-              style="display:block;width:100%;height:140px;object-fit:cover;">
-
-            <span class="card-number">04</span>
-
-            <h3>Oil Palm</h3>
-
-            <p>
-              Sourcing and supplying oil palm produce
-              for edible oil processing and other markets.
+              Animal health and nutritional support
+              for cattle, goats, sheep and other ruminants.
             </p>
 
           </div>
@@ -453,6 +512,31 @@
         </article>
 
       </div>
+
+    </section>
+
+    <!-- VISIT SOILEVA FARMCARE -->
+    <section class="animal-store-section" id="products">
+
+      <p class="eyebrow">OUR PRODUCTS</p>
+
+      <h2>Get the products your animals need.</h2>
+
+      <p>
+        Explore our range of animal health and nutrition
+        products through Soileva Farmcare, our agricultural
+        products store.
+      </p>
+
+      <a
+        href="https://flutterwave.com/store/soilevafarmcare"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="animal-store-button">
+
+        Visit Soileva Farmcare
+
+      </a>
 
     </section>
 
@@ -463,16 +547,16 @@
 
         <p class="eyebrow">LET'S WORK TOGETHER</p>
 
-        <h2>Good produce deserves good markets.</h2>
+        <h2>Let's support healthier livestock.</h2>
 
         <p>
-          Are you a farmer, agricultural producer,
-          processor or commodity buyer?
-          Let's discuss how we can work together.
+          Are you a poultry, swine or ruminant farmer?
+          Contact us to make an enquiry about our animal
+          health and nutrition solutions.
         </p>
 
         <a
-          href="https://wa.me/2349060485238?text=Hello%20Okafor%20Grain%20and%20Oilseeds.%20I%20would%20like%20to%20make%20an%20enquiry."
+          href="https://wa.me/2349060485238"
           target="_blank"
           rel="noopener noreferrer"
           class="primary-button light-button">
@@ -484,9 +568,10 @@
       </div>
 
       <div class="farmers-image">
-        <img src="grain.jpg"
-             alt="Agricultural produce"
-             loading="lazy">
+        <img
+          src="animal-health-farm.jpg"
+          alt="Livestock farmer receiving support at a farm"
+          loading="lazy">
       </div>
 
     </section>
@@ -542,8 +627,8 @@
           Okafor Farm Technology
         </a>
 
-        <a href="grain.html">
-          Okafor Grain &amp; Oilseeds
+        <a href="animal-health.html">
+          Okafor Animal Health
         </a>
 
         <a href="soileva/">
