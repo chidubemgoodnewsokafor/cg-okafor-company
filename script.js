@@ -342,7 +342,7 @@ showLink: true
 },
 
 {
-image: "hero-grain-oilseeds.jpg",
+image: "hero-animal-health.jpg",
 background: "#F1C400",
 textColor: "#074540",
 
@@ -351,7 +351,7 @@ title: "Okafor Animal<br>Health",
 description:
   "Solutions for healtheir livestocks.",
 
-link: "grain.html",
+link: "animal-health.html",
 showLink: true
 
 },
@@ -364,7 +364,7 @@ textColor: "#ffffff",
 title: "Soileva",
 
 description:
-  "We believe everyone deserves good nourishment and access to the products and solutions that help produce it.",
+  "Humans are meant to eat good food and access to the products and solutions that help produce it.",
 
 link: "soileva/",
 showLink: true
