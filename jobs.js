@@ -231,7 +231,7 @@ const companyJobs = [
 
 
   // =======================================================
-  // OKAFOR GRAIN AND OILSEEDS
+  // OKAFOR ANIMAL HEALTH
   // =======================================================
 
   {
@@ -239,7 +239,7 @@ const companyJobs = [
 
     title: "Procurement and Operations Officer",
 
-    division: "Okafor Grain and Oilseeds",
+    division: "Okafor Animal Health",
 
     category: "Procurement and Operations",
 
@@ -249,28 +249,28 @@ const companyJobs = [
       "Coordinate the sourcing and procurement of agricultural commodities while supporting quality control, inventory and operational activities.",
 
     responsibilities: [
-      "Identify and maintain relationships with commodity suppliers.",
-      "Coordinate agricultural produce sourcing and purchasing.",
-      "Assist with produce inspection and quality checks.",
-      "Monitor inventory and warehouse activities.",
-      "Coordinate transportation and commodity deliveries.",
-      "Maintain procurement and transaction records."
-    ],
+  "Identify and maintain relationships with veterinary and animal nutrition suppliers.",
+  "Coordinate the sourcing and procurement of animal health and nutrition products.",
+  "Assist with product inspection, quality checks, and expiry monitoring.",
+  "Monitor inventory, stock levels, and warehouse activities.",
+  "Coordinate product distribution and deliveries to customers.",
+  "Maintain procurement, inventory, and sales records."
+]
 
     qualifications: [
-      "OND, HND or B.Sc. in Agriculture, Agricultural Economics, Business Administration, Procurement or a related discipline.",
-      "Good negotiation and communication skills.",
-      "Basic inventory and record management skills.",
-      "Ability to coordinate suppliers and operational activities."
-    ],
+  "OND, HND or B.Sc. in Animal Science, Animal Health, Veterinary Technology, Agriculture, Business Administration or a related discipline.",
+  "Good negotiation, communication and interpersonal skills.",
+  "Basic inventory, stock control and record management skills.",
+  "Ability to coordinate suppliers, customers and operational activities."
+],
 
-    additionalSkills: [
-      "Commodity trading and agricultural sourcing.",
-      "Warehouse and logistics management.",
-      "Microsoft Excel.",
-      "Knowledge of grain and oilseed markets."
-    ]
-  },
+additionalSkills: [
+  "Knowledge of veterinary products and animal health supplies.",
+  "Understanding of animal nutrition products, feed supplements, vitamins and minerals.",
+  "Inventory, warehouse and product distribution management.",
+  "Microsoft Excel and basic computer skills.",
+  "Knowledge of livestock production and animal healthcare markets."
+]
 
 
   // =======================================================
