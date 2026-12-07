@@ -3897,3 +3897,25 @@ body.nav-open {
   }
 
 }
+
+/* =========================================================
+   GLOBAL PILL-SHAPED BUTTONS
+   ========================================================= */
+
+.primary-button,
+.hero-link,
+.light-button,
+.about-history-button {
+  border-radius: 100px !important;
+}
+
+/* Consistent button alignment */
+
+.primary-button,
+.hero-link,
+.light-button,
+.about-history-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
