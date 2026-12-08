@@ -316,7 +316,7 @@ const heroSlides = [
 
   {
     image: "hero-agriscience.jpg",
-    background: "#01998E",
+    background: "#074540",
     textColor: "#ffffff",
 
     title: "Okafor<br>Agriscience",
@@ -329,7 +329,7 @@ const heroSlides = [
 
   {
 image: "hero-farm-technology.jpg",
-background: "#360005",
+background: "#074540",
 textColor: "#ffffff",
 
 title: "Okafor Farm<br>Technology",
@@ -343,7 +343,7 @@ showLink: true
 
 {
 image: "hero-animal-health.jpg",
-background: "#F1C400",
+background: "#074540",
 textColor: "#074540",
 
 title: "Okafor Animal<br>Health",
@@ -358,7 +358,7 @@ showLink: true
 
 {
 image: "hero-soileva.jpg",
-background: "#43B02A",
+background: "#074540",
 textColor: "#ffffff",
 
 title: "Soileva",
