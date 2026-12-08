@@ -3919,3 +3919,630 @@ body.nav-open {
   align-items: center;
   justify-content: center;
 }
+
+
+/* =========================================================
+   C.G. OKAFOR CO.
+   NEW BRAND COLOUR SYSTEM — BODY ONLY
+   Deep Lagoon · Teal Wave · Aqua Silk
+   ========================================================= */
+
+:root {
+  --brand-deep: #0F2A2A;
+  --brand-wave: #00BFA6;
+  --brand-aqua: #D9FAF4;
+  --brand-white: #FFFFFF;
+
+  --body-text: #365451;
+  --muted-text: #647B77;
+
+  --soft: #F3FAF8;
+  --line: #D4EAE5;
+
+  --soft-teal: #EAF8F5;
+  --light-teal: #D9FAF4;
+
+  --shadow-soft: 0 12px 35px rgba(15,42,42,.07);
+  --shadow-card: 0 22px 55px rgba(15,42,42,.13);
+}
+
+
+/* =========================================================
+   GENERAL BODY COLOURS
+   ========================================================= */
+
+body {
+  color: var(--body-text);
+  background: var(--brand-white);
+}
+
+h2 {
+  color: var(--brand-deep);
+}
+
+::selection {
+  background: var(--brand-wave);
+  color: var(--brand-deep);
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline-color: var(--brand-wave);
+}
+
+.eyebrow {
+  color: var(--brand-wave);
+}
+
+.section-content p {
+  color: var(--body-text);
+}
+
+.large-text {
+  color: var(--brand-deep);
+}
+
+
+/* =========================================================
+   BUTTONS AND LINKS
+   ========================================================= */
+
+.primary-button {
+  background: var(--brand-deep);
+  color: var(--brand-aqua);
+  box-shadow: 0 8px 22px rgba(15,42,42,.14);
+}
+
+.primary-button:hover {
+  background: var(--brand-wave);
+  color: var(--brand-deep);
+  box-shadow: 0 12px 25px rgba(0,191,166,.2);
+}
+
+.text-link {
+  color: var(--brand-deep);
+}
+
+.text-link span {
+  color: var(--brand-wave);
+}
+
+
+/* =========================================================
+   IMAGE PLACEHOLDERS
+   ========================================================= */
+
+.placeholder-image {
+  background:
+    radial-gradient(
+      circle at 25% 25%,
+      rgba(0,191,166,.25),
+      transparent 35%
+    ),
+    linear-gradient(135deg,var(--brand-aqua),#B5E9DE);
+
+  color: var(--brand-deep);
+}
+
+
+/* =========================================================
+   COMPANY NUMBERS
+   ========================================================= */
+
+.company-numbers {
+  background: var(--brand-aqua);
+  border-color: rgba(15,42,42,.10);
+}
+
+.number-item {
+  border-color: rgba(15,42,42,.12);
+}
+
+.number-item:hover {
+  background: var(--brand-wave);
+}
+
+.number-item strong {
+  color: var(--brand-deep);
+}
+
+.number-item span {
+  color: var(--brand-deep);
+}
+
+
+/* =========================================================
+   ABOUT SECTION
+   ========================================================= */
+
+.circle-image {
+  background: var(--brand-aqua);
+  box-shadow: var(--shadow-soft);
+}
+
+
+/* =========================================================
+   WHAT WE DO
+   ========================================================= */
+
+.what-we-do-section {
+  background: var(--brand-aqua);
+  color: var(--brand-deep);
+}
+
+.what-we-do-heading .eyebrow,
+.subsection-heading .eyebrow {
+  color: var(--brand-wave);
+}
+
+.what-we-do-heading h2,
+.subsection-heading h3 {
+  color: var(--brand-deep);
+}
+
+.what-we-do-heading > p:last-child,
+.subsection-heading > p:last-child {
+  color: #365451;
+}
+
+
+/* =========================================================
+   PRODUCTS — ASYMMETRICAL COLOUR TREATMENT
+   ========================================================= */
+
+.products-track {
+  scrollbar-color: var(--brand-wave) rgba(15,42,42,.12);
+}
+
+.products-track::-webkit-scrollbar-track {
+  background: rgba(15,42,42,.10);
+}
+
+.products-track::-webkit-scrollbar-thumb {
+  background: var(--brand-wave);
+}
+
+.product-image {
+  background-color: #BFEDE3;
+}
+
+.product-image::after {
+  background: linear-gradient(
+    180deg,
+    rgba(15,42,42,0) 35%,
+    rgba(15,42,42,.42) 100%
+  );
+}
+
+.product-card-body {
+  background: var(--brand-white);
+  border-color: rgba(15,42,42,.10);
+  border-left-color: var(--brand-wave);
+  box-shadow: 0 14px 35px rgba(15,42,42,.10);
+}
+
+.product-card:nth-child(1) .product-card-body,
+.product-card:nth-child(2) .product-card-body,
+.product-card:nth-child(3) .product-card-body,
+.product-card:nth-child(4) .product-card-body,
+.product-card:nth-child(5) .product-card-body {
+  border-left-color: var(--brand-wave);
+}
+
+.product-card-body h4,
+.product-card:nth-child(1) h4,
+.product-card:nth-child(2) h4,
+.product-card:nth-child(3) h4,
+.product-card:nth-child(4) h4,
+.product-card:nth-child(5) h4 {
+  color: var(--brand-deep);
+}
+
+.product-card-body p {
+  color: #49625D;
+}
+
+.product-link {
+  color: #087D70;
+  border-color: var(--line);
+}
+
+.product-link span {
+  color: var(--brand-wave);
+}
+
+.products-scroll-note {
+  color: var(--muted-text);
+}
+
+.products-scroll-note span {
+  color: var(--brand-wave);
+}
+
+
+/* =========================================================
+   SERVICES — CONTRASTING COLOUR FIELD
+   ========================================================= */
+
+.our-services {
+  border-top-color: rgba(15,42,42,.15);
+  color: var(--brand-deep);
+}
+
+.our-services .subsection-heading .eyebrow {
+  color: var(--brand-wave) !important;
+}
+
+.our-services .subsection-heading h3 {
+  color: var(--brand-deep);
+}
+
+.our-services .subsection-heading > p:last-child {
+  color: #49625D;
+}
+
+.services-grid {
+  border-color: rgba(15,42,42,.16);
+}
+
+.service-item {
+  border-color: rgba(15,42,42,.16);
+}
+
+.service-item:hover {
+  background: var(--brand-aqua);
+}
+
+.service-icon {
+  background: var(--brand-aqua);
+  border-color: rgba(0,191,166,.35);
+}
+
+.service-icon svg {
+  color: #008F7E;
+}
+
+.service-item h4 {
+  color: var(--brand-deep);
+}
+
+.service-item p {
+  color: #49625D;
+}
+
+
+/* =========================================================
+   OUR BUSINESSES — DEEP LAGOON / AQUA
+   ========================================================= */
+
+.businesses-section {
+  background: var(--brand-white);
+}
+
+.businesses-section .eyebrow {
+  color: #008F7E;
+}
+
+.businesses-section .section-heading h2 {
+  color: var(--brand-deep);
+}
+
+.business-grid {
+  scrollbar-color: var(--brand-wave) var(--brand-aqua);
+}
+
+.business-grid::-webkit-scrollbar-track {
+  background: var(--brand-aqua);
+}
+
+.business-grid::-webkit-scrollbar-thumb {
+  background: var(--brand-wave);
+}
+
+.business-card {
+  background: var(--brand-deep);
+  color: var(--brand-deep);
+}
+
+.business-card:nth-child(1),
+.business-card:nth-child(2),
+.business-card:nth-child(3),
+.business-card:nth-child(4) {
+  --card-accent: var(--brand-wave);
+}
+
+.business-grid > .business-card:nth-child(3) {
+  background: var(--brand-deep) !important;
+  color: var(--brand-deep);
+}
+
+.business-card .card-body {
+  background: var(--brand-aqua);
+  color: var(--brand-deep);
+  border-left-color: var(--brand-wave);
+}
+
+.business-card .card-number {
+  color: #008F7E;
+}
+
+.business-card .card-body h3 {
+  color: var(--brand-deep);
+}
+
+.business-card .card-link {
+  color: #087D70;
+}
+
+
+/* =========================================================
+   CAROUSEL CONTROLS
+   ========================================================= */
+
+.card-carousel-button,
+.history-carousel-button {
+  border-color: rgba(15,42,42,.25);
+  background: var(--brand-aqua);
+  color: var(--brand-deep);
+}
+
+.card-carousel-button:hover,
+.history-carousel-button:hover {
+  background: var(--brand-deep);
+  border-color: var(--brand-deep);
+  color: var(--brand-aqua);
+}
+
+.card-carousel-button:focus-visible {
+  outline-color: var(--brand-wave);
+}
+
+
+/* =========================================================
+   FARMERS SECTION
+   ========================================================= */
+
+.farmers-section {
+  background: var(--brand-deep);
+  color: var(--brand-aqua);
+}
+
+.farmers-content .eyebrow {
+  color: var(--brand-wave);
+}
+
+.farmers-content h2 {
+  color: var(--brand-aqua);
+}
+
+.farmers-content > p:not(.eyebrow) {
+  color: rgba(217,250,244,.88);
+}
+
+.farmers-image {
+  background: var(--brand-aqua);
+}
+
+.light-button {
+  background: var(--brand-wave);
+  color: var(--brand-deep);
+}
+
+.light-button:hover {
+  background: var(--brand-aqua);
+  color: var(--brand-deep);
+}
+
+
+/* =========================================================
+   CAREERS SECTION
+   ========================================================= */
+
+.careers-section {
+  background: var(--brand-aqua);
+  color: var(--brand-deep);
+}
+
+.careers-content .eyebrow {
+  color: #008F7E;
+}
+
+.careers-content h2 {
+  color: var(--brand-deep);
+}
+
+.careers-content p:not(.eyebrow) {
+  color: #49625D;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.site-footer {
+  background: var(--brand-deep);
+  color: var(--brand-aqua);
+}
+
+.footer-column h4,
+.footer-social-label {
+  color: var(--brand-wave);
+}
+
+.footer-brand p,
+.footer-column a,
+.footer-whatsapp {
+  color: rgba(217,250,244,.78);
+}
+
+.footer-column a:hover,
+.footer-whatsapp:hover {
+  color: var(--brand-wave);
+}
+
+.footer-contact-social {
+  border-bottom-color: rgba(217,250,244,.16);
+}
+
+.social-link {
+  border-color: rgba(217,250,244,.25);
+  color: var(--brand-aqua);
+}
+
+.social-link:hover {
+  color: var(--brand-deep);
+  background: var(--brand-wave);
+  border-color: var(--brand-wave);
+}
+
+.social-placeholder:hover {
+  color: var(--brand-aqua);
+  background: transparent;
+  border-color: rgba(217,250,244,.25);
+}
+
+.footer-bottom {
+  color: rgba(217,250,244,.58);
+}
+
+
+/* =========================================================
+   ABOUT PAGE — CONTENT SECTIONS
+   Leave the existing about header styling unchanged.
+   ========================================================= */
+
+.about-continuation {
+  background: var(--brand-white);
+}
+
+.about-continuation-inner > .eyebrow,
+.history-cards-heading .eyebrow,
+.about-faq-heading .eyebrow {
+  color: #008F7E;
+}
+
+.about-continuation-inner > h1,
+.history-cards-heading h2,
+.about-faq-heading h2,
+.history-story-text h3 {
+  color: var(--brand-deep);
+}
+
+.about-continuation-copy p,
+.history-cards-heading > p:last-child,
+.about-faq-heading > p:last-child,
+.history-story-text p {
+  color: var(--body-text);
+}
+
+
+/* =========================================================
+   HISTORY CARDS — DEEP LAGOON
+   ========================================================= */
+
+.history-cards-section {
+  background: var(--brand-aqua);
+}
+
+.history-cards-grid {
+  scrollbar-color: var(--brand-wave) rgba(15,42,42,.12);
+}
+
+.history-cards-grid::-webkit-scrollbar-track {
+  background: rgba(15,42,42,.10);
+}
+
+.history-cards-grid::-webkit-scrollbar-thumb {
+  background: var(--brand-wave);
+}
+
+.history-card {
+  background: var(--brand-deep);
+  color: var(--brand-aqua);
+}
+
+.history-card-image {
+  background: var(--brand-aqua);
+}
+
+.history-card-body h3 {
+  color: var(--brand-aqua);
+}
+
+.history-card-body span {
+  color: var(--brand-wave);
+}
+
+.history-carousel-button {
+  border-color: var(--brand-deep);
+}
+
+
+/* =========================================================
+   FAQ
+   ========================================================= */
+
+.about-faq-section {
+  background: var(--brand-white);
+}
+
+.about-faq-list,
+.about-faq-item {
+  border-color: var(--line);
+}
+
+.about-faq-item summary {
+  color: var(--brand-deep);
+}
+
+.faq-icon {
+  color: #008F7E;
+}
+
+.about-faq-answer p,
+.job-card .about-faq-answer li {
+  color: var(--body-text);
+}
+
+.faq-business-link {
+  color: #008F7E;
+}
+
+.faq-business-link:hover {
+  color: var(--brand-deep);
+}
+
+.job-card .job-status {
+  color: #008F7E;
+}
+
+
+/* =========================================================
+   HISTORY STORY ENDING
+   ========================================================= */
+
+.history-story-ending {
+  background: var(--brand-deep);
+  color: var(--brand-aqua);
+}
+
+.history-story-ending .eyebrow,
+.history-story-ending h3:last-child {
+  color: var(--brand-wave);
+}
+
+.history-story-ending h3 {
+  color: var(--brand-aqua);
+}
+
+.history-story-ending p:not(.eyebrow) {
+  color: rgba(217,250,244,.86);
+}
+
+
+/* =========================================================
+   END — BODY COLOUR REDESIGN
+   Hero, navigation, floating menu and logo untouched.
+   ========================================================= */
