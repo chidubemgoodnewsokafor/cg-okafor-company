@@ -344,7 +344,7 @@ showLink: true
 {
 image: "hero-animal-health.jpg",
 background: "#074540",
-textColor: "#074540",
+textColor: "#ffffff",
 
 title: "Okafor Animal<br>Health",
 
