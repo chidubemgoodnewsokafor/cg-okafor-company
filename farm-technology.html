@@ -7,7 +7,8 @@
   <meta name="theme-color" content="#1E292B">
 
   <title>Okafor Farm Technology | C.G. Okafor Co.</title>
-  <meta name="description" content="Farm design, construction, equipment and automation solutions from Okafor Farm Technology.">
+
+  <meta name="description" content="Explore farm design, construction, equipment and automation solutions from Okafor Farm Technology.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,808 +17,133 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
-    /* ==================================================
-       OKAFOR FARM TECHNOLOGY
-       DIVISION PAGE DESIGN
-       ================================================== */
+    /* FARM TECHNOLOGY COLOUR IDENTITY */
 
     .farm-technology-page {
-      --ft-dark: #1E292B;
-      --ft-deep: #10191B;
-      --ft-accent: #00A99A;
-      --ft-light: #D9FAF4;
-      --ft-muted: #687477;
-      --ft-paper: #F3F6F5;
-      font-family: 'Comfortaa', sans-serif;
-      color: var(--ft-dark);
-      overflow-x: hidden;
+      --division-color: #1E292B;
+      --division-accent: #D9FAF4;
+      --division-light: #F1F6F5;
+      --division-text: #1E292B;
     }
 
-    .farm-technology-page *,
-    .farm-technology-page *::before,
-    .farm-technology-page *::after {
-      box-sizing: border-box;
+    .farm-technology-page .eyebrow {
+      color: var(--division-color);
     }
 
-    .farm-technology-page img {
-      display: block;
+    .farm-technology-page .agriscience-icon-panel {
+      background: var(--division-light);
+    }
+
+    .farm-technology-page .business-card {
+      border-color: rgba(30,41,43,.09);
+    }
+
+    .farm-technology-page .card-number {
+      color: var(--division-color);
+    }
+
+    .farm-technology-page .business-card h3,
+    .farm-technology-page .about-section h2,
+    .farm-technology-page .section-heading h2 {
+      color: var(--division-color);
+    }
+
+    .farm-technology-page .farmers-section {
+      background: var(--division-color);
+      color: #fff;
+    }
+
+    .farm-technology-page .farmers-section .eyebrow {
+      color: var(--division-accent);
+    }
+
+    .farm-technology-page .farmers-section h2 {
+      color: #fff;
+    }
+
+    .farm-technology-page .farmers-section p {
+      color: rgba(255,255,255,.8);
+    }
+
+    .farm-technology-page .farmers-section .primary-button {
+      background: var(--division-accent);
+      color: var(--division-color);
+    }
+
+    .farm-technology-page .farmers-section .primary-button:hover {
+      background: #fff;
+    }
+
+    .farm-technology-page .business-card .card-image {
+      height: 245px;
+      overflow: hidden;
+    }
+
+    .farm-technology-page .business-card .card-image img {
       width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .5s ease;
+    }
+
+    .farm-technology-page .business-card:hover .card-image img {
+      transform: scale(1.05);
+    }
+
+    .farm-technology-page .farmers-image img {
+      width: 100%;
+      height: 100%;
+      min-height: 350px;
       object-fit: cover;
     }
 
-    .farm-technology-page a {
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .farm-technology-page .ft-eyebrow {
-      color: var(--ft-accent);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 2.4px;
-      line-height: 1.8;
-      margin: 0 0 18px;
-      text-transform: uppercase;
-    }
-
-    .farm-technology-page .ft-heading {
-      font-size: clamp(30px, 4vw, 49px);
-      font-weight: 700;
-      line-height: 1.25;
-      letter-spacing: -1.8px;
-      margin: 0;
-    }
-
-    .farm-technology-page .ft-copy {
-      color: var(--ft-muted);
-      font-size: 13px;
-      line-height: 2;
-    }
-
-    .farm-technology-page .ft-container {
-      width: min(1180px, 84%);
-      margin: 0 auto;
-    }
-
-    /* HERO — PRESERVED */
-
-    .farm-technology-page .farm-technology-page-hero {
-      min-height: 650px;
-      background:
-        linear-gradient(
-          90deg,
-          rgba(3, 43, 39, .91) 0%,
-          rgba(3, 43, 39, .75) 48%,
-          rgba(3, 43, 39, .30) 100%
-        ),
-        url("hero-farm-technology.jpg") center 45% / cover no-repeat;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      padding: 110px 8% 100px;
-      position: relative;
-      isolation: isolate;
-    }
-
-    .farm-technology-page .farm-technology-page-hero::before,
-    .farm-technology-page .farm-technology-page-hero::after {
-      content: "";
-      position: absolute;
-      border: 1px solid rgba(255,255,255,.12);
-      border-radius: 50%;
-      right: -100px;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: -1;
-    }
-
-    .farm-technology-page .farm-technology-page-hero::before {
-      width: 480px;
-      height: 480px;
-    }
-
-    .farm-technology-page .farm-technology-page-hero::after {
-      width: 340px;
-      height: 340px;
-      right: -30px;
-    }
-
-    .farm-technology-page .farm-technology-hero-content {
-      max-width: 850px;
-    }
-
-    .farm-technology-page .farm-technology-hero-eyebrow {
-      color: var(--ft-light);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      line-height: 1.7;
-      margin: 0 0 20px;
-    }
-
-    .farm-technology-page .farm-technology-page-hero h1 {
-      color: #fff;
-      font-size: clamp(42px, 7vw, 82px);
-      line-height: 1.12;
-      letter-spacing: -3px;
-      font-weight: 700;
-      max-width: 800px;
-      margin: 0;
-    }
-
-    .farm-technology-page .farm-technology-hero-bottom {
-      position: absolute;
-      bottom: 38px;
-      left: 8%;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      font-size: 10px;
-      letter-spacing: 2px;
-      font-weight: 700;
-      color: rgba(255,255,255,.85);
-    }
-
-    .farm-technology-page .farm-technology-hero-bottom span {
-      display: block;
-      width: 40px;
-      height: 1px;
-      background: var(--ft-light);
-    }
-
-    /* INTRO STRIP */
-
-    .farm-technology-page .ft-intro {
-      padding: 76px 0;
-      background: #fff;
-    }
-
-    .farm-technology-page .ft-intro-inner {
-      display: grid;
-      grid-template-columns: .85fr 1.15fr;
-      align-items: center;
-      gap: 80px;
-    }
-
-    .farm-technology-page .ft-intro h2 {
-      font-size: clamp(27px, 3.5vw, 42px);
-      line-height: 1.35;
-      letter-spacing: -1.5px;
-      margin: 0;
-    }
-
-    .farm-technology-page .ft-intro-copy {
-      border-left: 2px solid var(--ft-accent);
-      padding-left: 28px;
-    }
-
-    .farm-technology-page .ft-intro-copy p {
-      color: var(--ft-muted);
-      font-size: 13px;
-      line-height: 2.1;
-      margin: 0;
-    }
-
-    /* CORE SERVICES */
-
-    .farm-technology-page .ft-services {
-      background: var(--ft-paper);
-      padding: 95px 0 105px;
-    }
-
-    .farm-technology-page .ft-section-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 35px;
-      margin-bottom: 42px;
-    }
-
-    .farm-technology-page .ft-section-top > div:first-child {
-      max-width: 620px;
-    }
-
-    .farm-technology-page .ft-section-top .ft-copy {
-      max-width: 390px;
-      margin: 0 0 4px;
-    }
-
-    .farm-technology-page .ft-services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .farm-technology-page .ft-service-card {
-      background: #fff;
+    .farm-technology-page .farmers-section {
       overflow: hidden;
-      border-radius: 5px;
-      transition: transform .3s ease, box-shadow .3s ease;
     }
 
-    .farm-technology-page .ft-service-card:hover {
-      transform: translateY(-7px);
-      box-shadow: 0 20px 45px rgba(16,25,27,.12);
+    .farm-technology-page .agriscience-solution-list .business-card {
+      border-top: 3px solid var(--division-color);
     }
 
-    .farm-technology-page .ft-service-image {
-      height: 260px;
-      overflow: hidden;
-      position: relative;
+    .farm-technology-page .agriscience-development .business-card {
+      border-top: 3px solid var(--division-color);
     }
 
-    .farm-technology-page .ft-service-image img {
-      height: 100%;
-      transition: transform .6s ease;
-    }
-
-    .farm-technology-page .ft-service-card:hover .ft-service-image img {
-      transform: scale(1.06);
-    }
-
-    .farm-technology-page .ft-service-body {
-      padding: 29px 27px 32px;
-    }
-
-    .farm-technology-page .ft-service-number {
-      color: var(--ft-accent);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      display: block;
-      margin-bottom: 16px;
-    }
-
-    .farm-technology-page .ft-service-body h3 {
-      font-size: 21px;
-      line-height: 1.4;
-      margin: 0 0 13px;
-    }
-
-    .farm-technology-page .ft-service-body p {
-      color: var(--ft-muted);
-      font-size: 12px;
-      line-height: 2;
-      margin: 0;
-    }
-
-    /* FEATURE IMAGE SECTION */
-
-    .farm-technology-page .ft-feature {
-      background: var(--ft-dark);
-      color: #fff;
-      padding: 100px 0;
-    }
-
-    .farm-technology-page .ft-feature-inner {
-      display: grid;
-      grid-template-columns: 1.05fr .95fr;
-      align-items: center;
-      gap: 75px;
-    }
-
-    .farm-technology-page .ft-feature-image {
-      height: 490px;
-      position: relative;
-    }
-
-    .farm-technology-page .ft-feature-image img {
-      height: 100%;
-      border-radius: 4px;
-    }
-
-    .farm-technology-page .ft-feature-image::after {
-      content: "";
-      position: absolute;
-      width: 110px;
-      height: 110px;
-      right: -16px;
-      bottom: -16px;
-      border-right: 2px solid var(--ft-accent);
-      border-bottom: 2px solid var(--ft-accent);
-      pointer-events: none;
-    }
-
-    .farm-technology-page .ft-feature-content {
-      max-width: 490px;
-    }
-
-    .farm-technology-page .ft-feature-content .ft-heading {
-      color: #fff;
-    }
-
-    .farm-technology-page .ft-feature-content > p:not(.ft-eyebrow) {
-      color: rgba(255,255,255,.68);
-      font-size: 13px;
-      line-height: 2.1;
-      margin: 22px 0 30px;
-    }
-
-    .farm-technology-page .ft-feature-list {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 17px 22px;
-      padding: 0;
-      margin: 0;
-      list-style: none;
-    }
-
-    .farm-technology-page .ft-feature-list li {
-      color: rgba(255,255,255,.88);
-      font-size: 11px;
-      line-height: 1.7;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .farm-technology-page .ft-feature-list li::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      flex: 0 0 7px;
-      background: var(--ft-accent);
-      border-radius: 50%;
-    }
-
-    /* SYSTEMS */
-
-    .farm-technology-page .ft-systems {
-      padding: 100px 0;
+    .farm-technology-page .agriscience-process-grid .business-card {
       background: #fff;
     }
 
-    .farm-technology-page .ft-systems-heading {
-      max-width: 700px;
-      margin-bottom: 45px;
+    .farm-technology-page .agriscience-process-grid .card-number {
+      color: var(--division-color);
     }
 
-    .farm-technology-page .ft-systems-layout {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 50px;
-      align-items: stretch;
+    .farm-technology-page .agriscience-products {
+      background: var(--division-color);
     }
 
-    .farm-technology-page .ft-systems-photo {
-      min-height: 510px;
-      overflow: hidden;
-      border-radius: 4px;
-    }
-
-    .farm-technology-page .ft-systems-photo img {
-      height: 100%;
-      min-height: 510px;
-    }
-
-    .farm-technology-page .ft-systems-list {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0 25px;
-    }
-
-    .farm-technology-page .ft-system-item {
-      padding: 22px 0;
-      border-bottom: 1px solid #E5EBE9;
-    }
-
-    .farm-technology-page .ft-system-item span {
-      color: var(--ft-accent);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-    }
-
-    .farm-technology-page .ft-system-item h3 {
-      font-size: 15px;
-      line-height: 1.5;
-      margin: 10px 0 8px;
-    }
-
-    .farm-technology-page .ft-system-item p {
-      color: var(--ft-muted);
-      font-size: 11px;
-      line-height: 1.9;
-      margin: 0;
-    }
-
-    /* FARM TYPES */
-
-    .farm-technology-page .ft-farm-types {
-      background: var(--ft-paper);
-      padding: 100px 0;
-    }
-
-    .farm-technology-page .ft-types-heading {
-      max-width: 700px;
-      margin-bottom: 42px;
-    }
-
-    .farm-technology-page .ft-types-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 15px;
-    }
-
-    .farm-technology-page .ft-type-card {
-      background: #fff;
-      padding: 25px 20px 27px;
-      border-top: 3px solid var(--ft-accent);
-      min-height: 205px;
-      transition: transform .25s ease, box-shadow .25s ease;
-    }
-
-    .farm-technology-page .ft-type-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 14px 30px rgba(16,25,27,.08);
-    }
-
-    .farm-technology-page .ft-type-card span {
-      color: var(--ft-accent);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-    }
-
-    .farm-technology-page .ft-type-card h3 {
-      font-size: 15px;
-      line-height: 1.5;
-      margin: 22px 0 10px;
-    }
-
-    .farm-technology-page .ft-type-card p {
-      color: var(--ft-muted);
-      font-size: 10px;
-      line-height: 1.9;
-      margin: 0;
-    }
-
-    /* PROJECT IMAGE BAND */
-
-    .farm-technology-page .ft-gallery {
-      padding: 90px 0;
-      background: #fff;
-    }
-
-    .farm-technology-page .ft-gallery-heading {
-      margin-bottom: 35px;
-    }
-
-    .farm-technology-page .ft-gallery-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 1fr 1fr;
-      grid-template-rows: 230px 230px;
-      gap: 14px;
-    }
-
-    .farm-technology-page .ft-gallery-item {
-      position: relative;
-      overflow: hidden;
-      border-radius: 3px;
-      background: var(--ft-dark);
-    }
-
-    .farm-technology-page .ft-gallery-item:first-child {
-      grid-row: span 2;
-    }
-
-    .farm-technology-page .ft-gallery-item img {
-      height: 100%;
-      opacity: .9;
-      transition: transform .6s ease;
-    }
-
-    .farm-technology-page .ft-gallery-item:hover img {
-      transform: scale(1.06);
-    }
-
-    .farm-technology-page .ft-gallery-label {
-      position: absolute;
-      left: 20px;
-      bottom: 18px;
+    .farm-technology-page .agriscience-products .farmers-content {
       color: #fff;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: .5px;
-      text-shadow: 0 2px 8px rgba(0,0,0,.5);
     }
 
-    /* CONTACT */
+    .farm-technology-page .agriscience-products .farmers-content .eyebrow {
+      color: var(--division-accent);
+    }
 
-    .farm-technology-page .farm-contact-section {
-      background:
-        linear-gradient(90deg, rgba(16,25,27,.96), rgba(16,25,27,.84)),
-        url("farm-contact-background.jpg") center / cover no-repeat;
+    .farm-technology-page .agriscience-products .farmers-content h2 {
       color: #fff;
-      padding: 100px 8%;
-      text-align: center;
     }
 
-    .farm-technology-page .farm-contact-section .eyebrow {
-      color: var(--ft-light);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      margin: 0 0 20px;
+    .farm-technology-page .agriscience-products .farmers-content p {
+      color: rgba(255,255,255,.8);
     }
 
-    .farm-technology-page .farm-contact-section h2 {
-      color: #fff;
-      max-width: 800px;
-      margin: 0 auto 20px;
-      font-size: clamp(30px, 4.5vw, 52px);
-      line-height: 1.3;
-      letter-spacing: -1.5px;
-    }
-
-    .farm-technology-page .farm-contact-section p {
-      color: rgba(255,255,255,.75);
-      max-width: 650px;
-      font-size: 12px;
-      line-height: 2;
-      margin: 0 auto 30px;
-    }
-
-    .farm-technology-page .farm-contact-button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 16px 27px;
-      border-radius: 3px;
-      background: var(--ft-light);
-      color: var(--ft-dark);
-      font-size: 11px;
-      font-weight: 700;
-      text-decoration: none;
-      transition: .25s ease;
-    }
-
-    .farm-technology-page .farm-contact-button:hover {
-      background: #fff;
-      transform: translateY(-3px);
-    }
-
-    /* RESPONSIVE */
-
-    @media (max-width: 1000px) {
-      .farm-technology-page .ft-types-grid {
-        grid-template-columns: repeat(3, 1fr);
+    @media (max-width: 700px) {
+      .farm-technology-page .business-card .card-image {
+        height: 230px;
       }
 
-      .farm-technology-page .ft-feature-inner {
-        gap: 45px;
-      }
-
-      .farm-technology-page .ft-systems-layout {
-        gap: 30px;
-      }
-    }
-
-    @media (max-width: 760px) {
-      .farm-technology-page .ft-container {
-        width: 88%;
-      }
-
-      .farm-technology-page .ft-intro-inner,
-      .farm-technology-page .ft-feature-inner,
-      .farm-technology-page .ft-systems-layout {
-        grid-template-columns: 1fr;
-        gap: 30px;
-      }
-
-      .farm-technology-page .ft-intro {
-        padding: 65px 0;
-      }
-
-      .farm-technology-page .ft-intro-copy {
-        padding-left: 20px;
-      }
-
-      .farm-technology-page .ft-section-top {
-        display: block;
-      }
-
-      .farm-technology-page .ft-section-top .ft-copy {
-        margin-top: 18px;
-      }
-
-      .farm-technology-page .ft-services-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .farm-technology-page .ft-feature {
-        padding: 75px 0;
-      }
-
-      .farm-technology-page .ft-feature-image {
-        height: 360px;
-      }
-
-      .farm-technology-page .ft-systems-photo,
-      .farm-technology-page .ft-systems-photo img {
-        min-height: 340px;
-      }
-
-      .farm-technology-page .ft-types-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .farm-technology-page .ft-gallery-grid {
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: 250px 180px 180px;
-      }
-
-      .farm-technology-page .ft-gallery-item:first-child {
-        grid-column: span 2;
-        grid-row: auto;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .farm-technology-page .farm-technology-page-hero {
-        min-height: 520px;
-        padding: 100px 7%;
-        background-position: center center;
-      }
-
-      .farm-technology-page .farm-technology-page-hero h1 {
-        font-size: clamp(39px, 11vw, 58px);
-        letter-spacing: -2px;
-      }
-
-      .farm-technology-page .farm-technology-page-hero::before {
-        width: 300px;
-        height: 300px;
-        right: -180px;
-      }
-
-      .farm-technology-page .farm-technology-page-hero::after {
-        width: 220px;
-        height: 220px;
-        right: -140px;
-      }
-
-      .farm-technology-page .farm-technology-hero-bottom {
-        left: 7%;
-        font-size: 8px;
-        letter-spacing: 1.3px;
-      }
-
-      .farm-technology-page .ft-container {
-        width: 100%;
-      }
-
-      .farm-technology-page .ft-intro,
-      .farm-technology-page .ft-systems,
-      .farm-technology-page .ft-farm-types,
-      .farm-technology-page .ft-gallery {
-        padding: 65px 0;
-      }
-
-      .farm-technology-page .ft-intro-inner,
-      .farm-technology-page .ft-section-top,
-      .farm-technology-page .ft-systems-heading,
-      .farm-technology-page .ft-types-heading,
-      .farm-technology-page .ft-gallery-heading {
-        width: 86%;
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .farm-technology-page .ft-intro-inner {
-        gap: 22px;
-      }
-
-      .farm-technology-page .ft-intro-copy {
-        padding-left: 18px;
-      }
-
-      .farm-technology-page .ft-services {
-        padding: 70px 0;
-      }
-
-      .farm-technology-page .ft-section-top {
-        margin-bottom: 30px;
-      }
-
-      .farm-technology-page .ft-services-grid {
-        grid-template-columns: 1fr;
-        gap: 18px;
-      }
-
-      .farm-technology-page .ft-service-card {
-        border-radius: 0;
-      }
-
-      .farm-technology-page .ft-service-image {
-        height: 245px;
-      }
-
-      .farm-technology-page .ft-service-body {
-        padding: 25px 7%;
-      }
-
-      .farm-technology-page .ft-feature {
-        padding: 65px 0 75px;
-      }
-
-      .farm-technology-page .ft-feature-inner {
-        gap: 35px;
-      }
-
-      .farm-technology-page .ft-feature-image {
-        height: 300px;
-        width: 93%;
-      }
-
-      .farm-technology-page .ft-feature-content {
-        width: 86%;
-        margin: 0 auto;
-      }
-
-      .farm-technology-page .ft-feature-list {
-        gap: 14px;
-      }
-
-      .farm-technology-page .ft-systems-layout {
-        gap: 25px;
-      }
-
-      .farm-technology-page .ft-systems-photo,
-      .farm-technology-page .ft-systems-photo img {
-        min-height: 280px;
-        height: 280px;
-      }
-
-      .farm-technology-page .ft-systems-list {
-        width: 86%;
-        margin: 0 auto;
-        gap: 0 18px;
-      }
-
-      .farm-technology-page .ft-types-grid {
-        width: 86%;
-        margin: 0 auto;
-        grid-template-columns: 1fr 1fr;
-        gap: 12px;
-      }
-
-      .farm-technology-page .ft-type-card {
-        min-height: 190px;
-        padding: 21px 16px;
-      }
-
-      .farm-technology-page .ft-gallery-grid {
-        width: 100%;
-        grid-template-rows: 240px 160px 160px;
-        gap: 7px;
-      }
-
-      .farm-technology-page .ft-gallery-item {
-        border-radius: 0;
-      }
-
-      .farm-technology-page .ft-gallery-label {
-        left: 12px;
-        bottom: 12px;
-        font-size: 9px;
-      }
-
-      .farm-technology-page .farm-contact-section {
-        padding: 75px 7%;
-      }
-    }
-
-    @media (max-width: 380px) {
-      .farm-technology-page .ft-systems-list {
-        grid-template-columns: 1fr;
-      }
-
-      .farm-technology-page .ft-types-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .farm-technology-page .ft-type-card {
-        min-height: auto;
+      .farm-technology-page .farmers-section .farmers-image img {
+        min-height: 270px;
       }
     }
   </style>
@@ -829,7 +155,9 @@
   <button class="menu-button" aria-label="Open menu" aria-expanded="false" type="button">
     <img src="okafor-menu-logo.png" alt="Okafor">
     <span></span><span></span><span></span>
+
     <span class="menu-label menu-label-menu">MENU</span>
+
     <span class="menu-label menu-label-slogan">
       <span>better farming,</span>
       <span>Food for all</span>
@@ -838,389 +166,629 @@
 
   <!-- SHARED CORPORATE NAVIGATION -->
   <nav class="main-nav" aria-hidden="true">
+
     <div class="nav-header">
+
       <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/index.html"
          class="nav-logo-link"
          aria-label="Go to C.G. Okafor Co. homepage">
-        <img src="okafor-menu-logo.png" alt="C.G. Okafor Co." class="nav-logo">
+
+        <img src="okafor-menu-logo.png"
+             alt="C.G. Okafor Co."
+             class="nav-logo">
       </a>
-      <button class="nav-close" type="button" aria-label="Close menu">×</button>
+
+      <button class="nav-close" type="button" aria-label="Close menu">
+        ×
+      </button>
+
     </div>
 
+    <!-- LEVEL 1 -->
     <div class="nav-panel nav-panel-main active">
-      <button class="nav-item nav-has-children" data-target="about-panel" type="button">
+
+      <button class="nav-item nav-has-children"
+              data-target="about-panel"
+              type="button">
+
         <span>ABOUT US</span>
         <span class="nav-arrow">›</span>
+
       </button>
+
       <div class="nav-divider"></div>
+
       <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/careers.html"
-         class="nav-item nav-direct">CAREERS</a>
+         class="nav-item nav-direct">
+        CAREERS
+      </a>
+
       <a href="https://wa.me/2349060485238?text=Hello%20C.G.%20Okafor%20Co."
-         class="nav-item nav-direct" target="_blank" rel="noopener noreferrer">CONTACT US</a>
+         class="nav-item nav-direct"
+         target="_blank"
+         rel="noopener noreferrer">
+        CONTACT US
+      </a>
+
     </div>
 
+    <!-- ABOUT US -->
     <div class="nav-panel" id="about-panel">
+
       <button class="nav-back" type="button" data-back="main">
         <span>←</span>
         <span>ABOUT US</span>
       </button>
+
       <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/about.html"
-         class="nav-item nav-direct">About Us Overview</a>
-      <a href="about.html#our-history" class="nav-item nav-direct">Our History</a>
+         class="nav-item nav-direct">
+        About Us Overview
+      </a>
+
+      <a href="about.html#our-history"
+         class="nav-item nav-direct">
+        Our History
+      </a>
+
     </div>
   </nav>
 
   <main>
 
-    <!-- HERO -->
+    <!-- FARM TECHNOLOGY HERO -->
     <section class="farm-technology-page-hero" id="top">
+
       <div class="farm-technology-hero-content">
-        <p class="farm-technology-hero-eyebrow">C.G. OKAFOR CO. BUSINESS</p>
-        <h1>Okafor Farm Technology</h1>
+
+        <p class="farm-technology-hero-eyebrow">
+          C.G. OKAFOR CO. BUSINESS
+        </p>
+
+        <h1>
+          Okafor Farm Technology
+        </h1>
+
       </div>
+
       <div class="farm-technology-hero-bottom">
         <span></span>
         TECHNOLOGY FOR BETTER FARM OPERATIONS
       </div>
+
     </section>
 
-    <!-- INTRODUCTION -->
-    <section class="ft-intro">
-      <div class="ft-container ft-intro-inner">
-        <div>
-          <p class="ft-eyebrow">FARM DESIGN. EQUIPMENT. AUTOMATION.</p>
-          <h2>Building better systems for modern farming.</h2>
-        </div>
-        <div class="ft-intro-copy">
-          <p>
-            We provide farm development and technology solutions that help
-            farmers plan, equip and improve their operations. From the farm
-            building to the equipment inside it, we focus on practical systems
-            that make everyday farm management more efficient.
-          </p>
-        </div>
+
+    <!-- THREE FOCUS AREAS -->
+    <section class="section businesses-section" id="focus">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">OUR AREAS OF FOCUS</p>
+
+        <h2>We build farms. We make them work better.</h2>
+
+        <p>
+          We bring together farm design and construction, equipment
+          installation and automation to support efficient farm operations.
+        </p>
+
       </div>
-    </section>
 
-    <!-- MAIN SERVICES -->
-    <section class="ft-services" id="products">
-      <div class="ft-container">
-        <div class="ft-section-top">
-          <div>
-            <p class="ft-eyebrow">WHAT WE DO</p>
-            <h2 class="ft-heading">Farm solutions from the ground up.</h2>
-          </div>
-          <p class="ft-copy">
-            We bring together the structures, equipment and technology
-            needed to support productive farm operations.
-          </p>
-        </div>
+      <div class="business-grid agriscience-focus-grid">
 
-        <div class="ft-services-grid">
+        <article class="business-card">
 
-          <article class="ft-service-card">
-            <div class="ft-service-image">
-              <img src="farm-design-construction.jpg"
-                   alt="Modern poultry farm building and housing"
-                   loading="lazy">
-            </div>
-            <div class="ft-service-body">
-              <span class="ft-service-number">01 / FARM DEVELOPMENT</span>
-              <h3>Farm Design and Construction</h3>
-              <p>
-                Farm layouts, building designs and construction solutions
-                planned around animal housing, workflow, capacity and
-                the practical needs of each operation.
-              </p>
-            </div>
-          </article>
-
-          <article class="ft-service-card">
-            <div class="ft-service-image">
-              <img src="farm-equipment.jpg"
-                   alt="Farm equipment and livestock housing systems"
-                   loading="lazy">
-            </div>
-            <div class="ft-service-body">
-              <span class="ft-service-number">02 / FARM EQUIPMENT</span>
-              <h3>Farm Equipment and Systems</h3>
-              <p>
-                Equipment for feeding, watering, ventilation, heating,
-                egg collection and waste management to support daily
-                farm activities.
-              </p>
-            </div>
-          </article>
-
-          <article class="ft-service-card">
-            <div class="ft-service-image">
-              <img src="farm-automation.jpg"
-                   alt="Automated poultry farm control system"
-                   loading="lazy">
-            </div>
-            <div class="ft-service-body">
-              <span class="ft-service-number">03 / FARM AUTOMATION</span>
-              <h3>Farm Automation</h3>
-              <p>
-                Automated equipment and control systems that reduce
-                repetitive manual tasks and make farm operations
-                easier to manage.
-              </p>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURED FARM TECHNOLOGY -->
-    <section class="ft-feature">
-      <div class="ft-container ft-feature-inner">
-        <div class="ft-feature-image">
-          <img src="farm-ventilation.jpg"
-               alt="Ventilation and cooling system inside a poultry house"
-               loading="lazy">
-        </div>
-
-        <div class="ft-feature-content">
-          <p class="ft-eyebrow">INTEGRATED FARM SYSTEMS</p>
-          <h2 class="ft-heading">The right systems make a difference.</h2>
-          <p>
-            A well-equipped farm depends on systems that work together.
-            We help identify and provide suitable equipment for the
-            different activities that keep a farm running.
-          </p>
-
-          <ul class="ft-feature-list">
-            <li>Cooling and ventilation</li>
-            <li>Heating and brooding</li>
-            <li>Automated feeding</li>
-            <li>Water supply systems</li>
-            <li>Egg collection</li>
-            <li>Manure management</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- SYSTEMS AND EQUIPMENT -->
-    <section class="ft-systems" id="systems">
-      <div class="ft-container">
-        <div class="ft-systems-heading">
-          <p class="ft-eyebrow">EQUIPMENT AND APPLICATIONS</p>
-          <h2 class="ft-heading">Essential systems for everyday farm operations.</h2>
-          <p class="ft-copy">
-            From environmental control to feed and water delivery,
-            each system supports an important part of farm management.
-          </p>
-        </div>
-
-        <div class="ft-systems-layout">
-          <div class="ft-systems-photo">
-            <img src="farm-feeding-system.jpg"
-                 alt="Automated feeding equipment in a livestock farm"
+          <div class="card-image">
+            <img src="farm-design-construction.jpg"
+                 alt="Modern poultry farm building"
                  loading="lazy">
           </div>
 
-          <div class="ft-systems-list">
+          <div class="card-body">
 
-            <article class="ft-system-item">
-              <span>01</span>
-              <h3>Cooling and Ventilation</h3>
-              <p>Fans, air inlets, cooling pads and environmental controls.</p>
-            </article>
+            <span class="card-number">01</span>
 
-            <article class="ft-system-item">
-              <span>02</span>
-              <h3>Heating and Brooding</h3>
-              <p>Brooders and heating systems for chicks and piglets.</p>
-            </article>
+            <h3>Farm design and construction</h3>
 
-            <article class="ft-system-item">
-              <span>03</span>
-              <h3>Feeding Systems</h3>
-              <p>Feeders, feed pans, silos, augers and feed distribution.</p>
-            </article>
-
-            <article class="ft-system-item">
-              <span>04</span>
-              <h3>Watering Systems</h3>
-              <p>Drinkers, tanks, pumps, filters and water pipelines.</p>
-            </article>
-
-            <article class="ft-system-item">
-              <span>05</span>
-              <h3>Egg Collection</h3>
-              <p>Nesting systems, egg belts and collection conveyors.</p>
-            </article>
-
-            <article class="ft-system-item">
-              <span>06</span>
-              <h3>Manure Management</h3>
-              <p>Manure removal, drainage, cleaning and waste handling.</p>
-            </article>
+            <p>
+              Farm layouts and building designs planned around animal housing,
+              workflow, capacity, equipment and the daily activities of the farm.
+            </p>
 
           </div>
-        </div>
+
+        </article>
+
+        <article class="business-card">
+
+          <div class="card-image">
+            <img src="farm-equipment.jpg"
+                 alt="Equipment installed inside a modern livestock farm"
+                 loading="lazy">
+          </div>
+
+          <div class="card-body">
+
+            <span class="card-number">02</span>
+
+            <h3>Farm equipment</h3>
+
+            <p>
+              Practical farm equipment and installations that make feeding,
+              watering, ventilation, heating, cleaning and other farm tasks
+              easier to carry out.
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="business-card">
+
+          <div class="card-image">
+            <img src="farm-automation.jpg"
+                 alt="Automated farm control equipment"
+                 loading="lazy">
+          </div>
+
+          <div class="card-body">
+
+            <span class="card-number">03</span>
+
+            <h3>Farm automation</h3>
+
+            <p>
+              Automated systems and controls for routine farm activities,
+              helping reduce manual work, improve consistency and make
+              operations easier to manage.
+            </p>
+
+          </div>
+
+        </article>
+
       </div>
+
     </section>
 
-    <!-- FARM TYPES -->
-    <section class="ft-farm-types" id="farm-types">
-      <div class="ft-container">
-        <div class="ft-types-heading">
-          <p class="ft-eyebrow">FARM TYPES</p>
-          <h2 class="ft-heading">Designed around the way you farm.</h2>
-          <p class="ft-copy">
-            Different production systems require different facilities.
-            We consider the needs of each operation when planning farm
-            layouts and selecting equipment.
-          </p>
-        </div>
 
-        <div class="ft-types-grid">
+    <!-- WHAT WE PROVIDE -->
+    <section class="farmers-section agriscience-solutions" id="solutions">
 
-          <article class="ft-type-card">
-            <span>01</span>
-            <h3>Layer Farms</h3>
-            <p>Housing, feeding, ventilation and egg collection systems.</p>
-          </article>
+      <div class="farmers-content">
 
-          <article class="ft-type-card">
-            <span>02</span>
-            <h3>Broiler Farms</h3>
-            <p>Facilities for brooding, growing, feeding and environmental control.</p>
-          </article>
+        <p class="eyebrow">WHAT WE PROVIDE</p>
 
-          <article class="ft-type-card">
-            <span>03</span>
-            <h3>Sow Farms</h3>
-            <p>Breeding, farrowing, sow management and piglet care facilities.</p>
-          </article>
+        <h2>Essential systems for better farm operations.</h2>
 
-          <article class="ft-type-card">
-            <span>04</span>
-            <h3>Fattening Farms</h3>
-            <p>Housing, feeding, watering and waste management systems.</p>
-          </article>
+        <p>
+          A well-designed farm needs more than buildings. It needs reliable
+          systems for maintaining the right environment, supplying feed and
+          water, handling waste and supporting everyday farm activities.
+        </p>
 
-          <article class="ft-type-card">
-            <span>05</span>
-            <h3>Dual-purpose Swine Farms</h3>
-            <p>Integrated facilities for breeding and pig production.</p>
-          </article>
-
-        </div>
       </div>
+
+      <div class="farmers-image">
+
+        <img src="farm-tech.jpg"
+             alt="Farm workers carrying out daily operations in a well-equipped farm"
+             loading="lazy">
+
+      </div>
+
     </section>
 
-    <!-- IMAGE GALLERY -->
-    <section class="ft-gallery">
-      <div class="ft-container">
-        <div class="ft-gallery-heading">
-          <p class="ft-eyebrow">FARM TECHNOLOGY IN PRACTICE</p>
-          <h2 class="ft-heading">Every detail has a purpose.</h2>
-        </div>
 
-        <div class="ft-gallery-grid">
-          <div class="ft-gallery-item">
-            <img src="farm-layer-house.jpg"
-                 alt="Modern layer poultry housing"
-                 loading="lazy">
-            <span class="ft-gallery-label">POULTRY HOUSING</span>
-          </div>
+    <!-- FARM SYSTEMS AND EQUIPMENT -->
+    <section class="section businesses-section agriscience-solution-list">
 
-          <div class="ft-gallery-item">
-            <img src="farm-automated-feeding.jpg"
-                 alt="Automated feeding equipment"
-                 loading="lazy">
-            <span class="ft-gallery-label">FEEDING SYSTEMS</span>
-          </div>
+      <div class="section-heading">
 
-          <div class="ft-gallery-item">
-            <img src="farm-cooling-system.jpg"
-                 alt="Farm cooling and ventilation equipment"
-                 loading="lazy">
-            <span class="ft-gallery-label">CLIMATE CONTROL</span>
-          </div>
+        <p class="eyebrow">FARM SYSTEMS AND EQUIPMENT</p>
 
-          <div class="ft-gallery-item">
-            <img src="farm-swine-housing.jpg"
-                 alt="Modern swine farm housing"
-                 loading="lazy">
-            <span class="ft-gallery-label">SWINE FACILITIES</span>
-          </div>
+        <h2>Every system has a job to do.</h2>
 
-          <div class="ft-gallery-item">
-            <img src="farm-water-system.jpg"
-                 alt="Livestock farm watering system"
-                 loading="lazy">
-            <span class="ft-gallery-label">WATERING SYSTEMS</span>
-          </div>
-        </div>
+        <p>
+          We provide practical systems for the key activities and conditions
+          that keep poultry and swine farms running.
+        </p>
+
       </div>
+
+      <div class="business-grid">
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">01</span>
+            <h3>Cooling and ventilation</h3>
+            <p>
+              Ventilation fans, air inlets, evaporative cooling pads and
+              environmental control systems to support proper airflow
+              and suitable conditions inside animal housing.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">02</span>
+            <h3>Heating and brooding</h3>
+            <p>
+              Brooders, infrared heaters and heating systems for maintaining
+              suitable temperatures during chick brooding and piglet care.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">03</span>
+            <h3>Feeding systems</h3>
+            <p>
+              Feeders, feed pans, feed silos, augers and automated feed
+              distribution systems to make feeding more efficient.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">04</span>
+            <h3>Watering systems</h3>
+            <p>
+              Nipple drinkers, bell drinkers, water tanks, pumps, filters
+              and pipelines for reliable water supply across the farm.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">05</span>
+            <h3>Egg collection and handling</h3>
+            <p>
+              Nesting systems, egg belts and collection conveyors that
+              help simplify egg gathering and movement within layer farms.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">06</span>
+            <h3>Manure and waste management</h3>
+            <p>
+              Manure removal systems, drainage, cleaning equipment and
+              waste-handling solutions to support cleaner farm operations.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
     </section>
 
-    <!-- CONTACT -->
-    <section class="farm-contact-section" id="contact">
-      <p class="eyebrow">LET'S BUILD BETTER FARMS</p>
-      <h2>The right farm design makes all the difference.</h2>
+
+    <!-- FARM OPERATIONS -->
+    <section class="section businesses-section agriscience-development" id="operations">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">OUR FARM OPERATIONS</p>
+
+        <h2>Solutions for poultry and swine farming.</h2>
+
+        <p>
+          Different farming operations have different requirements.
+          We plan facilities and systems around the needs of each farm.
+        </p>
+
+      </div>
+
+      <div class="business-grid agriscience-process-grid">
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">01</span>
+            <h3>Layer farms</h3>
+            <p>
+              Farm design and systems for egg production, including housing,
+              feeding, watering, ventilation and egg collection.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">02</span>
+            <h3>Broiler farms</h3>
+            <p>
+              Facilities and systems for meat production, with attention
+              to brooding, feeding, watering and environmental control.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">03</span>
+            <h3>Sow farms</h3>
+            <p>
+              Breeding and farrowing facilities designed for sow management,
+              piglet care, feeding and heating systems.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">04</span>
+            <h3>Fattening farms</h3>
+            <p>
+              Facilities for growing and finishing pigs, with efficient
+              housing, feeding, watering and manure management.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">05</span>
+            <h3>Dual-purpose swine farms</h3>
+            <p>
+              Farm layouts and systems for integrated breeding
+              and pig production operations.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- FARM EFFICIENCY -->
+    <section class="section about-section" id="efficiency">
+
+      <p class="eyebrow">BUILT WITH EFFICIENCY IN MIND</p>
+
+      <h2>Every farm deserves a better way to work.</h2>
+
       <p>
-        Planning a new poultry or swine farm? Looking to improve
-        an existing operation? Tell us what your farm needs.
+        A well-designed farm is not just about buildings. It is about how
+        people, animals, equipment and resources work together. We focus
+        on practical improvements that make everyday farm operations easier.
       </p>
 
-      <a href="https://wa.me/2349060485238?text=Hello%20Okafor%20Farm%20Technology.%20I%20would%20like%20to%20discuss%20a%20farm%20project."
-         target="_blank"
-         rel="noopener noreferrer"
-         class="farm-contact-button">
-        Contact Us on WhatsApp
-      </a>
+      <div class="business-grid agriscience-process-grid">
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">01</span>
+            <h3>Reduce manual labour</h3>
+            <p>
+              Automate repetitive tasks and reduce unnecessary physical
+              work so farmers and workers can use their time more effectively.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">02</span>
+            <h3>Improve daily operations</h3>
+            <p>
+              Make feeding, watering, cleaning, ventilation and other
+              routine activities easier to carry out and manage.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">03</span>
+            <h3>Use resources better</h3>
+            <p>
+              Plan systems to support more efficient use of water,
+              feed, energy, space and other farm resources.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- HOW WE APPROACH FARM TECHNOLOGY -->
+    <section class="section about-section">
+
+      <p class="eyebrow">HOW WE APPROACH FARM TECHNOLOGY</p>
+
+      <h2>Start with the work. Find a practical way to improve it.</h2>
+
+      <p>
+        Good farm technology should solve a real problem. We consider how
+        work is currently done, identify where time and effort are being
+        lost, and recommend practical improvements that suit the farm's
+        operation and needs.
+      </p>
+
+      <div class="business-grid agriscience-process-grid">
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">01</span>
+            <h3>Understand the operation</h3>
+            <p>
+              Look at the farm, its facilities, animals, daily tasks
+              and operating challenges.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">02</span>
+            <h3>Plan the improvement</h3>
+            <p>
+              Identify suitable designs, equipment and systems
+              for the work that needs to be done.
+            </p>
+          </div>
+        </article>
+
+        <article class="business-card">
+          <div class="card-body">
+            <span class="card-number">03</span>
+            <h3>Build and improve</h3>
+            <p>
+              Put practical solutions in place to make farm operations
+              easier, more organised and more efficient.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="farmers-section agriscience-products" id="contact">
+
+      <div class="farmers-content">
+
+        <p class="eyebrow">LET'S BUILD BETTER FARMS</p>
+
+        <h2>The right farm design makes all the difference.</h2>
+
+        <p>
+          Planning a new poultry or swine farm? Looking to improve
+          an existing operation? Tell us what your farm needs.
+        </p>
+
+        <a
+          href="https://wa.me/2349060485238?text=Hello%20Okafor%20Farm%20Technology.%20I%20would%20like%20to%20discuss%20a%20farm%20project."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="primary-button light-button">
+          Contact Us on WhatsApp
+        </a>
+
+      </div>
+
+      <div class="farmers-image">
+
+        <img src="hero-farm-technology.jpg"
+             alt="Farm technology and modern agricultural facilities"
+             loading="lazy">
+
+      </div>
+
     </section>
 
   </main>
 
+
   <!-- SHARED C.G. OKAFOR CO. FOOTER -->
   <footer class="site-footer" id="footer-contact">
+
     <div class="footer-main">
 
+      <!-- BRAND -->
       <div class="footer-brand">
-        <a href="index.html" class="footer-logo">
+
+        <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/index.html"
+           class="footer-logo">
+
           <img src="cg-okafor-logo.png" alt="C.G. Okafor Co.">
+
         </a>
-        <p>A food and agricultural solutions and technology company.</p>
+
+        <p>
+          A food and agricultural solutions and technology company.
+        </p>
+
       </div>
 
+
+      <!-- COMPANY -->
       <div class="footer-column">
+
         <h4>Company</h4>
-        <a href="about.html">About Us</a>
-        <a href="about.html#our-history">Our History</a>
-        <a href="careers.html">Careers</a>
-        <a href="contact.html">Contact Us</a>
+
+        <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/about.html">
+          About Us
+        </a>
+
+        <a href="about.html#our-history">
+          Our History
+        </a>
+
+        <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/careers.html">
+          Careers
+        </a>
+
+        <a href="https://wa.me/2349060485238?text=Hello%20C.G.%20Okafor%20Co."
+           target="_blank"
+           rel="noopener noreferrer">
+          Contact Us
+        </a>
+
       </div>
 
+
+      <!-- BUSINESSES -->
       <div class="footer-column">
+
         <h4>Our Businesses</h4>
-        <a href="agriscience.html">Okafor Agriscience</a>
-        <a href="farm-technology.html">Okafor Farm Technology</a>
-        <a href="animal-health.html">Okafor Animal Health</a>
-        <a href="soileva/">Soileva</a>
-        <a href="soileva-farmcare/">Soileva Farmcare</a>
+
+        <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/agriscience.html">
+          Okafor Agriscience
+        </a>
+
+        <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/farm-technology.html">
+          Okafor Farm Technology
+        </a>
+
+        <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/animal-health.html">
+          Okafor Animal Health
+        </a>
+
+        <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/soileva/">
+          Soileva
+        </a>
+
+        <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/soileva-farmcare/">
+          Soileva Farmcare
+        </a>
+
       </div>
 
     </div>
 
+
+    <!-- FOOTER BOTTOM -->
     <div class="footer-bottom">
-      <span>© 2026 C.G. Okafor Co. All rights reserved.</span>
+
+      <span>
+        © 2026 C.G. Okafor Co. All rights reserved.
+      </span>
+
 
       <div class="footer-social-links">
 
-        <a href="https://wa.me/2349060485238"
-           class="social-link"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="Chat with us on WhatsApp"
-           title="WhatsApp">
+        <!-- WHATSAPP -->
+        <a
+          href="https://wa.me/2349060485238"
+          class="social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat with us on WhatsApp"
+          title="WhatsApp">
+
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0
             C5.55 0 .24 5.31.24 11.84
@@ -1259,21 +827,29 @@
             .25-.7.25-1.3.17-1.43
             -.07-.12-.27-.2-.57-.35z"/>
           </svg>
+
         </a>
 
-        <a href="https://www.facebook.com/share/1BuxKzeTvz/"
-           class="social-link"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="C.G. Okafor Co. on Facebook"
-           title="Facebook">
+
+        <!-- FACEBOOK -->
+        <a
+          href="https://www.facebook.com/share/1BuxKzeTvz/"
+          class="social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="C.G. Okafor Co. on Facebook"
+          title="Facebook">
+
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M14 8h3V4h-3c-3.31 0-5 1.69-5 5v3H6v4h3v8h4v-8h3.5l.5-4H13V9c0-.67.33-1 1-1z"/>
           </svg>
+
         </a>
 
       </div>
+
     </div>
+
   </footer>
 
   <script src="script.js"></script>
