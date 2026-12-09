@@ -3918,3 +3918,1391 @@ body.nav-open {
   align-items: center;
   justify-content: center;
 }
+
+
+/* =========================================================
+   C.G. OKAFOR CO.
+   CORPORATE WEBSITE — ZOVEA-INSPIRED DESIGN UPDATE
+
+   IMPORTANT:
+   This stylesheet styles the content sections only.
+   It does NOT redesign the logo, hero, menu or navigation.
+   Add this at the VERY END of your existing CSS.
+   ========================================================= */
+
+
+/* =========================================================
+   1. CORPORATE DESIGN SYSTEM
+   ========================================================= */
+
+:root {
+  --cg-teal: #01998E;
+  --cg-deep-teal: #074540;
+  --cg-aqua: #D9FAF4;
+
+  --cg-agriscience: #2E7D32;
+  --cg-farm-tech: #1E292B;
+  --cg-animal-health: #D9822B;
+
+  --cg-ink: #172B29;
+  --cg-muted: #687774;
+  --cg-white: #FFFFFF;
+  --cg-soft: #F5F8F6;
+  --cg-border: rgba(7, 69, 64, 0.12);
+
+  --cg-radius-sm: 12px;
+  --cg-radius-md: 20px;
+  --cg-radius-lg: 30px;
+
+  --cg-shadow:
+    0 14px 45px rgba(12, 47, 42, 0.08);
+
+  --cg-transition: 0.35s ease;
+}
+
+
+/* =========================================================
+   2. GENERAL CONTENT SECTION STYLING
+   ========================================================= */
+
+.about-section,
+.products-section,
+.services-section,
+.what-we-do-section,
+.businesses-section,
+.our-businesses-section,
+.farmers-section,
+.careers-section,
+.impact-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.about-section *,
+.products-section *,
+.services-section *,
+.what-we-do-section *,
+.businesses-section *,
+.our-businesses-section *,
+.farmers-section *,
+.careers-section *,
+.impact-section * {
+  box-sizing: border-box;
+}
+
+.about-section,
+.products-section,
+.services-section,
+.what-we-do-section,
+.businesses-section,
+.our-businesses-section,
+.farmers-section,
+.careers-section,
+.impact-section {
+  scroll-margin-top: 30px;
+}
+
+.about-section h1,
+.about-section h2,
+.about-section h3,
+.products-section h2,
+.products-section h3,
+.services-section h2,
+.services-section h3,
+.what-we-do-section h2,
+.what-we-do-section h3,
+.businesses-section h2,
+.businesses-section h3,
+.our-businesses-section h2,
+.our-businesses-section h3,
+.farmers-section h2,
+.farmers-section h3,
+.careers-section h2,
+.careers-section h3,
+.impact-section h2,
+.impact-section h3 {
+  color: var(--cg-ink);
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.about-section p,
+.products-section p,
+.services-section p,
+.what-we-do-section p,
+.businesses-section p,
+.our-businesses-section p,
+.farmers-section p,
+.careers-section p,
+.impact-section p {
+  color: var(--cg-muted);
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   3. SECTION EYEBROWS
+   Small labels above major headings
+   ========================================================= */
+
+.about-section .eyebrow,
+.products-section .eyebrow,
+.services-section .eyebrow,
+.what-we-do-section .eyebrow,
+.businesses-section .eyebrow,
+.our-businesses-section .eyebrow,
+.farmers-section .eyebrow,
+.careers-section .eyebrow,
+.impact-section .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: var(--cg-teal);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.about-section .eyebrow::before,
+.products-section .eyebrow::before,
+.services-section .eyebrow::before,
+.what-we-do-section .eyebrow::before,
+.businesses-section .eyebrow::before,
+.our-businesses-section .eyebrow::before,
+.farmers-section .eyebrow::before,
+.careers-section .eyebrow::before,
+.impact-section .eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 25px;
+  height: 2px;
+  background: currentColor;
+}
+
+
+/* =========================================================
+   4. ABOUT SECTION
+   ========================================================= */
+
+.about-section {
+  padding: clamp(85px, 10vw, 145px) 7%;
+  background: var(--cg-white);
+}
+
+.about-section .about-content,
+.about-section .about-container,
+.about-section .section-inner {
+  width: min(100%, 1240px);
+  margin-inline: auto;
+}
+
+.about-section h2 {
+  max-width: 800px;
+  margin: 0 0 28px;
+  font-size: clamp(36px, 5vw, 66px);
+  font-weight: 700;
+}
+
+.about-section p {
+  max-width: 720px;
+  font-size: 16px;
+}
+
+.about-section img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--cg-radius-lg);
+}
+
+
+/* =========================================================
+   5. PRODUCTS AND SERVICES
+   ========================================================= */
+
+.products-section,
+.services-section,
+.what-we-do-section {
+  padding: clamp(85px, 10vw, 135px) 7%;
+  background: var(--cg-soft);
+}
+
+.products-section .section-heading,
+.services-section .section-heading,
+.what-we-do-section .section-heading {
+  width: min(100%, 1240px);
+  margin: 0 auto 55px;
+}
+
+.products-section h2,
+.services-section h2,
+.what-we-do-section h2 {
+  max-width: 760px;
+  margin: 0 0 20px;
+  font-size: clamp(36px, 5vw, 62px);
+  font-weight: 700;
+}
+
+.products-section .section-heading p,
+.services-section .section-heading p,
+.what-we-do-section .section-heading p {
+  max-width: 600px;
+  font-size: 16px;
+}
+
+
+/* Product and service cards */
+
+.products-grid,
+.services-grid,
+.products-container,
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: min(100%, 1240px);
+  margin-inline: auto;
+}
+
+.product-card,
+.service-card,
+.products-grid .product-item,
+.services-grid .service-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  background: var(--cg-white);
+  border: 1px solid var(--cg-border);
+  border-radius: var(--cg-radius-md);
+  box-shadow: none;
+  transition:
+    transform var(--cg-transition),
+    box-shadow var(--cg-transition),
+    border-color var(--cg-transition);
+}
+
+.product-card:hover,
+.service-card:hover,
+.products-grid .product-item:hover,
+.services-grid .service-item:hover {
+  transform: translateY(-7px);
+  border-color: rgba(1, 153, 142, 0.35);
+  box-shadow: var(--cg-shadow);
+}
+
+.product-card img,
+.service-card img,
+.products-grid .product-item img,
+.services-grid .service-item img {
+  display: block;
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.product-card:hover img,
+.service-card:hover img,
+.products-grid .product-item:hover img,
+.services-grid .service-item:hover img {
+  transform: scale(1.045);
+}
+
+.product-card .card-content,
+.service-card .card-content,
+.product-card .content,
+.service-card .content {
+  padding: 27px 28px 30px;
+}
+
+.product-card h3,
+.service-card h3 {
+  margin: 0 0 12px;
+  color: var(--cg-ink);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.product-card p,
+.service-card p {
+  margin: 0;
+  color: var(--cg-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* Links inside product/service cards */
+
+.product-card a,
+.service-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  margin-top: 23px;
+  color: var(--cg-deep-teal);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: gap var(--cg-transition);
+}
+
+.product-card a:hover,
+.service-card a:hover {
+  gap: 15px;
+  color: var(--cg-teal);
+}
+
+
+/* =========================================================
+   6. OUR BUSINESSES
+   Editorial-style division presentation
+   ========================================================= */
+
+.businesses-section,
+.our-businesses-section {
+  padding: clamp(90px, 11vw, 150px) 7%;
+  background: var(--cg-white);
+}
+
+.businesses-section .section-heading,
+.our-businesses-section .section-heading {
+  width: min(100%, 1240px);
+  margin: 0 auto 55px;
+}
+
+.businesses-section h2,
+.our-businesses-section h2 {
+  max-width: 780px;
+  margin: 0 0 20px;
+  font-size: clamp(38px, 5vw, 65px);
+  font-weight: 700;
+}
+
+.businesses-section .businesses-grid,
+.our-businesses-section .businesses-grid,
+.businesses-section .business-grid,
+.our-businesses-section .business-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  width: min(100%, 1240px);
+  margin-inline: auto;
+}
+
+
+/* Division cards */
+
+.business-card,
+.businesses-grid .business-item,
+.business-grid .business-item {
+  position: relative;
+  min-width: 0;
+  min-height: 430px;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: var(--cg-radius-lg);
+  background: var(--cg-farm-tech);
+  box-shadow: none;
+}
+
+.business-card img,
+.businesses-grid .business-item img,
+.business-grid .business-item img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.business-card::after,
+.businesses-grid .business-item::after,
+.business-grid .business-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 25, 24, 0.04) 5%,
+    rgba(10, 25, 24, 0.28) 40%,
+    rgba(10, 25, 24, 0.88) 100%
+  );
+  transition: background var(--cg-transition);
+}
+
+.business-card:hover img,
+.businesses-grid .business-item:hover img,
+.business-grid .business-item:hover img {
+  transform: scale(1.055);
+}
+
+.business-card .business-content,
+.businesses-grid .business-item .business-content,
+.business-grid .business-item .business-content {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 35px;
+  color: var(--cg-white);
+}
+
+.business-card h3,
+.businesses-grid .business-item h3,
+.business-grid .business-item h3 {
+  margin: 0 0 13px;
+  color: var(--cg-white);
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+
+.business-card p,
+.businesses-grid .business-item p,
+.business-grid .business-item p {
+  max-width: 430px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.83);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.business-card a,
+.businesses-grid .business-item a,
+.business-grid .business-item a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  color: var(--cg-white);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-decoration: none;
+}
+
+.business-card a:hover,
+.businesses-grid .business-item a:hover,
+.business-grid .business-item a:hover {
+  gap: 18px;
+}
+
+
+/* Division accent labels */
+
+.business-card .division-label,
+.businesses-grid .division-label,
+.business-grid .division-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50px;
+  color: var(--cg-white);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   7. FARMER IMPACT SECTION
+   ========================================================= */
+
+.farmers-section,
+.impact-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  min-height: 600px;
+  background: var(--cg-deep-teal);
+}
+
+.farmers-section .farmers-image,
+.impact-section .impact-image {
+  position: relative;
+  min-height: 500px;
+  overflow: hidden;
+}
+
+.farmers-section .farmers-image img,
+.impact-section .impact-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.farmers-section:hover .farmers-image img,
+.impact-section:hover .impact-image img {
+  transform: scale(1.025);
+}
+
+.farmers-section .farmers-content,
+.farmers-section .farmers-text,
+.impact-section .impact-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(45px, 7vw, 100px);
+  background: var(--cg-deep-teal);
+}
+
+.farmers-section h2,
+.impact-section h2 {
+  max-width: 600px;
+  margin: 0 0 25px;
+  color: var(--cg-white);
+  font-size: clamp(35px, 4.5vw, 58px);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+}
+
+.farmers-section p,
+.impact-section p {
+  max-width: 520px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.farmers-section .eyebrow,
+.impact-section .eyebrow {
+  color: #8DE4D7;
+}
+
+.farmers-section a,
+.impact-section a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+  color: var(--cg-white);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  transition: gap var(--cg-transition);
+}
+
+.farmers-section a:hover,
+.impact-section a:hover {
+  gap: 19px;
+}
+
+
+/* =========================================================
+   8. IMPACT NUMBERS / STATISTICS
+   ========================================================= */
+
+.impact-stats,
+.farmers-stats,
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  width: min(100%, 1240px);
+  margin: 0 auto;
+  padding: 65px 7%;
+  background: var(--cg-white);
+}
+
+.impact-stats .stat,
+.farmers-stats .stat,
+.stats-grid .stat {
+  padding: 15px 10px;
+  border-left: 2px solid var(--cg-teal);
+}
+
+.impact-stats h3,
+.farmers-stats h3,
+.stats-grid h3 {
+  margin: 0 0 9px;
+  color: var(--cg-deep-teal);
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+}
+
+.impact-stats p,
+.farmers-stats p,
+.stats-grid p {
+  margin: 0;
+  color: var(--cg-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+
+/* =========================================================
+   9. CAREERS SECTION
+   ========================================================= */
+
+.careers-section {
+  padding: clamp(85px, 10vw, 135px) 7%;
+  background: var(--cg-aqua);
+}
+
+.careers-section .careers-content,
+.careers-section .careers-container {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 65px;
+  width: min(100%, 1240px);
+  margin-inline: auto;
+}
+
+.careers-section h2 {
+  max-width: 650px;
+  margin: 0 0 22px;
+  color: var(--cg-deep-teal);
+  font-size: clamp(37px, 5vw, 62px);
+  font-weight: 700;
+}
+
+.careers-section p {
+  max-width: 540px;
+  font-size: 15px;
+}
+
+.careers-section img {
+  display: block;
+  width: 100%;
+  min-height: 350px;
+  max-height: 480px;
+  object-fit: cover;
+  border-radius: var(--cg-radius-lg);
+}
+
+.careers-section a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 50px;
+  margin-top: 25px;
+  padding: 0 25px;
+  border: 1px solid var(--cg-deep-teal);
+  border-radius: 50px;
+  background: var(--cg-deep-teal);
+  color: var(--cg-white);
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    background var(--cg-transition),
+    color var(--cg-transition),
+    transform var(--cg-transition);
+}
+
+.careers-section a:hover {
+  transform: translateY(-3px);
+  background: transparent;
+  color: var(--cg-deep-teal);
+}
+
+
+/* =========================================================
+   10. ABOUT PAGE — HISTORY AND STORY CARDS
+   ========================================================= */
+
+.history-section,
+.our-history-section,
+.history-story {
+  padding: clamp(80px, 10vw, 130px) 7%;
+  background: var(--cg-soft);
+}
+
+.history-section .history-container,
+.our-history-section .history-container,
+.history-story .history-container {
+  width: min(100%, 1150px);
+  margin-inline: auto;
+}
+
+.history-section h2,
+.our-history-section h2,
+.history-story h2 {
+  margin: 0 0 25px;
+  color: var(--cg-deep-teal);
+  font-size: clamp(35px, 5vw, 58px);
+  letter-spacing: -0.05em;
+}
+
+.history-cards,
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.history-card,
+.history-grid .history-item {
+  padding: 35px;
+  border: 1px solid var(--cg-border);
+  border-radius: var(--cg-radius-md);
+  background: var(--cg-white);
+  transition:
+    transform var(--cg-transition),
+    box-shadow var(--cg-transition);
+}
+
+.history-card:hover,
+.history-grid .history-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--cg-shadow);
+}
+
+.history-card h3,
+.history-grid .history-item h3 {
+  margin: 0 0 14px;
+  color: var(--cg-deep-teal);
+  font-size: 22px;
+}
+
+.history-card p,
+.history-grid .history-item p {
+  margin: 0;
+  color: var(--cg-muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+
+/* =========================================================
+   11. FAQ SECTION
+   ========================================================= */
+
+.faq-section {
+  padding: clamp(80px, 9vw, 120px) 7%;
+  background: var(--cg-white);
+}
+
+.faq-section .faq-container {
+  width: min(100%, 950px);
+  margin-inline: auto;
+}
+
+.faq-section h2 {
+  margin-bottom: 40px;
+  color: var(--cg-deep-teal);
+  font-size: clamp(35px, 5vw, 55px);
+  letter-spacing: -0.05em;
+}
+
+.faq-section details {
+  padding: 23px 0;
+  border-bottom: 1px solid var(--cg-border);
+}
+
+.faq-section summary {
+  position: relative;
+  padding-right: 35px;
+  color: var(--cg-ink);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-section summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-section summary::after {
+  content: "+";
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  transform: translateY(-50%);
+  color: var(--cg-teal);
+  font-size: 25px;
+  font-weight: 400;
+  transition: transform var(--cg-transition);
+}
+
+.faq-section details[open] summary::after {
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.faq-section details p {
+  max-width: 780px;
+  margin: 18px 0 0;
+  color: var(--cg-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   12. CAREERS — JOB DETAILS
+   ========================================================= */
+
+.job-card,
+.job-opening,
+.career-opening {
+  padding: 30px;
+  border: 1px solid var(--cg-border);
+  border-radius: var(--cg-radius-md);
+  background: var(--cg-white);
+  transition:
+    border-color var(--cg-transition),
+    transform var(--cg-transition),
+    box-shadow var(--cg-transition);
+}
+
+.job-card:hover,
+.job-opening:hover,
+.career-opening:hover {
+  transform: translateY(-4px);
+  border-color: rgba(1, 153, 142, 0.4);
+  box-shadow: var(--cg-shadow);
+}
+
+.job-card h3,
+.job-opening h3,
+.career-opening h3 {
+  margin: 0 0 12px;
+  color: var(--cg-deep-teal);
+  font-size: 22px;
+}
+
+.job-card p,
+.job-opening p,
+.career-opening p {
+  color: var(--cg-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   13. FOOTER — CORPORATE FINISH
+   ========================================================= */
+
+footer,
+.site-footer,
+.main-footer {
+  position: relative;
+  overflow: hidden;
+  padding: 75px 7% 28px;
+  background: #102D2A;
+  color: var(--cg-white);
+}
+
+footer .footer-container,
+.site-footer .footer-container,
+.main-footer .footer-container {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 45px;
+  width: min(100%, 1240px);
+  margin-inline: auto;
+}
+
+footer h3,
+footer h4,
+.site-footer h3,
+.site-footer h4,
+.main-footer h3,
+.main-footer h4 {
+  margin: 0 0 20px;
+  color: var(--cg-white);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+footer p,
+.site-footer p,
+.main-footer p {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+footer a,
+.site-footer a,
+.main-footer a {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+  text-decoration: none;
+  transition: color var(--cg-transition);
+}
+
+footer a:hover,
+.site-footer a:hover,
+.main-footer a:hover {
+  color: #8DE4D7;
+}
+
+footer ul,
+.site-footer ul,
+.main-footer ul {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+footer .footer-bottom,
+.site-footer .footer-bottom,
+.main-footer .footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: min(100%, 1240px);
+  margin: 55px auto 0;
+  padding-top: 23px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+footer .footer-bottom p,
+.site-footer .footer-bottom p,
+.main-footer .footer-bottom p {
+  margin: 0;
+  font-size: 11px;
+}
+
+
+/* Footer social icons */
+
+footer .social-links,
+.site-footer .social-links,
+.main-footer .social-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+footer .social-links a,
+.site-footer .social-links a,
+.main-footer .social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  color: var(--cg-white);
+  transition:
+    background var(--cg-transition),
+    border-color var(--cg-transition),
+    transform var(--cg-transition);
+}
+
+footer .social-links a:hover,
+.site-footer .social-links a:hover,
+.main-footer .social-links a:hover {
+  transform: translateY(-3px);
+  border-color: var(--cg-teal);
+  background: var(--cg-teal);
+  color: var(--cg-white);
+}
+
+footer .social-links svg,
+.site-footer .social-links svg,
+.main-footer .social-links svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+/* =========================================================
+   14. IMAGE PRESENTATION
+   ========================================================= */
+
+.about-section img,
+.products-section img,
+.services-section img,
+.what-we-do-section img,
+.businesses-section img,
+.our-businesses-section img,
+.careers-section img,
+.impact-section img {
+  image-rendering: auto;
+}
+
+.products-section img,
+.services-section img,
+.what-we-do-section img {
+  object-position: center;
+}
+
+.businesses-section img,
+.our-businesses-section img {
+  object-position: center;
+}
+
+
+/* =========================================================
+   15. BUTTONS WITHIN CONTENT SECTIONS ONLY
+   Does not target the menu/navigation.
+   ========================================================= */
+
+.about-section .button,
+.products-section .button,
+.services-section .button,
+.what-we-do-section .button,
+.businesses-section .button,
+.our-businesses-section .button,
+.farmers-section .button,
+.careers-section .button,
+.impact-section .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 1px solid var(--cg-teal);
+  border-radius: 50px;
+  background: var(--cg-teal);
+  color: var(--cg-white);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-decoration: none;
+  transition:
+    background var(--cg-transition),
+    color var(--cg-transition),
+    transform var(--cg-transition);
+}
+
+.about-section .button:hover,
+.products-section .button:hover,
+.services-section .button:hover,
+.what-we-do-section .button:hover,
+.businesses-section .button:hover,
+.our-businesses-section .button:hover,
+.farmers-section .button:hover,
+.careers-section .button:hover,
+.impact-section .button:hover {
+  transform: translateY(-3px);
+  background: transparent;
+  color: var(--cg-teal);
+}
+
+
+/* =========================================================
+   16. SCROLL REVEAL SUPPORT
+   Works with existing reveal classes if already present.
+   ========================================================= */
+
+.reveal,
+.fade-in,
+.fade-up,
+.scroll-reveal {
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.reveal,
+.fade-in,
+.fade-up,
+.scroll-reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   17. TABLET RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .products-grid,
+  .services-grid,
+  .products-container,
+  .services-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .businesses-section .businesses-grid,
+  .our-businesses-section .businesses-grid,
+  .businesses-section .business-grid,
+  .our-businesses-section .business-grid {
+    gap: 18px;
+  }
+
+  .business-card,
+  .businesses-grid .business-item,
+  .business-grid .business-item {
+    min-height: 390px;
+  }
+
+  .farmers-section .farmers-content,
+  .farmers-section .farmers-text,
+  .impact-section .impact-content {
+    padding: 45px;
+  }
+
+  .careers-section .careers-content,
+  .careers-section .careers-container {
+    gap: 35px;
+  }
+
+  footer .footer-container,
+  .site-footer .footer-container,
+  .main-footer .footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+  }
+}
+
+
+/* =========================================================
+   18. MOBILE RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .about-section,
+  .products-section,
+  .services-section,
+  .what-we-do-section,
+  .businesses-section,
+  .our-businesses-section,
+  .careers-section,
+  .history-section,
+  .our-history-section,
+  .history-story,
+  .faq-section {
+    padding: 75px 6%;
+  }
+
+  .products-grid,
+  .services-grid,
+  .products-container,
+  .services-container {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .products-section .section-heading,
+  .services-section .section-heading,
+  .what-we-do-section .section-heading,
+  .businesses-section .section-heading,
+  .our-businesses-section .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .product-card img,
+  .service-card img,
+  .products-grid .product-item img,
+  .services-grid .service-item img {
+    height: 225px;
+  }
+
+  .product-card .card-content,
+  .service-card .card-content,
+  .product-card .content,
+  .service-card .content {
+    padding: 24px;
+  }
+
+  .businesses-section .businesses-grid,
+  .our-businesses-section .businesses-grid,
+  .businesses-section .business-grid,
+  .our-businesses-section .business-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .business-card,
+  .businesses-grid .business-item,
+  .business-grid .business-item {
+    min-height: 390px;
+    border-radius: 22px;
+  }
+
+  .business-card .business-content,
+  .businesses-grid .business-item .business-content,
+  .business-grid .business-item .business-content {
+    padding: 26px;
+  }
+
+  .farmers-section,
+  .impact-section {
+    grid-template-columns: 1fr;
+  }
+
+  .farmers-section .farmers-image,
+  .impact-section .impact-image {
+    min-height: 320px;
+  }
+
+  .farmers-section .farmers-image img,
+  .impact-section .impact-image img {
+    min-height: 320px;
+    max-height: 420px;
+  }
+
+  .farmers-section .farmers-content,
+  .farmers-section .farmers-text,
+  .impact-section .impact-content {
+    padding: 60px 7%;
+  }
+
+  .impact-stats,
+  .farmers-stats,
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 15px;
+    padding: 45px 6%;
+  }
+
+  .careers-section .careers-content,
+  .careers-section .careers-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .careers-section img {
+    min-height: 280px;
+    max-height: 360px;
+  }
+
+  .history-cards,
+  .history-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .history-card,
+  .history-grid .history-item {
+    padding: 27px;
+  }
+
+  footer,
+  .site-footer,
+  .main-footer {
+    padding: 60px 6% 25px;
+  }
+
+  footer .footer-container,
+  .site-footer .footer-container,
+  .main-footer .footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 22px;
+  }
+
+  footer .footer-bottom,
+  .site-footer .footer-bottom,
+  .main-footer .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 40px;
+  }
+}
+
+
+/* =========================================================
+   19. SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .about-section,
+  .products-section,
+  .services-section,
+  .what-we-do-section,
+  .businesses-section,
+  .our-businesses-section,
+  .careers-section,
+  .history-section,
+  .our-history-section,
+  .history-story,
+  .faq-section {
+    padding: 65px 5%;
+  }
+
+  .business-card,
+  .businesses-grid .business-item,
+  .business-grid .business-item {
+    min-height: 350px;
+  }
+
+  .business-card .business-content,
+  .businesses-grid .business-item .business-content,
+  .business-grid .business-item .business-content {
+    padding: 22px;
+  }
+
+  .impact-stats,
+  .farmers-stats,
+  .stats-grid {
+    padding-inline: 5%;
+    gap: 20px 12px;
+  }
+
+  .impact-stats h3,
+  .farmers-stats h3,
+  .stats-grid h3 {
+    font-size: 30px;
+  }
+
+  footer .footer-container,
+  .site-footer .footer-container,
+  .main-footer .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 15px;
+  }
+}
+
+
+/* =========================================================
+   20. ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .about-section *,
+  .products-section *,
+  .services-section *,
+  .what-we-do-section *,
+  .businesses-section *,
+  .our-businesses-section *,
+  .farmers-section *,
+  .careers-section *,
+  .impact-section *,
+  footer *,
+  .site-footer *,
+  .main-footer * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
