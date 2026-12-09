@@ -8,7 +8,7 @@
 
   <title>Okafor Animal Health | C.G. Okafor Co.</title>
 
-  <meta name="description" content="Okafor Animal Health provides animal health and nutrition solutions for poultry, swine and ruminants. Explore our products through Soileva Farmcare.">
+  <meta name="description" content="Explore animal nutrition and veterinary products from Okafor Animal Health through Soileva Farmcare.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,18 +18,20 @@
 
   <style>
     /* =====================================================
-       OKAFOR ANIMAL HEALTH PAGE
+       OKAFOR ANIMAL HEALTH — PRODUCT PAGE
        ===================================================== */
 
     .animal-health-page {
       font-family: 'Comfortaa', sans-serif;
-      color: #074540;
-      overflow: hidden;
+      color: #1E292B;
+      overflow-x: hidden;
     }
 
     .animal-health-page * {
       box-sizing: border-box;
     }
+
+    /* HERO — PRESERVED */
 
     .animal-health-page .animal-health-hero {
       min-height: 650px;
@@ -77,7 +79,7 @@
     }
 
     .animal-health-page .animal-health-eyebrow {
-      color: #8ED7CE;
+      color: #D9822B;
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 2.5px;
@@ -112,28 +114,119 @@
       display: block;
       width: 40px;
       height: 1px;
-      background: #01998E;
+      background: #D9822B;
     }
 
-    /* ANIMAL GROUPS */
+    /* PRODUCT CATEGORIES */
+
+    .animal-health-page .animal-products-section {
+      padding: 100px 8%;
+      background: #ffffff;
+    }
+
+    .animal-health-page .animal-products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .animal-health-page .animal-product-card {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 35px rgba(30, 41, 43, .09);
+      border: 1px solid rgba(30, 41, 43, .07);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .animal-health-page .animal-product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 42px rgba(30, 41, 43, .13);
+    }
+
+    .animal-health-page .animal-product-card img {
+      display: block;
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+    }
+
+    .animal-health-page .animal-product-card .card-body {
+      padding: 32px;
+    }
+
+    .animal-health-page .animal-product-card .card-number {
+      display: block;
+      color: #D9822B;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+    }
+
+    .animal-health-page .animal-product-card h2 {
+      color: #1E292B;
+      font-size: clamp(23px, 3vw, 32px);
+      line-height: 1.3;
+      margin: 0 0 15px;
+    }
+
+    .animal-health-page .animal-product-card p {
+      color: #647174;
+      font-size: 14px;
+      line-height: 1.9;
+      margin: 0;
+    }
+
+    /* LIVESTOCK GROUPS */
+
+    .animal-health-page .animal-groups-section {
+      padding: 90px 8%;
+      background: #F5F7F6;
+    }
+
+    .animal-health-page .animal-groups-heading {
+      max-width: 760px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .animal-health-page .animal-groups-heading .eyebrow {
+      color: #D9822B;
+    }
+
+    .animal-health-page .animal-groups-heading h2 {
+      color: #1E292B;
+      margin: 0 0 16px;
+    }
+
+    .animal-health-page .animal-groups-heading p {
+      color: #647174;
+      line-height: 1.9;
+      margin: 0;
+    }
 
     .animal-health-page .animal-groups-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 25px;
+      max-width: 1200px;
+      margin: 0 auto;
     }
 
     .animal-health-page .animal-group-card {
       overflow: hidden;
-      border-radius: 12px;
+      border-radius: 10px;
       background: #ffffff;
-      box-shadow: 0 8px 28px rgba(7, 69, 64, .08);
+      box-shadow: 0 8px 28px rgba(30, 41, 43, .07);
     }
 
     .animal-health-page .animal-group-card img {
       display: block;
       width: 100%;
-      height: 230px;
+      height: 220px;
       object-fit: cover;
     }
 
@@ -141,27 +234,38 @@
       padding: 25px;
     }
 
+    .animal-health-page .animal-group-card .card-number {
+      display: block;
+      color: #D9822B;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
     .animal-health-page .animal-group-card h3 {
-      color: #074540;
+      color: #1E292B;
       margin: 0 0 12px;
     }
 
     .animal-health-page .animal-group-card p {
+      color: #647174;
+      font-size: 13px;
       line-height: 1.8;
       margin: 0;
     }
 
-    /* PRODUCT STORE */
+    /* SOILEVA FARMCARE */
 
     .animal-health-page .animal-store-section {
-      background: #074540;
+      background: #1E292B;
       color: #ffffff;
-      padding: 85px 8%;
+      padding: 90px 8%;
       text-align: center;
     }
 
     .animal-health-page .animal-store-section .eyebrow {
-      color: #8ED7CE;
+      color: #D9822B;
     }
 
     .animal-health-page .animal-store-section h2 {
@@ -171,7 +275,7 @@
     }
 
     .animal-health-page .animal-store-section p {
-      color: rgba(255,255,255,.85);
+      color: rgba(255,255,255,.78);
       max-width: 720px;
       line-height: 1.9;
       margin: 0 auto 30px;
@@ -183,8 +287,8 @@
       justify-content: center;
       padding: 16px 28px;
       border-radius: 5px;
-      background: #FFE500;
-      color: #074540;
+      background: #D9822B;
+      color: #1E292B;
       font-size: 13px;
       font-weight: 700;
       text-decoration: none;
@@ -196,9 +300,11 @@
       transform: translateY(-3px);
     }
 
-    @media (max-width: 800px) {
-      .animal-health-page .animal-health-hero {
-        min-height: 570px;
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .animal-health-page .animal-products-grid {
+        gap: 20px;
       }
 
       .animal-health-page .animal-groups-grid {
@@ -230,12 +336,45 @@
         right: -140px;
       }
 
+      .animal-health-page .animal-products-section {
+        padding: 65px 0;
+      }
+
+      .animal-health-page .animal-products-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .animal-health-page .animal-product-card {
+        width: 100%;
+        border-radius: 0;
+        border-left: 0;
+        border-right: 0;
+      }
+
+      .animal-health-page .animal-product-card img {
+        height: 250px;
+      }
+
+      .animal-health-page .animal-product-card .card-body {
+        padding: 28px 7%;
+      }
+
+      .animal-health-page .animal-groups-section {
+        padding: 70px 7%;
+      }
+
       .animal-health-page .animal-groups-grid {
         grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      .animal-health-page .animal-group-card {
+        border-radius: 0;
       }
 
       .animal-health-page .animal-group-card img {
-        height: 220px;
+        height: 230px;
       }
 
       .animal-health-page .animal-store-section {
@@ -348,72 +487,50 @@
 
     </section>
 
-    <!-- WHO WE ARE -->
-    <section class="section about-section" id="what-we-do">
+    <!-- PRODUCT CATEGORIES -->
+    <section class="animal-products-section" id="products">
 
-      <p class="eyebrow">WHO WE ARE</p>
+      <div class="animal-products-grid">
 
-      <h2>Supporting healthier and more productive livestock.</h2>
+        <article class="animal-product-card">
 
-      <p>
-        Okafor Animal Health provides animal health and nutrition
-        solutions to support livestock farmers. Our focus is on
-        helping farmers care for their animals, support healthy
-        growth and improve productivity through appropriate
-        veterinary and nutritional products.
-      </p>
-
-    </section>
-
-    <!-- WHAT WE DO -->
-    <section class="section businesses-section" id="focus">
-
-      <div class="section-heading">
-
-        <p class="eyebrow">WHAT WE DO</p>
-
-        <h2>Animal health and nutrition solutions.</h2>
-
-        <p>
-          We focus on the health, nutrition and wellbeing of
-          livestock through products that support their care
-          and productivity.
-        </p>
-
-      </div>
-
-      <div class="business-grid agriscience-focus-grid">
-
-        <article class="business-card">
+          <img
+            src="product-animal-nutrition.jpg"
+            alt="Animal nutrition products"
+            loading="lazy">
 
           <div class="card-body">
 
-            <span class="card-number">01</span>
+            <span class="card-number">01 / ANIMAL NUTRITION</span>
 
-            <h3>Animal Health</h3>
+            <h2>Animal Nutrition Products</h2>
 
             <p>
-              Veterinary products and health solutions that
-              support livestock care, disease prevention
-              and responsible animal health management.
+              Nutritional products and supplements that support
+              healthy development, growth and productive livestock
+              across poultry, swine and ruminant farming.
             </p>
 
           </div>
 
         </article>
 
-        <article class="business-card">
+        <article class="animal-product-card">
+
+          <img
+            src="product-veterinary.jpg"
+            alt="Veterinary and animal health products"
+            loading="lazy">
 
           <div class="card-body">
 
-            <span class="card-number">02</span>
+            <span class="card-number">02 / VETERINARY PRODUCTS</span>
 
-            <h3>Animal Nutrition</h3>
+            <h2>Veterinary Products</h2>
 
             <p>
-              Nutritional products and supplements that help
-              support healthy development, growth and
-              productive livestock.
+              Veterinary products for livestock health, disease
+              prevention and responsible animal health management.
             </p>
 
           </div>
@@ -424,25 +541,24 @@
 
     </section>
 
-    <!-- ANIMALS WE SERVE -->
-    <section class="section businesses-section" id="animals">
+    <!-- LIVESTOCK GROUPS -->
+    <section class="animal-groups-section" id="animals">
 
-      <div class="section-heading">
+      <div class="animal-groups-heading">
 
-        <p class="eyebrow">OUR ANIMALS</p>
+        <p class="eyebrow">LIVESTOCK WE SERVE</p>
 
-        <h2>Solutions across three livestock groups.</h2>
+        <h2>Solutions across livestock farming.</h2>
 
         <p>
-          Our animal health and nutrition focus covers
-          poultry, swine and ruminants.
+          Our animal nutrition and veterinary product categories
+          serve the needs of poultry, swine and ruminant farmers.
         </p>
 
       </div>
 
       <div class="animal-groups-grid">
 
-        <!-- POULTRY -->
         <article class="animal-group-card">
 
           <img
@@ -457,15 +573,14 @@
             <h3>Poultry</h3>
 
             <p>
-              Health and nutrition products supporting
-              the care and productivity of poultry.
+              Animal health and nutrition products supporting
+              poultry care, growth and productivity.
             </p>
 
           </div>
 
         </article>
 
-        <!-- SWINE -->
         <article class="animal-group-card">
 
           <img
@@ -480,15 +595,14 @@
             <h3>Swine</h3>
 
             <p>
-              Health and nutrition solutions for the
-              wellbeing, growth and management of pigs.
+              Health and nutrition products for the wellbeing,
+              development and management of pigs.
             </p>
 
           </div>
 
         </article>
 
-        <!-- RUMINANTS -->
         <article class="animal-group-card">
 
           <img
@@ -503,8 +617,8 @@
             <h3>Ruminants</h3>
 
             <p>
-              Animal health and nutritional support
-              for cattle, goats, sheep and other ruminants.
+              Animal health and nutritional support for cattle,
+              goats, sheep and other ruminant livestock.
             </p>
 
           </div>
@@ -516,14 +630,14 @@
     </section>
 
     <!-- VISIT SOILEVA FARMCARE -->
-    <section class="animal-store-section" id="products">
+    <section class="animal-store-section" id="store">
 
       <p class="eyebrow">OUR PRODUCTS</p>
 
       <h2>Get the products your animals need.</h2>
 
       <p>
-        Explore our range of animal health and nutrition
+        Explore our range of animal nutrition and veterinary
         products through Soileva Farmcare, our agricultural
         products store.
       </p>
@@ -540,42 +654,6 @@
 
     </section>
 
-    <!-- CONTACT -->
-    <section class="farmers-section agriscience-products" id="contact">
-
-      <div class="farmers-content">
-
-        <p class="eyebrow">LET'S WORK TOGETHER</p>
-
-        <h2>Let's support healthier livestock.</h2>
-
-        <p>
-          Are you a poultry, swine or ruminant farmer?
-          Contact us to make an enquiry about our animal
-          health and nutrition solutions.
-        </p>
-
-        <a
-          href="https://wa.me/2349060485238"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="primary-button light-button">
-
-          Contact Us on WhatsApp
-
-        </a>
-
-      </div>
-
-      <div class="farmers-image">
-        <img
-          src="animal-health-farm.jpg"
-          alt="Livestock farmer receiving support at a farm"
-          loading="lazy">
-      </div>
-
-    </section>
-
   </main>
 
   <!-- SHARED C.G. OKAFOR CO. FOOTER -->
@@ -583,7 +661,6 @@
 
     <div class="footer-main">
 
-      <!-- BRAND -->
       <div class="footer-brand">
 
         <a href="index.html" class="footer-logo">
@@ -599,51 +676,31 @@
 
       </div>
 
-      <!-- COMPANY -->
       <div class="footer-column">
 
         <h4>Company</h4>
 
         <a href="about.html">About Us</a>
-
         <a href="about.html#our-history">Our History</a>
-
         <a href="careers.html">Careers</a>
-
         <a href="contact.html">Contact Us</a>
 
       </div>
 
-      <!-- BUSINESSES -->
       <div class="footer-column">
 
         <h4>Our Businesses</h4>
 
-        <a href="agriscience.html">
-          Okafor Agriscience
-        </a>
-
-        <a href="farm-technology.html">
-          Okafor Farm Technology
-        </a>
-
-        <a href="animal-health.html">
-          Okafor Animal Health
-        </a>
-
-        <a href="soileva/">
-          Soileva
-        </a>
-
-        <a href="soileva-farmcare/">
-          Soileva Farmcare
-        </a>
+        <a href="agriscience.html">Okafor Agriscience</a>
+        <a href="farm-technology.html">Okafor Farm Technology</a>
+        <a href="animal-health.html">Okafor Animal Health</a>
+        <a href="soileva/">Soileva</a>
+        <a href="soileva-farmcare/">Soileva Farmcare</a>
 
       </div>
 
     </div>
 
-    <!-- FOOTER BOTTOM -->
     <div class="footer-bottom">
 
       <span>
@@ -652,7 +709,6 @@
 
       <div class="footer-social-links">
 
-        <!-- WHATSAPP -->
         <a
           href="https://wa.me/2349060485238"
           class="social-link"
@@ -704,7 +760,6 @@
 
         </a>
 
-        <!-- FACEBOOK -->
         <a
           href="https://www.facebook.com/share/1BuxKzeTvz/"
           class="social-link"
