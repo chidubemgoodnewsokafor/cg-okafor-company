@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,6 +15,377 @@
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* HOMEPAGE EDITORIAL LAYOUT */
+
+    .editorial-home {
+      --deep: #074540;
+      --teal: #01998E;
+      --soft: #D9FAF4;
+      --ink: #202B2A;
+      --muted: #687572;
+      --line: rgba(7,69,64,.18);
+      color: var(--ink);
+    }
+
+    .editorial-home img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .editorial-label {
+      color: var(--teal);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .editorial-intro {
+      max-width: 1250px;
+      margin: auto;
+      padding: 100px 8%;
+    }
+
+    .editorial-intro h2 {
+      max-width: 1000px;
+      margin: 22px 0;
+      font-size: clamp(2rem, 4.5vw, 4rem);
+      line-height: 1.25;
+      font-weight: 600;
+    }
+
+    .editorial-intro p:not(.editorial-label) {
+      max-width: 760px;
+      color: var(--muted);
+      line-height: 1.9;
+    }
+
+    /* BUSINESS DIVISIONS */
+
+    .editorial-businesses {
+      padding: 80px 8%;
+      background: #F7FAF9;
+    }
+
+    .editorial-heading {
+      max-width: 1250px;
+      margin: 0 auto 55px;
+    }
+
+    .editorial-heading h2 {
+      max-width: 750px;
+      margin: 18px 0;
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1.25;
+    }
+
+    .editorial-heading p:not(.editorial-label) {
+      max-width: 650px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .business-feature {
+      max-width: 1250px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: clamp(35px, 7vw, 90px);
+      padding: 45px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .business-feature:last-child {
+      border-bottom: 0;
+    }
+
+    .business-feature.reverse .business-feature-image {
+      order: 2;
+    }
+
+    .business-feature-image {
+      height: 390px;
+      overflow: hidden;
+    }
+
+    .business-feature-image img {
+      transition: transform .6s ease;
+    }
+
+    .business-feature-image:hover img {
+      transform: scale(1.04);
+    }
+
+    .business-feature-content {
+      padding: 25px 0;
+    }
+
+    .business-feature-number {
+      color: var(--teal);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+    }
+
+    .business-feature-content h3 {
+      margin: 18px 0;
+      font-size: clamp(1.7rem, 3vw, 2.6rem);
+      line-height: 1.35;
+    }
+
+    .business-feature-content p {
+      color: var(--muted);
+      line-height: 1.9;
+      max-width: 520px;
+    }
+
+    .editorial-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 20px;
+      color: var(--deep);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-decoration: none;
+    }
+
+    .editorial-link span {
+      font-size: 1.2rem;
+      transition: transform .2s ease;
+    }
+
+    .editorial-link:hover span {
+      transform: translateX(5px);
+    }
+
+    /* SERVICES */
+
+    .editorial-services {
+      padding: 100px 8%;
+    }
+
+    .editorial-services-inner {
+      max-width: 1250px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: clamp(45px, 8vw, 110px);
+    }
+
+    .editorial-services-intro {
+      position: sticky;
+      top: 100px;
+      align-self: start;
+    }
+
+    .editorial-services-intro h2 {
+      margin: 20px 0;
+      font-size: clamp(2rem, 3.5vw, 3.1rem);
+      line-height: 1.3;
+    }
+
+    .editorial-services-intro p:not(.editorial-label) {
+      color: var(--muted);
+      line-height: 1.9;
+    }
+
+    .service-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .service-row {
+      display: grid;
+      grid-template-columns: 55px 1fr;
+      gap: 20px;
+      padding: 30px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .service-row-number {
+      color: var(--teal);
+      font-size: .8rem;
+      font-weight: 700;
+    }
+
+    .service-row h3 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+    }
+
+    .service-row p {
+      margin: 0;
+      max-width: 570px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    /* IMPACT */
+
+    .farmers-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 520px;
+      background: var(--deep);
+      color: white;
+    }
+
+    .farmers-image {
+      min-height: 450px;
+    }
+
+    .farmers-content {
+      padding: clamp(45px, 7vw, 100px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .farmers-content .eyebrow {
+      color: #A8DCD4;
+    }
+
+    .farmers-content h2 {
+      max-width: 550px;
+      margin: 20px 0;
+      font-size: clamp(2rem, 3.5vw, 3.2rem);
+      line-height: 1.3;
+    }
+
+    .farmers-content p:not(.eyebrow) {
+      max-width: 550px;
+      color: rgba(255,255,255,.78);
+      line-height: 1.9;
+    }
+
+    .farmers-content .primary-button {
+      margin-top: 20px;
+    }
+
+    /* PRODUCTS */
+
+    .editorial-products {
+      padding: 100px 8%;
+    }
+
+    .editorial-products-inner {
+      max-width: 1250px;
+      margin: auto;
+    }
+
+    .editorial-products-heading {
+      max-width: 720px;
+      margin-bottom: 55px;
+    }
+
+    .editorial-products-heading h2 {
+      margin: 18px 0;
+      font-size: clamp(2rem, 4vw, 3.3rem);
+      line-height: 1.25;
+    }
+
+    .editorial-products-heading p:not(.editorial-label) {
+      color: var(--muted);
+      line-height: 1.9;
+    }
+
+    .product-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: clamp(35px, 7vw, 90px);
+      padding: 40px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .product-row.reverse .product-row-image {
+      order: 2;
+    }
+
+    .product-row-image {
+      height: 340px;
+      overflow: hidden;
+    }
+
+    .product-row-content h3 {
+      margin: 15px 0;
+      font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+    }
+
+    .product-row-content p {
+      max-width: 520px;
+      color: var(--muted);
+      line-height: 1.9;
+    }
+
+    .product-row-content .editorial-link {
+      margin-top: 12px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 760px) {
+      .editorial-intro {
+        padding: 75px 7%;
+      }
+
+      .editorial-businesses,
+      .editorial-services,
+      .editorial-products {
+        padding: 75px 7%;
+      }
+
+      .business-feature,
+      .product-row,
+      .editorial-services-inner,
+      .farmers-section {
+        grid-template-columns: 1fr;
+      }
+
+      .business-feature {
+        gap: 20px;
+        padding: 35px 0;
+      }
+
+      .business-feature.reverse .business-feature-image,
+      .product-row.reverse .product-row-image {
+        order: 0;
+      }
+
+      .business-feature-image,
+      .product-row-image {
+        height: 270px;
+      }
+
+      .business-feature-content {
+        padding: 5px 0 15px;
+      }
+
+      .editorial-services-intro {
+        position: static;
+      }
+
+      .farmers-image {
+        min-height: 300px;
+      }
+
+      .farmers-content {
+        padding: 55px 7%;
+      }
+
+      .product-row {
+        gap: 20px;
+        padding: 30px 0;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -146,407 +518,281 @@
 </section>
 
 
-<!-- OUR COMPANY -->
-<section class="section about-section" id="about">
+<main class="editorial-home">
 
-  <p class="eyebrow">OUR COMPANY</p>
+  <!-- OUR COMPANY -->
+  <section class="editorial-intro" id="about">
 
-  <h1>
-    C.G. Okafor Co. is a leading Nigerian agricultural solutions company,
-    offering agricultural inputs, animal health and nutrition products,
-    and farm technology for crop production and livestock farming.
-  </h1>
+    <p class="editorial-label">OUR COMPANY</p>
 
-  <a href="about.html" class="text-link">
-    Explore About Us <span>→</span>
-  </a>
+    <h2>
+      Creating value for farmers and nourishing people through practical
+      agricultural solutions.
+    </h2>
 
-</section>
+    <p>
+      C.G. Okafor Co. is a Nigerian agricultural solutions and technology
+      company providing agricultural inputs, animal health and nutrition
+      products, farm technology and services that support crop production
+      and livestock farming.
+    </p>
 
-
-<!-- BUSINESS DIVISIONS -->
-<section class="section businesses-section" id="businesses">
-
-  <div class="section-heading">
-
-    <p class="eyebrow">OUR BUSINESS DIVISIONS</p>
-
-    <h2>Specialised businesses. Practical agricultural solutions.</h2>
-
-  </div>
-
-  <div class="business-grid">
-
-    <!-- AGRISCIENCE -->
-    <a href="agriscience.html" class="business-card">
-
-      <div class="card-image">
-        <img src="business-agriscience.jpg" alt="Seeds, crops and agricultural production">
-      </div>
-
-      <div class="card-body">
-
-        <span class="card-number">01</span>
-
-        <h3>
-          Seeds, crop protection and plant nutrition for better crop production.
-        </h3>
-
-        <span class="card-link">
-          VISIT OKAFOR AGRISCIENCE →
-        </span>
-
-      </div>
+    <a href="about.html" class="editorial-link">
+      EXPLORE ABOUT US <span>→</span>
     </a>
 
-
-    <!-- FARM TECHNOLOGY -->
-    <a href="farm-technology.html" class="business-card">
-
-      <div class="card-image">
-        <img src="business-farm-technology.jpg" alt="Modern poultry and livestock farm infrastructure">
-      </div>
-
-      <div class="card-body">
-
-        <span class="card-number">02</span>
-
-        <h3>
-          Farm design, construction, equipment and automation.
-        </h3>
-
-        <span class="card-link">
-          VISIT FARM TECHNOLOGY →
-        </span>
-
-      </div>
-    </a>
+  </section>
 
 
-    <!-- ANIMAL HEALTH -->
-    <a href="animal-health.html" class="business-card">
+  <!-- BUSINESS DIVISIONS -->
+  <section class="editorial-businesses" id="businesses">
 
-      <div class="card-image">
-        <img src="business-foods.jpg" alt="Healthy livestock and animal production">
-      </div>
+    <div class="editorial-heading">
 
-      <div class="card-body">
+      <p class="editorial-label">OUR BUSINESS DIVISIONS</p>
 
-        <span class="card-number">03</span>
-
-        <h3>
-          Animal nutrition and veterinary products for healthier, more productive livestock.
-        </h3>
-
-        <span class="card-link">
-          VISIT OKAFOR ANIMAL HEALTH →
-        </span>
-
-      </div>
-    </a>
-
-
-    <!-- SOILEVA -->
-    <a href="soileva/" class="business-card">
-
-      <div class="card-image">
-        <img src="business-soileva.jpg" alt="Soileva agricultural business">
-      </div>
-
-      <div class="card-body">
-
-        <span class="card-number">04</span>
-
-        <h3>
-          Fresh vegetable, fruits and poultry produce.
-        </h3>
-
-        <span class="card-link">
-          VISIT SOILEVA →
-        </span>
-
-      </div>
-    </a>
-
-  </div>
-</section>
-
-
-<!-- OUR SERVICES -->
-<section class="what-we-do-section" id="services">
-
-  <div class="what-we-do-container">
-
-    <div class="what-we-do-heading">
-
-      <p class="eyebrow">OUR SERVICES</p>
-
-      <h2>Practical expertise. Real farm solutions.</h2>
+      <h2>Specialised businesses. Practical agricultural solutions.</h2>
 
       <p>
-        From planning and building farm facilities to installing equipment
-        and connecting agricultural businesses to markets, access practical
-        support for your farming and business operations.
+        Our businesses focus on different areas of agriculture, bringing
+        together products, services and practical support for farmers.
       </p>
 
     </div>
 
 
-    <div class="our-services">
+    <!-- AGRISCIENCE -->
+    <article class="business-feature">
 
-      <div class="services-grid">
+      <div class="business-feature-image">
+        <img src="business-agriscience.jpg"
+             alt="Seeds, crops and agricultural production"
+             loading="lazy">
+      </div>
 
-        <!-- POULTRY FARM DESIGN -->
-        <article class="service-item">
+      <div class="business-feature-content">
 
-          <div class="service-icon">
+        <span class="business-feature-number">01 / OKAFOR AGRISCIENCE</span>
 
-            <svg viewBox="0 0 100 100" role="img" aria-label="Poultry farm building">
+        <h3>Supporting better crop production from the ground up.</h3>
 
-              <path d="M10 44L50 13L90 44"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="4"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"/>
+        <p>
+          Access quality seeds, crop protection and plant nutrition products
+          to support crop establishment, plant health and productive harvests.
+        </p>
 
-              <path d="M18 42V86H82V42"
-                    fill="#01998E"
-                    fill-opacity=".12"
-                    stroke="currentColor"
-                    stroke-width="3"/>
+        <a href="agriscience.html" class="editorial-link">
+          VISIT OKAFOR AGRISCIENCE <span>→</span>
+        </a>
 
-              <path d="M39 86V59Q39 54 44 54H56Q61 54 61 59V86"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="3"/>
+      </div>
 
-              <path d="M25 53H34V65H25Z M66 53H75V65H66Z"
-                    fill="#01998E"
-                    fill-opacity=".3"
-                    stroke="currentColor"
-                    stroke-width="2"/>
+    </article>
 
-              <path d="M10 88H90"
-                    stroke="currentColor"
-                    stroke-width="3"
-                    stroke-linecap="round"/>
 
-            </svg>
+    <!-- FARM TECHNOLOGY -->
+    <article class="business-feature reverse">
 
+      <div class="business-feature-image">
+        <img src="business-farm-technology.jpg"
+             alt="Modern poultry and livestock farm infrastructure"
+             loading="lazy">
+      </div>
+
+      <div class="business-feature-content">
+
+        <span class="business-feature-number">02 / OKAFOR FARM TECHNOLOGY</span>
+
+        <h3>Farm facilities designed for efficient production.</h3>
+
+        <p>
+          From poultry and swine farm design to construction, equipment
+          installation and automation, we support the development of
+          practical farm infrastructure.
+        </p>
+
+        <a href="farm-technology.html" class="editorial-link">
+          VISIT FARM TECHNOLOGY <span>→</span>
+        </a>
+
+      </div>
+
+    </article>
+
+
+    <!-- ANIMAL HEALTH -->
+    <article class="business-feature">
+
+      <div class="business-feature-image">
+        <img src="business-foods.jpg"
+             alt="Healthy livestock and animal production"
+             loading="lazy">
+      </div>
+
+      <div class="business-feature-content">
+
+        <span class="business-feature-number">03 / OKAFOR ANIMAL HEALTH</span>
+
+        <h3>Better nutrition and health support for livestock.</h3>
+
+        <p>
+          Find animal nutrition products and veterinary products for poultry,
+          swine and ruminants, supporting animal health and productive farming.
+        </p>
+
+        <a href="animal-health.html" class="editorial-link">
+          VISIT OKAFOR ANIMAL HEALTH <span>→</span>
+        </a>
+
+      </div>
+
+    </article>
+
+
+    <!-- SOILEVA -->
+    <article class="business-feature reverse">
+
+      <div class="business-feature-image">
+        <img src="business-soileva.jpg"
+             alt="Soileva agricultural business"
+             loading="lazy">
+      </div>
+
+      <div class="business-feature-content">
+
+        <span class="business-feature-number">04 / SOILEVA</span>
+
+        <h3>Growing and supplying quality agricultural produce.</h3>
+
+        <p>
+          Soileva is our agricultural business focused on fresh vegetables,
+          fruits and poultry produce.
+        </p>
+
+        <a href="soileva/" class="editorial-link">
+          VISIT SOILEVA <span>→</span>
+        </a>
+
+      </div>
+
+    </article>
+
+  </section>
+
+
+  <!-- SERVICES -->
+  <section class="editorial-services" id="services">
+
+    <div class="editorial-services-inner">
+
+      <div class="editorial-services-intro">
+
+        <p class="editorial-label">OUR SERVICES</p>
+
+        <h2>Practical expertise. Real farm solutions.</h2>
+
+        <p>
+          From planning and building farm facilities to installing equipment
+          and connecting agricultural businesses to markets, access practical
+          support for your farming and business operations.
+        </p>
+
+      </div>
+
+      <div class="service-list">
+
+        <article class="service-row">
+          <span class="service-row-number">01</span>
+          <div>
+            <h3>Poultry Farm Design &amp; Building</h3>
+            <p>
+              Plan and build poultry houses designed around your production
+              needs, available space and farm operations.
+            </p>
           </div>
-
-          <h4>Poultry Farm Design &amp; Building</h4>
-
-          <p>
-            Plan and build poultry houses designed around your production
-            needs, available space and farm operations.
-          </p>
-
         </article>
 
-
-        <!-- EQUIPMENT AUTOMATION -->
-        <article class="service-item">
-
-          <div class="service-icon">
-
-            <svg viewBox="0 0 100 100" role="img" aria-label="Farm equipment automation">
-
-              <rect x="22" y="20" width="56" height="62" rx="5"
-                    fill="#01998E"
-                    fill-opacity=".12"
-                    stroke="currentColor"
-                    stroke-width="3"/>
-
-              <rect x="32" y="30" width="36" height="20" rx="2"
-                    fill="#01998E"
-                    fill-opacity=".2"
-                    stroke="currentColor"
-                    stroke-width="2"/>
-
-              <path d="M39 40H61"
-                    stroke="currentColor"
-                    stroke-width="2.5"
-                    stroke-linecap="round"/>
-
-              <circle cx="38" cy="63" r="4" fill="#01998E" stroke="currentColor" stroke-width="1.5"/>
-              <circle cx="50" cy="63" r="4" fill="#01998E" stroke="currentColor" stroke-width="1.5"/>
-              <circle cx="62" cy="63" r="4" fill="#01998E" stroke="currentColor" stroke-width="1.5"/>
-
-              <path d="M50 9V20M50 82V92M12 51H22M78 51H88M43 92H57"
-                    stroke="currentColor"
-                    stroke-width="3"
-                    stroke-linecap="round"/>
-
-            </svg>
-
+        <article class="service-row">
+          <span class="service-row-number">02</span>
+          <div>
+            <h3>Equipment Automation &amp; Installation</h3>
+            <p>
+              Set up farm equipment and automated systems for feeding,
+              watering, ventilation, cooling and other essential operations.
+            </p>
           </div>
-
-          <h4>Equipment Automation &amp; Installation</h4>
-
-          <p>
-            Set up farm equipment and automated systems for feeding,
-            watering, ventilation, cooling and other essential operations.
-          </p>
-
         </article>
 
-
-        <!-- PIG FARM DESIGN -->
-        <article class="service-item">
-
-          <div class="service-icon">
-
-            <svg viewBox="0 0 100 100" role="img" aria-label="Pig farm design and building">
-
-              <path d="M12 42L50 15L88 42"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="4"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"/>
-
-              <path d="M19 42V85H81V42"
-                    fill="#01998E"
-                    fill-opacity=".12"
-                    stroke="currentColor"
-                    stroke-width="3"/>
-
-              <path d="M32 85V66H68V85M36 66V57H64V66"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="3"/>
-
-              <path d="M12 88H88"
-                    stroke="currentColor"
-                    stroke-width="3"
-                    stroke-linecap="round"/>
-
-              <path d="M39 76H61"
-                    stroke="currentColor"
-                    stroke-width="2.5"
-                    stroke-linecap="round"/>
-
-            </svg>
-
+        <article class="service-row">
+          <span class="service-row-number">03</span>
+          <div>
+            <h3>Swine Farm Design &amp; Building</h3>
+            <p>
+              Design and build practical pig housing suited to breeding,
+              farrowing and different stages of swine production.
+            </p>
           </div>
-
-          <h4>Swine Farm Design &amp; Building</h4>
-
-          <p>
-            Design and build practical pig housing suited to breeding,
-            farrowing and different stages of swine production.
-          </p>
-
         </article>
 
-
-        <!-- MARKET CONNECTION -->
-        <article class="service-item">
-
-          <div class="service-icon">
-
-            <svg viewBox="0 0 100 100" role="img" aria-label="Agricultural market connections">
-
-              <circle cx="24" cy="30" r="11"
-                      fill="#01998E"
-                      fill-opacity=".2"
-                      stroke="currentColor"
-                      stroke-width="3"/>
-
-              <circle cx="76" cy="30" r="11"
-                      fill="#01998E"
-                      fill-opacity=".2"
-                      stroke="currentColor"
-                      stroke-width="3"/>
-
-              <circle cx="50" cy="77" r="11"
-                      fill="#01998E"
-                      fill-opacity=".2"
-                      stroke="currentColor"
-                      stroke-width="3"/>
-
-              <path d="M34 34L43 65M66 34L57 65M35 30H65"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="3"
-                    stroke-linecap="round"/>
-
-              <path d="M20 30H28M72 30H80M46 77H54"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"/>
-
-              <path d="M44 49H56"
-                    stroke="#01998E"
-                    stroke-width="3"
-                    stroke-linecap="round"/>
-
-            </svg>
-
+        <article class="service-row">
+          <span class="service-row-number">04</span>
+          <div>
+            <h3>Market Connection &amp; Brokerage</h3>
+            <p>
+              Connect with produce buyers, source agricultural products
+              and establish useful business connections.
+            </p>
           </div>
-
-          <h4>Market Connection &amp; Brokerage</h4>
-
-          <p>
-            Connect with produce buyers, source agricultural products
-            and establish useful business connections.
-          </p>
-
         </article>
 
       </div>
+
     </div>
 
-  </div>
-</section>
+  </section>
 
 
+  <!-- OUR IMPACT -->
+  <section class="farmers-section" id="impact">
 
-<!-- OUR IMPACT -->
-<section class="farmers-section" id="impact">
+    <div class="farmers-image">
+      <img src="farmers-by-okafor.jpg"
+           alt="Farmers working in agricultural production"
+           loading="lazy">
+    </div>
 
-  <div class="farmers-image">
-    <img src="farmers-by-okafor.jpg"
-         alt="Farmers working in agricultural production">
-  </div>
+    <div class="farmers-content">
 
-  <div class="farmers-content">
+      <p class="eyebrow">OUR IMPACT</p>
 
-    <p class="eyebrow">OUR IMPACT</p>
+      <h2>Better solutions. Better farm outcomes.</h2>
 
-    <h2>Better solutions. Better farm outcomes.</h2>
+      <p>
+        We are creating opportunities for more profitable and successful
+        farming. Our products and services help farmers make better
+        production decisions, improve farm operations and get more value
+        from agricultural production.
+      </p>
 
-    <p>
-      we are creating future of profitable and successful farmers our products and services
-      are helping farmers make better production decisions.
-      Better-performing farms, more efficient
-      operations and stronger returns from agricultural production.
-    </p>
+      <a href="impact.html" class="primary-button light-button">
+        Explore Our Impact
+      </a>
 
-    <a href="impact.html" class="primary-button light-button">
-      Explore Our Impact
-    </a>
+    </div>
 
-  </div>
-
-</section>
+  </section>
 
 
+  <!-- OUR PRODUCTS -->
+  <section class="editorial-products" id="products">
 
-<!-- OUR PRODUCTS -->
-<section class="what-we-do-section" id="products">
+    <div class="editorial-products-inner">
 
-  <div class="what-we-do-container">
+      <div class="editorial-products-heading">
 
-    <div class="what-we-supply">
+        <p class="editorial-label">OUR PRODUCTS</p>
 
-      <div class="subsection-heading">
-
-        <p class="eyebrow">OUR PRODUCTS</p>
-
-        <h3>Products for productive farms.</h3>
+        <h2>Products for productive farms.</h2>
 
         <p>
           Find agricultural inputs, animal health products and farm
@@ -556,143 +802,155 @@
       </div>
 
 
-      <div class="products-track">
+      <!-- PLANT NUTRITION -->
+      <article class="product-row">
 
-        <!-- PLANT NUTRITION -->
-        <article class="product-card">
+        <div class="product-row-image">
+          <img src="plant-nutrition.jpg"
+               alt="Plant nutrition and fertilizer products"
+               loading="lazy">
+        </div>
 
-          <a href="product.com"
-             class="product-image"
-             aria-label="View plant nutrition products">
+        <div class="product-row-content">
+
+          <span class="business-feature-number">01 / CROP PRODUCTION</span>
+
+          <h3>Plant Nutrition</h3>
+
+          <p>
+            Give your crops the nutrients they need with fertilizers
+            and plant nutrition products for different growth stages.
+          </p>
+
+          <a href="product.com" class="editorial-link">
+            VIEW PRODUCTS <span>→</span>
           </a>
 
-          <div class="product-card-body">
+        </div>
 
-            <h4>Plant Nutrition</h4>
-
-            <p>
-              Give your crops the nutrients they need with fertilizers
-              and plant nutrition products for different growth stages.
-            </p>
-
-            <a href="product.com" class="product-link">
-              View Products <span>→</span>
-            </a>
-
-          </div>
-        </article>
+      </article>
 
 
-        <!-- SEEDS -->
-        <article class="product-card">
+      <!-- SEEDS -->
+      <article class="product-row reverse">
 
-          <a href="product.com"
-             class="product-image"
-             aria-label="View seed products">
+        <div class="product-row-image">
+          <img src="seeds.jpg"
+               alt="Vegetable and crop seeds"
+               loading="lazy">
+        </div>
+
+        <div class="product-row-content">
+
+          <span class="business-feature-number">02 / CROP PRODUCTION</span>
+
+          <h3>Seeds</h3>
+
+          <p>
+            Explore vegetable and other crop seeds suited to your
+            planting needs and production goals.
+          </p>
+
+          <a href="product.com" class="editorial-link">
+            VIEW PRODUCTS <span>→</span>
           </a>
 
-          <div class="product-card-body">
+        </div>
 
-            <h4>Seeds</h4>
-
-            <p>
-              Explore vegetable and other crop seeds suited to your
-              planting needs and production goals.
-            </p>
-
-            <a href="product.com" class="product-link">
-              View Products <span>→</span>
-            </a>
-
-          </div>
-        </article>
+      </article>
 
 
-        <!-- CROP PROTECTION -->
-        <article class="product-card">
+      <!-- CROP PROTECTION -->
+      <article class="product-row">
 
-          <a href="product.com"
-             class="product-image"
-             aria-label="View crop protection products">
+        <div class="product-row-image">
+          <img src="crop-protection.jpg"
+               alt="Crop protection products and healthy crops"
+               loading="lazy">
+        </div>
+
+        <div class="product-row-content">
+
+          <span class="business-feature-number">03 / CROP PRODUCTION</span>
+
+          <h3>Crop Protection</h3>
+
+          <p>
+            Find products to help you manage weeds, pests and
+            crop diseases throughout the growing season.
+          </p>
+
+          <a href="product.com" class="editorial-link">
+            VIEW PRODUCTS <span>→</span>
           </a>
 
-          <div class="product-card-body">
+        </div>
 
-            <h4>Crop Protection</h4>
-
-            <p>
-              Find products to help you manage weeds, pests and
-              crop diseases throughout the growing season.
-            </p>
-
-            <a href="product.com" class="product-link">
-              View Products <span>→</span>
-            </a>
-
-          </div>
-        </article>
+      </article>
 
 
-        <!-- ANIMAL HEALTH AND NUTRITION -->
-        <article class="product-card">
+      <!-- ANIMAL HEALTH -->
+      <article class="product-row reverse">
 
-          <a href="product.com"
-             class="product-image"
-             aria-label="View animal health and nutrition products">
+        <div class="product-row-image">
+          <img src="animal-health.jpg"
+               alt="Animal health and nutrition products"
+               loading="lazy">
+        </div>
+
+        <div class="product-row-content">
+
+          <span class="business-feature-number">04 / LIVESTOCK PRODUCTION</span>
+
+          <h3>Animal Health &amp; Nutrition</h3>
+
+          <p>
+            Find veterinary products, feed supplements and nutritional
+            products for poultry, swine and ruminants.
+          </p>
+
+          <a href="product.com" class="editorial-link">
+            VIEW PRODUCTS <span>→</span>
           </a>
 
-          <div class="product-card-body">
+        </div>
 
-            <h4>Animal Health &amp; Nutrition</h4>
-
-            <p>
-              Find veterinary products, feed supplements and nutritional
-              products for poultry, swine and ruminants.
-            </p>
-
-            <a href="product.com" class="product-link">
-              View Products <span>→</span>
-            </a>
-
-          </div>
-        </article>
+      </article>
 
 
-        <!-- FARM EQUIPMENT -->
-        <article class="product-card">
+      <!-- FARM EQUIPMENT -->
+      <article class="product-row">
 
-          <a href="product.com"
-             class="product-image"
-             aria-label="View poultry and swine equipment">
+        <div class="product-row-image">
+          <img src="farm-equipment.jpg"
+               alt="Poultry and swine farm equipment"
+               loading="lazy">
+        </div>
+
+        <div class="product-row-content">
+
+          <span class="business-feature-number">05 / FARM TECHNOLOGY</span>
+
+          <h3>Poultry &amp; Swine Equipment</h3>
+
+          <p>
+            Get practical farm equipment and systems for feeding,
+            watering, housing and everyday farm operations.
+          </p>
+
+          <a href="product.com" class="editorial-link">
+            VIEW PRODUCTS <span>→</span>
           </a>
 
-          <div class="product-card-body">
+        </div>
 
-            <h4>Poultry &amp; Swine Equipment</h4>
-
-            <p>
-              Get practical farm equipment and systems for feeding,
-              watering, housing and everyday farm operations.
-            </p>
-
-            <a href="product.com" class="product-link">
-              View Products <span>→</span>
-            </a>
-
-          </div>
-        </article>
-
-      </div>
-
-
-      <div class="products-scroll-note">
-        <span>←</span> Explore our products <span>→</span>
-      </div>
+      </article>
 
     </div>
 
-  </div>
-</section>
+  </section>
+
+</main>
 
 
 <!-- FOOTER -->
