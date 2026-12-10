@@ -496,7 +496,7 @@ function startHeroTimer() {
 
     showSlide(currentSlide + 1);
 
-  }, 6500);
+  }, 3500);
 
 }
 
