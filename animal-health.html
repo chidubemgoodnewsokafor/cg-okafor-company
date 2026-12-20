@@ -17,27 +17,34 @@
 
   <style>
     /* =====================================================
-       OKAFOR ANIMAL HEALTH
+       OKAFOR ANIMAL HEALTH — FULL WIDTH DESIGN
        ===================================================== */
 
     .animal-health-page {
       font-family: 'Comfortaa', sans-serif;
       color: #1E292B;
       overflow-x: hidden;
+      width: 100%;
     }
 
-    .animal-health-page * {
+    .animal-health-page *,
+    .animal-health-page *::before,
+    .animal-health-page *::after {
       box-sizing: border-box;
     }
 
     .animal-health-page section {
       position: relative;
+      width: 100%;
     }
 
-    /* HERO */
+    /* =====================================================
+       HERO
+       ===================================================== */
 
     .animal-health-page .animal-health-hero {
-      min-height: 650px;
+      min-height: 100vh;
+      min-height: 100svh;
       background:
         linear-gradient(
           90deg,
@@ -49,8 +56,7 @@
       color: #ffffff;
       display: flex;
       align-items: center;
-      padding: 110px 8% 100px;
-      position: relative;
+      padding: 120px 7% 110px;
       isolation: isolate;
     }
 
@@ -79,7 +85,8 @@
     }
 
     .animal-health-page .animal-health-hero-content {
-      max-width: 850px;
+      width: 100%;
+      max-width: 1000px;
     }
 
     .animal-health-page .animal-health-eyebrow {
@@ -88,23 +95,23 @@
       font-weight: 700;
       letter-spacing: 2.5px;
       line-height: 1.7;
-      margin: 0 0 20px;
+      margin: 0 0 24px;
     }
 
     .animal-health-page .animal-health-hero h1 {
-      font-size: clamp(42px, 7vw, 82px);
-      line-height: 1.12;
-      letter-spacing: -3px;
+      font-size: clamp(48px, 8vw, 105px);
+      line-height: 1.08;
+      letter-spacing: -4px;
       font-weight: 700;
-      max-width: 800px;
+      max-width: 1000px;
       margin: 0;
       color: #ffffff;
     }
 
     .animal-health-page .animal-health-hero-bottom {
       position: absolute;
-      bottom: 38px;
-      left: 8%;
+      bottom: 42px;
+      left: 7%;
       display: flex;
       align-items: center;
       gap: 14px;
@@ -116,17 +123,15 @@
 
     .animal-health-page .animal-health-hero-bottom span {
       display: block;
-      width: 40px;
+      width: 45px;
       height: 1px;
       background: #D9822B;
     }
 
-    /* SHARED SECTION STYLES */
 
-    .animal-health-page .animal-section-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-    }
+    /* =====================================================
+       SECTION TYPOGRAPHY
+       ===================================================== */
 
     .animal-health-page .animal-eyebrow {
       color: #D9822B;
@@ -134,64 +139,69 @@
       font-weight: 700;
       letter-spacing: 2px;
       line-height: 1.7;
-      margin: 0 0 18px;
+      margin: 0 0 20px;
     }
 
     .animal-health-page .animal-section-heading {
-      font-size: clamp(30px, 4vw, 48px);
-      line-height: 1.25;
-      letter-spacing: -1.5px;
-      margin: 0 0 20px;
+      font-size: clamp(32px, 4.5vw, 58px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+      margin: 0 0 24px;
       color: #1E292B;
     }
 
     .animal-health-page .animal-section-intro {
       color: #647174;
       font-size: 14px;
-      line-height: 1.9;
-      max-width: 720px;
+      line-height: 2;
+      max-width: 850px;
       margin: 0;
     }
 
-    /* FARMER CHALLENGES */
+
+    /* =====================================================
+       FARMER CHALLENGES
+       Full-width layout, no centred container
+       ===================================================== */
 
     .animal-health-page .animal-challenges-section {
-      padding: 105px 8%;
-      background: #F5F7F6;
+      padding: 110px 7%;
+      background: #F3F5F3;
     }
 
     .animal-health-page .animal-challenges-layout {
+      width: 100%;
       display: grid;
-      grid-template-columns: .9fr 1.1fr;
-      gap: 80px;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 9%;
       align-items: center;
-      max-width: 1200px;
-      margin: 0 auto;
+      margin: 0;
     }
 
     .animal-health-page .animal-challenges-copy {
-      max-width: 470px;
+      width: 100%;
+      max-width: 600px;
     }
 
     .animal-health-page .animal-challenges-copy .animal-section-heading {
-      max-width: 450px;
+      max-width: 600px;
     }
 
     .animal-health-page .animal-challenges-list {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 0;
-      border-top: 1px solid rgba(30,41,43,.13);
+      border-top: 1px solid rgba(30,41,43,.16);
     }
 
     .animal-health-page .animal-challenge {
-      padding: 27px 22px 27px 0;
-      border-bottom: 1px solid rgba(30,41,43,.13);
+      padding: 30px 30px 30px 0;
+      border-bottom: 1px solid rgba(30,41,43,.16);
     }
 
     .animal-health-page .animal-challenge:nth-child(even) {
-      padding-left: 25px;
-      border-left: 1px solid rgba(30,41,43,.13);
+      padding-left: 30px;
+      border-left: 1px solid rgba(30,41,43,.16);
     }
 
     .animal-health-page .animal-challenge-number {
@@ -200,43 +210,46 @@
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 2px;
-      margin-bottom: 13px;
+      margin-bottom: 16px;
     }
 
     .animal-health-page .animal-challenge h3 {
       color: #1E292B;
-      font-size: 17px;
+      font-size: 18px;
       line-height: 1.5;
-      margin: 0 0 10px;
+      margin: 0 0 12px;
     }
 
     .animal-health-page .animal-challenge p {
       color: #647174;
       font-size: 12px;
-      line-height: 1.8;
+      line-height: 1.9;
       margin: 0;
     }
 
-    /* OUR RESPONSE */
+
+    /* =====================================================
+       OUR RESPONSE
+       Full-width image and text
+       ===================================================== */
 
     .animal-health-page .animal-response-section {
-      padding: 100px 8%;
+      padding: 0;
       background: #ffffff;
     }
 
     .animal-health-page .animal-response-layout {
-      max-width: 1200px;
-      margin: 0 auto;
+      width: 100%;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 75px;
-      align-items: center;
+      gap: 0;
+      align-items: stretch;
+      margin: 0;
     }
 
     .animal-health-page .animal-response-image {
-      min-height: 470px;
+      min-height: 650px;
       overflow: hidden;
-      border-radius: 5px;
       position: relative;
     }
 
@@ -244,87 +257,104 @@
       display: block;
       width: 100%;
       height: 100%;
-      min-height: 470px;
+      min-height: 650px;
       object-fit: cover;
     }
 
     .animal-health-page .animal-response-copy {
-      max-width: 520px;
+      width: 100%;
+      max-width: none;
+      padding: 100px 11%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: #ffffff;
     }
 
     .animal-health-page .animal-response-copy h2 {
       color: #1E292B;
-      font-size: clamp(30px, 4vw, 47px);
-      line-height: 1.25;
-      letter-spacing: -1.5px;
-      margin: 0 0 22px;
+      font-size: clamp(32px, 4.2vw, 55px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+      margin: 0 0 25px;
     }
 
     .animal-health-page .animal-response-copy p {
       color: #647174;
-      font-size: 14px;
-      line-height: 1.95;
+      font-size: 13px;
+      line-height: 2;
       margin: 0 0 18px;
     }
 
     .animal-health-page .animal-response-points {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 15px;
+      gap: 18px 25px;
       margin-top: 30px;
     }
 
     .animal-health-page .animal-response-point {
       border-left: 3px solid #D9822B;
-      padding: 5px 0 5px 14px;
+      padding: 7px 0 7px 15px;
       color: #1E292B;
       font-size: 12px;
       font-weight: 700;
       line-height: 1.7;
     }
 
-    /* PRODUCT CATEGORIES */
+
+    /* =====================================================
+       PRODUCT CATEGORIES
+       Large edge-to-edge image panels
+       ===================================================== */
 
     .animal-health-page .animal-products-section {
-      padding: 100px 8%;
-      background: #F5F7F6;
+      padding: 100px 0 0;
+      background: #F3F5F3;
     }
 
     .animal-health-page .animal-products-heading {
-      max-width: 1200px;
-      margin: 0 auto 45px;
+      padding: 0 7%;
+      margin: 0 0 65px;
+    }
+
+    .animal-health-page .animal-products-heading .animal-section-heading {
+      max-width: 950px;
     }
 
     .animal-health-page .animal-products-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 30px;
-      max-width: 1200px;
-      margin: 0 auto;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      width: 100%;
+      margin: 0;
     }
 
     .animal-health-page .animal-product-card {
-      background: #ffffff;
+      background: #1E292B;
       overflow: hidden;
-      box-shadow: 0 10px 35px rgba(30, 41, 43, .07);
-      border: 1px solid rgba(30, 41, 43, .06);
-      transition: transform .3s ease, box-shadow .3s ease;
-    }
-
-    .animal-health-page .animal-product-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 18px 42px rgba(30, 41, 43, .12);
+      position: relative;
+      min-width: 0;
+      color: #ffffff;
     }
 
     .animal-health-page .animal-product-card img {
       display: block;
       width: 100%;
-      height: 310px;
+      height: 440px;
       object-fit: cover;
+      transition: transform .6s ease;
+    }
+
+    .animal-health-page .animal-product-card:hover img {
+      transform: scale(1.035);
     }
 
     .animal-health-page .animal-product-card .card-body {
-      padding: 35px;
+      padding: 55px 9%;
+      min-height: 390px;
+      background: #ffffff;
+      color: #1E292B;
     }
 
     .animal-health-page .animal-product-card .card-number {
@@ -333,106 +363,120 @@
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 2px;
-      margin-bottom: 16px;
+      margin-bottom: 20px;
     }
 
     .animal-health-page .animal-product-card h3 {
       color: #1E292B;
-      font-size: clamp(23px, 3vw, 32px);
-      line-height: 1.3;
-      margin: 0 0 15px;
+      font-size: clamp(25px, 3.2vw, 40px);
+      line-height: 1.25;
+      letter-spacing: -1px;
+      margin: 0 0 20px;
     }
 
     .animal-health-page .animal-product-card p {
       color: #647174;
       font-size: 13px;
-      line-height: 1.9;
+      line-height: 2;
       margin: 0;
+      max-width: 650px;
     }
 
     .animal-health-page .animal-product-list {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-top: 25px;
-      padding-top: 22px;
-      border-top: 1px solid rgba(30,41,43,.10);
+      gap: 16px 25px;
+      margin-top: 30px;
+      padding-top: 25px;
+      border-top: 1px solid rgba(30,41,43,.12);
     }
 
     .animal-health-page .animal-product-list span {
       color: #1E292B;
       font-size: 11px;
-      line-height: 1.6;
+      line-height: 1.7;
       font-weight: 700;
-      padding-left: 13px;
+      padding-left: 15px;
       position: relative;
     }
 
     .animal-health-page .animal-product-list span::before {
       content: "";
       position: absolute;
-      width: 5px;
-      height: 5px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: #D9822B;
       left: 0;
       top: 6px;
     }
 
-    /* LIVESTOCK GROUPS */
+
+    /* =====================================================
+       LIVESTOCK GROUPS
+       Full-width image-led sections
+       ===================================================== */
 
     .animal-health-page .animal-groups-section {
-      padding: 105px 8%;
+      padding: 105px 0 0;
       background: #ffffff;
     }
 
     .animal-health-page .animal-groups-heading {
-      max-width: 760px;
-      margin: 0 auto 45px;
-      text-align: center;
-    }
-
-    .animal-health-page .animal-groups-heading .animal-eyebrow {
-      color: #D9822B;
+      padding: 0 7%;
+      margin: 0 0 55px;
+      text-align: left;
     }
 
     .animal-health-page .animal-groups-heading h2 {
       color: #1E292B;
-      font-size: clamp(30px, 4vw, 46px);
-      line-height: 1.25;
-      letter-spacing: -1.5px;
-      margin: 0 0 16px;
+      font-size: clamp(34px, 4.5vw, 58px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+      margin: 0 0 20px;
     }
 
     .animal-health-page .animal-groups-heading p:last-child {
       color: #647174;
       font-size: 13px;
       line-height: 1.9;
+      max-width: 800px;
       margin: 0;
     }
 
     .animal-health-page .animal-groups-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 25px;
-      max-width: 1200px;
-      margin: 0 auto;
+      gap: 0;
+      width: 100%;
+      margin: 0;
     }
 
     .animal-health-page .animal-group-card {
       overflow: hidden;
-      background: #F5F7F6;
+      background: #1E292B;
+      color: #ffffff;
+      min-width: 0;
+      position: relative;
     }
 
     .animal-health-page .animal-group-card img {
       display: block;
       width: 100%;
-      height: 240px;
+      height: 420px;
       object-fit: cover;
+      transition: transform .6s ease;
+    }
+
+    .animal-health-page .animal-group-card:hover img {
+      transform: scale(1.04);
     }
 
     .animal-health-page .animal-group-card .card-body {
-      padding: 27px;
+      padding: 35px 9%;
+      min-height: 220px;
+      background: #1E292B;
+      color: #ffffff;
     }
 
     .animal-health-page .animal-group-card .card-number {
@@ -441,29 +485,35 @@
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 2px;
-      margin-bottom: 13px;
+      margin-bottom: 15px;
     }
 
     .animal-health-page .animal-group-card h3 {
-      color: #1E292B;
-      font-size: 21px;
-      margin: 0 0 12px;
+      color: #ffffff;
+      font-size: 25px;
+      margin: 0 0 14px;
     }
 
     .animal-health-page .animal-group-card p {
-      color: #647174;
+      color: rgba(255,255,255,.72);
       font-size: 12px;
       line-height: 1.9;
       margin: 0;
     }
 
-    /* SOILEVA FARMCARE */
+
+    /* =====================================================
+       SOILEVA FARMCARE
+       ===================================================== */
 
     .animal-health-page .animal-store-section {
-      background: #1E292B;
+      background: #074540;
       color: #ffffff;
-      padding: 100px 8%;
-      text-align: center;
+      padding: 115px 7%;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
     }
 
     .animal-health-page .animal-store-section .animal-eyebrow {
@@ -472,27 +522,27 @@
 
     .animal-health-page .animal-store-section h2 {
       color: #ffffff;
-      font-size: clamp(30px, 4vw, 48px);
-      line-height: 1.25;
-      letter-spacing: -1.5px;
-      max-width: 800px;
-      margin: 0 auto 20px;
+      font-size: clamp(34px, 5vw, 65px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+      max-width: 1000px;
+      margin: 0 0 25px;
     }
 
     .animal-health-page .animal-store-section p:not(.animal-eyebrow) {
-      color: rgba(255,255,255,.75);
+      color: rgba(255,255,255,.78);
       font-size: 13px;
-      max-width: 700px;
-      line-height: 1.9;
-      margin: 0 auto 30px;
+      max-width: 750px;
+      line-height: 2;
+      margin: 0 0 35px;
     }
 
     .animal-health-page .animal-store-button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 16px 28px;
-      border-radius: 3px;
+      padding: 18px 30px;
+      border-radius: 0;
       background: #D9822B;
       color: #1E292B;
       font-size: 12px;
@@ -506,49 +556,94 @@
       transform: translateY(-3px);
     }
 
-    /* RESPONSIVE */
+
+    /* =====================================================
+       RESPONSIVE
+       ===================================================== */
 
     @media (max-width: 900px) {
+
       .animal-health-page .animal-challenges-layout {
-        gap: 40px;
+        gap: 45px;
       }
 
-      .animal-health-page .animal-response-layout {
-        gap: 40px;
+      .animal-health-page .animal-response-copy {
+        padding: 75px 8%;
       }
 
-      .animal-health-page .animal-groups-grid {
-        grid-template-columns: 1fr 1fr;
+      .animal-health-page .animal-product-card img {
+        height: 350px;
       }
+
+      .animal-health-page .animal-group-card img {
+        height: 330px;
+      }
+
     }
 
+
     @media (max-width: 700px) {
-      .animal-health-page .animal-challenges-layout,
+
+      .animal-health-page .animal-challenges-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+      }
+
       .animal-health-page .animal-response-layout {
         grid-template-columns: 1fr;
-        gap: 40px;
       }
 
       .animal-health-page .animal-response-image,
       .animal-health-page .animal-response-image img {
-        min-height: 330px;
+        min-height: 390px;
+        height: 390px;
+      }
+
+      .animal-health-page .animal-response-copy {
+        padding: 70px 7%;
       }
 
       .animal-health-page .animal-products-grid {
         grid-template-columns: 1fr;
       }
+
+      .animal-health-page .animal-product-card img {
+        height: 340px;
+      }
+
+      .animal-health-page .animal-product-card .card-body {
+        min-height: auto;
+        padding: 40px 7%;
+      }
+
+      .animal-health-page .animal-groups-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .animal-health-page .animal-group-card img {
+        height: 390px;
+      }
+
+      .animal-health-page .animal-group-card .card-body {
+        min-height: auto;
+        padding: 30px 7% 40px;
+      }
+
     }
 
+
     @media (max-width: 600px) {
+
       .animal-health-page .animal-health-hero {
-        min-height: 520px;
+        min-height: 90vh;
+        min-height: 90svh;
         padding: 100px 7%;
         background-position: center center;
       }
 
       .animal-health-page .animal-health-hero h1 {
-        font-size: clamp(39px, 11vw, 58px);
-        letter-spacing: -2px;
+        font-size: clamp(42px, 12vw, 62px);
+        letter-spacing: -2.5px;
       }
 
       .animal-health-page .animal-health-hero::before {
@@ -565,15 +660,13 @@
 
       .animal-health-page .animal-health-hero-bottom {
         left: 7%;
+        right: 7%;
         font-size: 9px;
-        letter-spacing: 1.5px;
+        letter-spacing: 1.3px;
       }
 
-      .animal-health-page .animal-challenges-section,
-      .animal-health-page .animal-response-section,
-      .animal-health-page .animal-products-section,
-      .animal-health-page .animal-groups-section {
-        padding: 70px 7%;
+      .animal-health-page .animal-challenges-section {
+        padding: 75px 7%;
       }
 
       .animal-health-page .animal-challenges-list {
@@ -582,35 +675,64 @@
 
       .animal-health-page .animal-challenge,
       .animal-health-page .animal-challenge:nth-child(even) {
-        padding: 22px 0;
+        padding: 24px 0;
         border-left: 0;
       }
 
+      .animal-health-page .animal-response-image,
+      .animal-health-page .animal-response-image img {
+        min-height: 310px;
+        height: 310px;
+      }
+
+      .animal-health-page .animal-response-copy {
+        padding: 65px 7%;
+      }
+
+      .animal-health-page .animal-response-points {
+        gap: 16px;
+      }
+
+      .animal-health-page .animal-products-section {
+        padding-top: 75px;
+      }
+
+      .animal-health-page .animal-products-heading {
+        padding: 0 7%;
+        margin-bottom: 40px;
+      }
+
       .animal-health-page .animal-product-card img {
-        height: 250px;
+        height: 270px;
       }
 
       .animal-health-page .animal-product-card .card-body {
-        padding: 28px 7%;
+        padding: 35px 7%;
       }
 
       .animal-health-page .animal-product-list {
-        grid-template-columns: 1fr 1fr;
+        gap: 14px 15px;
       }
 
-      .animal-health-page .animal-groups-grid {
-        grid-template-columns: 1fr;
-        gap: 22px;
+      .animal-health-page .animal-groups-section {
+        padding-top: 75px;
+      }
+
+      .animal-health-page .animal-groups-heading {
+        padding: 0 7%;
+        margin-bottom: 35px;
       }
 
       .animal-health-page .animal-group-card img {
-        height: 230px;
+        height: 300px;
       }
 
       .animal-health-page .animal-store-section {
-        padding: 75px 7%;
+        padding: 80px 7%;
       }
+
     }
+
   </style>
 </head>
 
@@ -630,6 +752,7 @@
       <span>Food for all</span>
     </span>
   </button>
+
 
   <!-- SHARED CORPORATE NAVIGATION -->
   <nav class="main-nav" aria-hidden="true">
@@ -691,6 +814,7 @@
     </div>
 
   </nav>
+
 
   <main>
 
@@ -888,7 +1012,6 @@
       <div class="animal-products-grid">
 
         <!-- ANIMAL NUTRITION -->
-
         <article class="animal-product-card">
 
           <img
@@ -928,7 +1051,6 @@
 
 
         <!-- VETERINARY PRODUCTS -->
-
         <article class="animal-product-card">
 
           <img
@@ -1016,6 +1138,7 @@
 
         </article>
 
+
         <article class="animal-group-card">
 
           <img
@@ -1038,6 +1161,7 @@
           </div>
 
         </article>
+
 
         <article class="animal-group-card">
 
