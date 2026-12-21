@@ -364,7 +364,7 @@ textColor: "#ffffff",
 title: "Soileva",
 
 description:
-  "Humans are meant to eat good food and access to the products and solutions that help produce it.",
+  "Humans are meant to eat good food.",
 
 link: "soileva/",
 showLink: true
