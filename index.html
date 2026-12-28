@@ -1,596 +1,206 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#074540">
-
-  <title>C.G. Okafor Co. | Food and Agricultural Solutions & Technology</title>
-
-<meta name="description" content="C.G. Okafor Co. is a food and agricultural solutions and technology company operating through Okafor Agriscience and Okafor Foods.">
+  <meta name="theme-color" content="#01998E">
+  <title>C.G. Okafor Co. | Food and Agricultural Solutions &amp; Technology</title>
+  <meta name="description" content="C.G. Okafor Co. is a food and agricultural solutions and technology company operating through Okafor Agriscience and Okafor Foods.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="style.css">
 
   <style>
-    /* HOMEPAGE EDITORIAL LAYOUT */
-
+    /* HOMEPAGE: DISTINCT EDITORIAL SECTIONS */
     .editorial-home {
+      --corporate: #01998E;
+      --agriscience: #2E7D32;
+      --farmtech: #1E292B;
+      --animal: #D9822B;
       --deep: #074540;
-      --teal: #01998E;
-      --soft: #D9FAF4;
+      --aqua: #D9FAF4;
       --ink: #202B2A;
       --muted: #687572;
-      --line: rgba(7,69,64,.18);
+      --line: rgba(7,69,64,.16);
       color: var(--ink);
-      overflow: hidden;
+      overflow: clip;
     }
 
-    .editorial-home img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+    .editorial-home *, .editorial-home *::before, .editorial-home *::after { box-sizing: border-box; }
+    .editorial-home img { display:block; width:100%; height:100%; object-fit:cover; }
+    .editorial-label { color:var(--corporate); font-size:.72rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    .editorial-link { display:inline-flex; align-items:center; gap:12px; color:var(--deep); font-size:.76rem; font-weight:800; letter-spacing:.08em; text-decoration:none; }
+    .editorial-link span { display:inline-block; transition:transform .2s ease; }
+    .editorial-link:hover span { transform:translateX(5px); }
 
-    .editorial-label {
-      color: var(--teal);
-      font-size: .72rem;
-      font-weight: 700;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-    }
-
+    /* COMPANY INTRO — CORPORATE TEAL */
     .editorial-intro {
-      max-width: 1250px;
-      margin: auto;
-      padding: 100px 8%;
+      position:relative; max-width:1250px; margin:34px auto 0; padding:clamp(65px,9vw,112px) 8%;
+      background:var(--aqua); border-radius:0 90px 0 90px;
     }
+    .editorial-intro::after { content:""; position:absolute; width:105px; height:105px; right:7%; top:12%; border:1px solid rgba(1,153,142,.3); border-radius:50%; pointer-events:none; }
+    .editorial-intro h2 { position:relative; z-index:1; max-width:940px; margin:22px 0; font-size:clamp(2rem,4.5vw,4rem); line-height:1.24; font-weight:600; }
+    .editorial-intro p:not(.editorial-label) { max-width:760px; color:#52625E; line-height:1.9; }
+    .editorial-intro .editorial-link { margin-top:12px; }
 
-    .editorial-intro h2 {
-      max-width: 1000px;
-      margin: 22px 0;
-      font-size: clamp(2rem, 4.5vw, 4rem);
-      line-height: 1.25;
-      font-weight: 600;
-    }
+    /* BUSINESS DIVISIONS — TWO INDIVIDUAL COLOUR WORLDS */
+    .editorial-businesses { margin:36px 0; padding:clamp(65px,8vw,100px) 8%; background:#F5F8F6; border-radius:100px 0 100px 0; }
+    .editorial-businesses-inner { max-width:1250px; margin:auto; }
+    .editorial-heading { margin:0 0 48px; }
+    .editorial-heading h2 { max-width:750px; margin:18px 0; font-size:clamp(2rem,4vw,3.4rem); line-height:1.22; }
+    .editorial-heading p:not(.editorial-label) { max-width:650px; color:var(--muted); line-height:1.85; }
+    .division-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; }
+    .division-card { position:relative; display:block; min-width:0; aspect-ratio:4/4.7; overflow:hidden; isolation:isolate; color:#fff; text-decoration:none; background:var(--deep); border-radius:48% 48% 10px 10px / 13% 13% 10px 10px; }
+    .division-card:nth-child(1) { background:var(--agriscience); border-radius:48% 48% 10px 10px / 13% 13% 10px 10px; }
+    .division-card:nth-child(2) { background:var(--corporate); border-radius:10px 10px 48% 48% / 10px 10px 13% 13%; }
+    .division-card::after { content:""; position:absolute; inset:0; z-index:0; background:linear-gradient(180deg,rgba(4,35,32,.02) 22%,rgba(4,35,32,.25) 48%,rgba(4,35,32,.92) 100%); }
+    .division-card img { position:absolute; inset:0; transition:transform .7s ease; }
+    .division-card:hover img { transform:scale(1.045); }
+    .division-card-content { position:absolute; z-index:1; left:0; right:0; bottom:0; padding:clamp(25px,4vw,52px); }
+    .division-card-index { font-size:.68rem; font-weight:800; letter-spacing:.13em; }
+    .division-card-content p { max-width:470px; line-height:1.8; }
+    .division-card-link { display:inline-flex; align-items:center; gap:10px; font-size:.75rem; font-weight:800; letter-spacing:.08em; }
+    .division-card-link span { transition:transform .2s ease; }
+    .division-card:hover .division-card-link span { transform:translateX(6px); }
 
-    .editorial-intro p:not(.editorial-label) {
-      max-width: 760px;
-      color: var(--muted);
-      line-height: 1.9;
-    }
+    /* FARMERS — WARM NEUTRAL + CORPORATE TEAL */
+    .farmers-section { display:grid; grid-template-columns:1fr 1fr; min-height:470px; margin:38px 0; overflow:hidden; }
+    .farmers-spotlight { background:#F2EEE5; color:var(--ink); border-radius:0 90px 0 0; }
+    .farmers-spotlight .farmers-image { min-height:440px; }
+    .farmers-spotlight .farmers-content { align-self:center; padding:clamp(45px,7vw,100px); }
+    .farmers-spotlight .eyebrow { color:var(--agriscience); font-size:.72rem; font-weight:800; letter-spacing:.16em; }
+    .farmers-spotlight h2 { margin:18px 0; font-size:clamp(2rem,3.8vw,3.4rem); line-height:1.2; }
+    .farmers-spotlight p:not(.eyebrow) { color:#626B64; line-height:1.9; }
 
-    
-      
-/* TWO BUSINESS DIVISIONS */
+    /* IMPACT — DEEP TEAL WITH AQUA DETAILS */
+    .impact-section { grid-template-columns:1fr 1fr; background:var(--deep); color:#fff; border-radius:0 0 0 100px; }
+    .impact-section .farmers-image { min-height:440px; }
+    .impact-section .farmers-content { align-self:center; padding:clamp(45px,7vw,100px); }
+    .impact-section .eyebrow { color:#8FE4D8; font-size:.72rem; font-weight:800; letter-spacing:.16em; }
+    .impact-section h2 { margin:18px 0; font-size:clamp(2rem,3.8vw,3.4rem); line-height:1.2; }
+    .impact-section p:not(.eyebrow) { color:rgba(255,255,255,.8); line-height:1.9; }
+    .light-button { display:inline-flex; margin-top:18px; padding:14px 20px; color:var(--deep); background:var(--aqua); border-radius:3px; text-decoration:none; font-size:.76rem; font-weight:800; letter-spacing:.04em; }
 
-.editorial-businesses {
-  padding: 90px 8%;
-  background: #F7FAF9;
-}
+    /* EXPLORE — SEPARATE TOPIC CARDS, NOT ONE LONG STRIP */
+    .editorial-products { margin:40px 0; padding:clamp(70px,9vw,110px) 8%; background:#F0F8F6; border-radius:90px 0 90px 0; }
+    .editorial-products-inner { max-width:1250px; margin:auto; }
+    .editorial-products-heading { max-width:760px; margin:0 0 48px; }
+    .editorial-products-heading h2 { margin:18px 0; color:var(--deep); font-size:clamp(2.4rem,5vw,4.2rem); line-height:1.15; }
+    .editorial-products-heading p:not(.editorial-label) { color:var(--muted); line-height:1.9; }
+    .product-row { display:grid; grid-template-columns:1fr 1fr; align-items:stretch; gap:0; margin:0 0 24px; overflow:hidden; background:#fff; border-radius:4px 55px 4px 55px; box-shadow:0 12px 35px rgba(7,69,64,.06); }
+    .product-row.reverse { border-radius:55px 4px 55px 4px; }
+    .product-row.reverse .product-row-image { order:2; }
+    .product-row-image { min-height:330px; overflow:hidden; }
+    .product-row-image img { transition:transform .6s ease; }
+    .product-row-image:hover img { transform:scale(1.04); }
+    .product-row-content { padding:clamp(30px,5vw,72px); display:flex; flex-direction:column; justify-content:center; }
+    .business-feature-number { color:var(--corporate); font-size:.68rem; font-weight:800; letter-spacing:.12em; }
+    .product-row-content h3 { margin:15px 0; color:var(--deep); font-size:clamp(1.5rem,2.8vw,2.35rem); }
+    .product-row-content p { max-width:520px; color:var(--muted); line-height:1.9; }
+    .product-row-content .editorial-link { margin-top:12px; }
+    .product-row:nth-of-type(2) .business-feature-number { color:var(--agriscience); }
+    .product-row:nth-of-type(3) .business-feature-number { color:var(--agriscience); }
+    .product-row:nth-of-type(4) .business-feature-number { color:var(--animal); }
+    .product-row:nth-of-type(5) .business-feature-number { color:var(--farmtech); }
 
-.editorial-businesses-inner {
-  max-width: 1250px;
-  margin: auto;
-}
-
-.editorial-heading {
-  margin: 0 0 55px;
-}
-
-.editorial-heading h2 {
-  max-width: 750px;
-  margin: 18px 0;
-  font-size: clamp(2rem, 4vw, 3.4rem);
-  line-height: 1.25;
-}
-
-.editorial-heading p:not(.editorial-label) {
-  max-width: 650px;
-  color: #687572;
-  line-height: 1.8;
-}
-
-.division-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 30px;
-}
-
-.division-card {
-  position: relative;
-  display: block;
-  min-width: 0;
-  aspect-ratio: 4 / 5;
-  overflow: hidden;
-  isolation: isolate;
-  color: white;
-  text-decoration: none;
-  background: #074540;
-  border-radius: 0;
-}
-
-/* Agriscience card */
-.division-card:nth-child(1) {
-  background-color: #2E7D32;
-}
-
-/* Foods card */
-.division-card:nth-child(2) {
-  background-color: #01998E;
-}
-
-.division-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(4, 35, 32, .02) 25%,
-    rgba(4, 35, 32, .25) 48%,
-    rgba(4, 35, 32, .92) 100%
-  );
-}
-
-.division-card img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform .7s ease;
-}
-
-.division-card:hover img {
-  transform: scale(1.045);
-}
-
-.division-card-content {
-  position: absolute;
-  z-index: 1;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: clamp(25px, 5vw, 55px);
-}
-
-.division-card-link span {
-  font-size: 1.2rem;
-  transition: transform .2s ease;
-}
-
-.division-card:hover .division-card-link span {
-  transform: translateX(6px);
-}
-
-/* MOBILE HORIZONTAL CARD CAROUSEL */
-
-@media (max-width: 760px) {
-  .editorial-businesses {
-    padding: 70px 7%;
-    overflow: hidden;
-  }
-
-  .editorial-heading {
-    margin-bottom: 35px;
-  }
-
-  .division-grid {
-    display: flex;
-    flex-direction: row;
-    gap: 18px;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: 15px;
-  }
-
-  .division-grid::-webkit-scrollbar {
-    display: none;
-  }
-
-  .division-card {
-    flex: 0 0 85%;
-    min-width: 0;
-    aspect-ratio: 4 / 5;
-    border-radius: 0;
-    scroll-snap-align: start;
-  }
-
-  .division-card-content {
-    padding: 30px;
-  }
-}
-
-
-  /* SERVICES */
-
-    .editorial-services {
-      padding: 100px 8%;
-    }
-
-    .editorial-services-inner {
-      max-width: 1250px;
-      margin: auto;
-      display: grid;
-      grid-template-columns: .85fr 1.15fr;
-      gap: clamp(45px, 8vw, 110px);
-    }
-
-    .editorial-services-intro {
-      position: sticky;
-      top: 100px;
-      align-self: start;
-    }
-
-    .editorial-services-intro h2 {
-      margin: 20px 0;
-      font-size: clamp(2rem, 3.5vw, 3.1rem);
-      line-height: 1.3;
-    }
-
-    .editorial-services-intro p:not(.editorial-label) {
-      color: var(--muted);
-      line-height: 1.9;
-    }
-
-    .service-list {
-      border-top: 1px solid var(--line);
-    }
-
-    .service-row {
-      display: grid;
-      grid-template-columns: 55px 1fr;
-      gap: 20px;
-      padding: 30px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .service-row-number {
-      color: var(--teal);
-      font-size: .8rem;
-      font-weight: 700;
-    }
-
-    .service-row h3 {
-      margin: 0 0 12px;
-      font-size: 1.15rem;
-    }
-
-    .service-row p {
-      margin: 0;
-      max-width: 570px;
-      color: var(--muted);
-      line-height: 1.8;
-    }
-
-    /* FULL-WIDTH IMAGE BACKGROUND SECTION */
-
-    .image-banner {
-      min-height: 540px;
-      position: relative;
-      display: flex;
-      align-items: center;
-      padding: 90px 8%;
-      color: white;
-      background-image:
-        linear-gradient(90deg, rgba(4, 42, 38, .88), rgba(4, 42, 38, .25)),
-        url('business-soileva.jpg');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-    }
-
-    .image-banner-content {
-      max-width: 680px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .image-banner .editorial-label {
-      color: #B8E9E0;
-    }
-
-    .image-banner h2 {
-      margin: 20px 0;
-      font-size: clamp(2.2rem, 4.5vw, 4rem);
-      line-height: 1.2;
-    }
-
-    .image-banner p:not(.editorial-label) {
-      max-width: 570px;
-      color: rgba(255,255,255,.85);
-      line-height: 1.9;
-    }
-
-    .image-banner .editorial-link {
-      color: white;
-    }
-
-    /* OUR FARMERS - WARM SAND THEME */
-.farmers-spotlight {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  background: #F4F1EA;
-  color: var(--ink);
-}
-
-/* OUR IMPACT - DEEP TEAL THEME */
-.impact-section {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  background: var(--deep);
-  color: #FFFFFF;
-}
-
-/* EXPLORE TOPICS - RESTORED WRAPPER & SPACING */
-.editorial-products {
-  padding: 110px 0;
-  background: #FFFFFF;
-}
-
-    /* PRODUCTS */
-
-    .editorial-products {
-      padding: 100px 0;
-    }
-
-    .editorial-products-inner {
-      max-width: 1250px;
-      margin: auto;
-    }
-
-    .editorial-products-heading {
-      max-width: 720px;
-      margin: 0 8% 55px;
-    }
-
-    .editorial-products-heading h2 {
-      margin: 18px 0;
-      font-size: clamp(2rem, 4vw, 3.3rem);
-      line-height: 1.25;
-    }
-
-    .editorial-products-heading p:not(.editorial-label) {
-      color: var(--muted);
-      line-height: 1.9;
-    }
-
-    .product-row {
-      width: 100%;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: stretch;
-      gap: 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .product-row.reverse .product-row-image {
-      order: 2;
-    }
-
-    .product-row-image {
-      width: 100%;
-      height: 390px;
-      overflow: hidden;
-    }
-
-    .product-row-image img {
-      transition: transform .6s ease;
-    }
-
-    .product-row-image:hover img {
-      transform: scale(1.04);
-    }
-
-    .product-row-content {
-      padding: clamp(35px, 7vw, 100px);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .product-row-content h3 {
-      margin: 15px 0;
-      font-size: clamp(1.6rem, 2.8vw, 2.4rem);
-    }
-
-    .product-row-content p {
-      max-width: 520px;
-      color: var(--muted);
-      line-height: 1.9;
-    }
-
-    .product-row-content .editorial-link {
-      margin-top: 12px;
-    }
+    /* SERVICES — FARM TECHNOLOGY CHARCOAL */
+    .editorial-services { margin:38px 0 0; padding:clamp(75px,9vw,110px) 8%; color:#fff; background:#1E292B; border-radius:0 100px 0 0; }
+    .editorial-services-inner { max-width:1250px; margin:auto; display:grid; grid-template-columns:.85fr 1.15fr; gap:clamp(45px,8vw,110px); }
+    .editorial-services-intro { position:sticky; top:100px; align-self:start; }
+    .editorial-services-intro .editorial-label { color:#8FE4D8; }
+    .editorial-services-intro h2 { margin:20px 0; font-size:clamp(2rem,3.5vw,3.1rem); line-height:1.25; }
+    .editorial-services-intro p:not(.editorial-label) { color:rgba(255,255,255,.72); line-height:1.9; }
+    .service-list { border-top:1px solid rgba(255,255,255,.2); }
+    .service-row { display:grid; grid-template-columns:55px 1fr; gap:20px; padding:28px 0; border-bottom:1px solid rgba(255,255,255,.2); }
+    .service-row-number { color:#8FE4D8; font-size:.8rem; font-weight:800; }
+    .service-row h3 { margin:0 0 12px; font-size:1.08rem; }
+    .service-row p { margin:0; max-width:570px; color:rgba(255,255,255,.7); line-height:1.8; }
 
     /* RESPONSIVE */
+    @media (max-width:760px) {
+      .editorial-intro { margin:18px 5% 0; padding:68px 7%; border-radius:0 55px 0 55px; }
+      .editorial-intro::after { width:55px; height:55px; right:7%; top:7%; }
+      .editorial-intro h2 { font-size:clamp(1.9rem,8vw,2.8rem); }
+      .editorial-businesses { margin:24px 0; padding:65px 7%; border-radius:55px 0 55px 0; }
+      .editorial-heading { margin-bottom:32px; }
+      .division-grid { display:flex; gap:16px; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; -webkit-overflow-scrolling:touch; padding:0 0 12px; }
+      .division-grid::-webkit-scrollbar { display:none; }
+      .division-card, .division-card:nth-child(1), .division-card:nth-child(2) { flex:0 0 84%; min-width:0; aspect-ratio:4/5; scroll-snap-align:start; border-radius:42% 42% 8px 8px / 11% 11% 8px 8px; }
+      .division-card:nth-child(2) { border-radius:8px 8px 42% 42% / 8px 8px 11% 11%; }
+      .division-card-content { padding:26px; }
+      .farmers-section { grid-template-columns:1fr; margin:24px 0; }
+      .farmers-spotlight { border-radius:0 55px 0 0; }
+      .impact-section { border-radius:0 0 0 55px; }
+      .farmers-spotlight .farmers-image, .impact-section .farmers-image { min-height:280px; height:280px; }
+      .farmers-spotlight .farmers-content, .impact-section .farmers-content { padding:45px 8%; }
+      .editorial-products { margin:25px 0; padding:70px 6%; border-radius:55px 0 55px 0; }
+      .editorial-products-heading { margin-bottom:32px; }
+      .product-row, .product-row.reverse { grid-template-columns:1fr; margin-bottom:18px; border-radius:4px 35px 4px 35px; }
+      .product-row.reverse .product-row-image { order:0; }
+      .product-row-image { min-height:0; height:245px; }
+      .product-row-content { padding:28px 7% 34px; }
+      .editorial-services { margin-top:25px; padding:70px 7%; border-radius:0 55px 0 0; }
+      .editorial-services-inner { grid-template-columns:1fr; gap:35px; }
+      .editorial-services-intro { position:static; }
+      .service-row { grid-template-columns:38px 1fr; gap:12px; padding:24px 0; }
+    }
 
-    @media (max-width: 760px) {
+    @media (min-width:761px) and (max-width:1050px) {
+      .editorial-intro, .editorial-businesses, .editorial-services { padding-left:6%; padding-right:6%; }
+      .product-row-content { padding:38px; }
+      .farmers-spotlight .farmers-content, .impact-section .farmers-content { padding:45px; }
+    }
 
-      .editorial-intro {
-        padding: 75px 7%;
-      }
-
-      .editorial-businesses {
-        padding: 65px 0;
-      }
-
-      .editorial-heading {
-        padding: 0 7%;
-        margin-bottom: 35px;
-      }
-
-      .business-feature,
-      .product-row,
-      .editorial-services-inner,
-      .farmers-section {
-        grid-template-columns: 1fr;
-      }
-
-      .business-feature {
-        gap: 0;
-      }
-
-      .business-feature.reverse .business-feature-image,
-      .product-row.reverse .product-row-image {
-        order: 0;
-      }
-
-      .business-feature-image,
-      .product-row-image {
-        height: 300px;
-      }
-
-      .business-feature-content,
-      .product-row-content {
-        padding: 35px 7% 45px;
-      }
-
-      .editorial-services {
-        padding: 75px 7%;
-      }
-
-      .editorial-services-inner {
-        gap: 40px;
-      }
-
-      .editorial-services-intro {
-        position: static;
-      }
-
-      .image-banner {
-        min-height: 460px;
-        padding: 70px 7%;
-        background-position: center;
-      }
-
-      .farmers-image {
-        min-height: 300px;
-      }
-
-      .farmers-content {
-        padding: 55px 7%;
-      }
-
-      .editorial-products {
-        padding: 75px 0;
-      }
-
-      .editorial-products-heading {
-        margin: 0 7% 35px;
-      }
-
-      .product-row {
-        gap: 0;
-      }
-
-      .service-row {
-        grid-template-columns: 40px 1fr;
-        gap: 12px;
-      }
+    @media (prefers-reduced-motion:reduce) {
+      .editorial-home *, .editorial-home *::before, .editorial-home *::after { scroll-behavior:auto !important; transition:none !important; }
     }
   </style>
 </head>
-
 <body>
 
 <!-- FLOATING MENU -->
 <button class="menu-button" aria-label="Open menu" aria-expanded="false" type="button">
   <img src="okafor-menu-logo.png" alt="Okafor">
   <span></span><span></span><span></span>
-
   <span class="menu-label menu-label-menu">MENU</span>
-
-  <span class="menu-label menu-label-slogan">
-    <span>better farming,</span>
-    <span>Food for all</span>
-  </span>
+  <span class="menu-label menu-label-slogan"><span>better farming,</span><span>Food for all</span></span>
 </button>
-
 
 <!-- MAIN NAVIGATION -->
 <nav class="main-nav" aria-hidden="true">
-
   <div class="nav-header">
-    <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/index.html"
-       class="nav-logo-link"
-       aria-label="Go to C.G. Okafor Co. homepage">
-
+    <a href="https://chidubemgoodnewsokafor.github.io/cg-okafor-company/index.html" class="nav-logo-link" aria-label="Go to C.G. Okafor Co. homepage">
       <img src="okafor-menu-logo.png" alt="C.G. Okafor Co." class="nav-logo">
     </a>
-
     <button class="nav-close" type="button" aria-label="Close menu">×</button>
   </div>
-
   <div class="nav-panel nav-panel-main active">
-
-    <button class="nav-item nav-has-children" data-target="about-panel" type="button">
-      <span>ABOUT US</span>
-      <span class="nav-arrow">›</span>
-    </button>
-
+    <button class="nav-item nav-has-children" data-target="about-panel" type="button"><span>ABOUT US</span><span class="nav-arrow">›</span></button>
     <div class="nav-divider"></div>
-
     <a href="careers.html" class="nav-item nav-direct">CAREERS</a>
     <a href="contact.html" class="nav-item nav-direct">CONTACT US</a>
-
   </div>
-
   <div class="nav-panel" id="about-panel">
-
-    <button class="nav-back" type="button" data-back="main">
-      <span>←</span>
-      <span>ABOUT US</span>
-    </button>
-
+    <button class="nav-back" type="button" data-back="main"><span>←</span><span>ABOUT US</span></button>
     <a href="about.html" class="nav-item nav-direct">About Us Overview</a>
     <a href="about.html#our-history" class="nav-item nav-direct">Our History</a>
-
   </div>
 </nav>
 
-
-<!-- HERO CAROUSEL -->
+<!-- HERO CAROUSEL: EXISTING STRUCTURE RETAINED -->
 <section class="hero">
-
-  <a href="index.html" class="hero-logo">
-    <img src="cg-okafor-logo.png" alt="C.G. Okafor Co. logo">
-  </a>
-
+  <a href="index.html" class="hero-logo"><img src="cg-okafor-logo.png" alt="C.G. Okafor Co. logo"></a>
   <div class="hero-content">
     <div class="hero-text">
-
       <h1 id="hero-title">C.G Okafor Co</h1>
-
       <p id="hero-description">Better farming, food for all.</p>
-
-      <a id="hero-link" class="hero-link" href="#" style="display:none;">
-        Learn more <span>→</span>
-      </a>
-
+      <a id="hero-link" class="hero-link" href="#" style="display:none;">Learn more <span>→</span></a>
     </div>
   </div>
-
-  <div class="hero-visual">
-    <div id="hero-image"
-         class="hero-image"
-         style="background-image: url('hero-all.jpg');">
-    </div>
-  </div>
-
+  <div class="hero-visual"><div id="hero-image" class="hero-image" style="background-image:url('hero-all.jpg');"></div></div>
   <div class="hero-controls">
-
     <button class="hero-arrow hero-prev" type="button" aria-label="Previous slide">←</button>
-
     <div class="hero-dots">
       <button class="hero-dot active" type="button" data-slide="0" aria-label="Slide 1"></button>
       <button class="hero-dot" type="button" data-slide="1" aria-label="Slide 2"></button>
@@ -598,524 +208,191 @@
       <button class="hero-dot" type="button" data-slide="3" aria-label="Slide 4"></button>
       <button class="hero-dot" type="button" data-slide="4" aria-label="Slide 5"></button>
     </div>
-
     <button class="hero-arrow hero-next" type="button" aria-label="Next slide">→</button>
-
   </div>
 </section>
-
 
 <!-- COMPANY NUMBERS -->
 <section class="company-numbers" id="company-numbers">
-
-  <div class="number-item">
-    <strong class="counter" data-target="1000" data-suffix="+">0</strong>
-    <span>Farms Reached</span>
-  </div>
-
-  <div class="number-item">
-    <strong class="counter" data-target="2000" data-suffix="+">0</strong>
-    <span>Acres Cultivated</span>
-  </div>
-
-  <div class="number-item">
-    <strong class="counter" data-target="15" data-suffix="+">0</strong>
-    <span>Agricultural Solutions</span>
-  </div>
-
-  <div class="number-item">
-    <strong class="counter" data-target="5" data-suffix="+">0</strong>
-    <span>States of Presence</span>
-  </div>
-
+  <div class="number-item"><strong class="counter" data-target="1000" data-suffix="+">0</strong><span>Farms Reached</span></div>
+  <div class="number-item"><strong class="counter" data-target="2000" data-suffix="+">0</strong><span>Acres Cultivated</span></div>
+  <div class="number-item"><strong class="counter" data-target="15" data-suffix="+">0</strong><span>Agricultural Solutions</span></div>
+  <div class="number-item"><strong class="counter" data-target="5" data-suffix="+">0</strong><span>States of Presence</span></div>
 </section>
-
 
 <main class="editorial-home">
-
   <!-- OUR COMPANY -->
   <section class="editorial-intro" id="about">
-
     <p class="editorial-label">OUR COMPANY</p>
-
-    
-      
-<h2>
-  Creating value for farmers and nourishing people through
-  agricultural science, technology and food.
-</h2>
-
-<p>
-  C.G. Okafor Co. is a food and agricultural solutions and
-  technology company operating through two divisions:
-  Okafor Agriscience and Okafor Foods. We provide agricultural
-  inputs, animal health solutions, farm technology and food
-  products that support productive farming and nourish people.
-</p>
-
-
-    <a href="about.html" class="editorial-link">
-      EXPLORE ABOUT US <span>→</span>
-    </a>
-
+    <h2>Creating value for farmers and nourishing people through agricultural science, technology and food.</h2>
+    <p>C.G. Okafor Co. is a food and agricultural solutions and technology company operating through two divisions: Okafor Agriscience and Okafor Foods. We provide agricultural inputs, animal health solutions, farm technology and food products that support productive farming and nourish people.</p>
+    <a href="about.html" class="editorial-link">EXPLORE ABOUT US <span>→</span></a>
   </section>
 
-
-
-<!-- OUR BUSINESS DIVISIONS -->
-<section class="editorial-businesses" id="businesses">
-
-  <div class="editorial-businesses-inner">
-
-    <div class="editorial-heading">
-
-      <p class="editorial-label">OUR BUSINESSES</p>
-
-      <h2>Two divisions. One shared purpose.</h2>
-
-      <p>
-        Through agricultural science, technology and food products,
-        we work to advance farming and contribute to food availability.
-      </p>
-
+  <!-- OUR BUSINESS DIVISIONS -->
+  <section class="editorial-businesses" id="businesses">
+    <div class="editorial-businesses-inner">
+      <div class="editorial-heading">
+        <p class="editorial-label">OUR BUSINESSES</p>
+        <h2>Two divisions. One shared purpose.</h2>
+        <p>Through agricultural science, technology and food products, we work to advance farming and contribute to food availability.</p>
+      </div>
+      <div class="division-grid">
+        <a href="agriscience.html" class="division-card">
+          <img src="seeds.jpg" alt="Agricultural production and crop science" loading="lazy">
+          <div class="division-card-content">
+            <span class="division-card-index">01 / AGRISCIENCE</span>
+            <p>Seeds, crop protection, plant nutrition, animal health and agricultural technology for productive farming.</p>
+            <span class="division-card-link">EXPLORE AGRISCIENCE <span>→</span></span>
+          </div>
+        </a>
+        <a href="foods.html" class="division-card">
+          <img src="food.jpg" alt="Food products and ingredients" loading="lazy">
+          <div class="division-card-content">
+            <span class="division-card-index">02 / FOOD</span>
+            <p>Food products, beverages and nutrition, connecting quality products with consumers and markets.</p>
+            <span class="division-card-link">EXPLORE FOODS <span>→</span></span>
+          </div>
+        </a>
+      </div>
     </div>
+  </section>
 
-    <div class="division-grid">
-
-      <!-- AGRISCIENCE -->
-      <a href="agriscience.html" class="division-card">
-
-        <img src="seeds.jpg"
-             alt="Agricultural production and crop science"
-             loading="lazy">
-
-        <div class="division-card-content">
-
-          <span class="division-card-index">01 / AGRISCIENCE</span>
-
-          <p>
-            Seeds, crop protection, plant nutrition, animal health
-            and agricultural technology for productive farming.
-          </p>
-
-          <span class="division-card-link">
-            EXPLORE AGRISCIENCE <span>→</span>
-          </span>
-
-        </div>
-
-      </a>
-
-      <!-- FOODS -->
-      <a href="foods.html" class="division-card">
-
-        <img src="food.jpg"
-             alt="Food products and ingredients"
-             loading="lazy">
-
-        <div class="division-card-content">
-
-          <span class="division-card-index">02 / FOOD</span>
-
-          <p>
-            Food products, beverages and nutrition, connecting
-            quality products with consumers and markets.
-          </p>
-
-          <span class="division-card-link">
-            EXPLORE FOODS <span>→</span>
-          </span>
-
-        </div>
-
-      </a>
-
+  <!-- OUR FARMERS -->
+  <section class="farmers-section farmers-spotlight" id="our-farmers">
+    <div class="farmers-image"><img src="farmers-by-okafor.jpg" alt="Farmers working in agriculture" loading="lazy"></div>
+    <div class="farmers-content">
+      <p class="eyebrow">OUR FARMERS</p>
+      <h2>Farmers by Okafor.</h2>
+      <p>Agriculture moves forward because of farmers. We recognise their work, support their ambitions and are committed to helping them build more productive and profitable farms.</p>
     </div>
-
-  </div>
-
-</section>
-
-  
-  
-<!-- OUR FARMERS -->
-<section class="farmers-section" id="our-farmers">
-  <div class="farmers-image">
-    <img src="farmers-by-okafor.jpg" alt="Farmers working in agriculture" loading="lazy">
-  </div>
-
-  <div class="farmers-content">
-    <p class="eyebrow">OUR FARMERS</p>
-    <h2>Farmers by Okafor.</h2>
-    <p>
-      Agriculture moves forward because of farmers. We recognise their
-      work, support their ambitions and are committed to helping them
-      build more productive and profitable farms.
-    </p>
-  </div>
-</section>
-
-  
+  </section>
 
   <!-- OUR IMPACT -->
-  <section class="farmers-section" id="impact">
-
-    <div class="farmers-image">
-      <img src="farmers.jpg"
-           alt="Farmers working in agricultural production"
-           loading="lazy">
-    </div>
-
+  <section class="farmers-section impact-section" id="impact">
+    <div class="farmers-image"><img src="farmers.jpg" alt="Farmers working in agricultural production" loading="lazy"></div>
     <div class="farmers-content">
-
       <p class="eyebrow">OUR IMPACT</p>
-
       <h2>Better solutions. Better farm outcomes.</h2>
-
-      <p>
-        We are creating opportunities for more profitable and successful
-        farming. Our products and services help farmers make better
-        production decisions, improve farm operations and get more value
-        from agricultural production.
-      </p>
-
-      <a href="impact.html" class="primary-button light-button">
-        Explore Our Impact
-      </a>
-
+      <p>We are creating opportunities for more profitable and successful farming. Our products and services help farmers make better production decisions, improve farm operations and get more value from agricultural production.</p>
+      <a href="impact.html" class="primary-button light-button">Explore Our Impact</a>
     </div>
-
-  </section>    
-
-
- 
-<div class="editorial-products-heading">
-
-  <p class="editorial-label">EXPLORE</p>
-
-  <h2>Explore Interesting Topics.</h2>
-
-  <p>
-    Discover agricultural products, farming practices,
-    animal health, farm technology and solutions that
-    support better agricultural production.
-  </p>
-
-</div>
-
-
-
-      <!-- PLANT NUTRITION -->
-      <article class="product-row">
-
-        <div class="product-row-image">
-          <img src="plant-nutrition.jpg"
-               alt="Plant nutrition and fertilizer products"
-               loading="lazy">
-        </div>
-
-        <div class="product-row-content">
-
-          <span class="business-feature-number">01 / CROP PRODUCTION</span>
-
-          <h3>Plant Nutrition</h3>
-
-          <p>
-            Give your crops the nutrients they need with fertilizers
-            and plant nutrition products for different growth stages.
-          </p>
-
-          <a href="product.com" class="editorial-link">
-            VIEW PRODUCTS <span>→</span>
-          </a>
-
-        </div>
-
-      </article>
-
-
-      <!-- SEEDS -->
-      <article class="product-row reverse">
-
-        <div class="product-row-image">
-          <img src="seeds.jpg"
-               alt="Vegetable and crop seeds"
-               loading="lazy">
-        </div>
-
-        <div class="product-row-content">
-
-          <span class="business-feature-number">02 / CROP PRODUCTION</span>
-
-          <h3>Seeds</h3>
-
-          <p>
-            Explore vegetable and other crop seeds suited to your
-            planting needs and production goals.
-          </p>
-
-          <a href="product.com" class="editorial-link">
-            VIEW PRODUCTS <span>→</span>
-          </a>
-
-        </div>
-
-      </article>
-
-
-      <!-- CROP PROTECTION -->
-      <article class="product-row">
-
-        <div class="product-row-image">
-          <img src="crop-protection.jpg"
-               alt="Crop protection products and healthy crops"
-               loading="lazy">
-        </div>
-
-        <div class="product-row-content">
-
-          <span class="business-feature-number">03 / CROP PRODUCTION</span>
-
-          <h3>Crop Protection</h3>
-
-          <p>
-            Find products to help you manage weeds, pests and
-            crop diseases throughout the growing season.
-          </p>
-
-          <a href="product.com" class="editorial-link">
-            VIEW PRODUCTS <span>→</span>
-          </a>
-
-        </div>
-
-      </article>
-
-
-      <!-- ANIMAL HEALTH -->
-      <article class="product-row reverse">
-
-        <div class="product-row-image">
-          <img src="animal-health.jpg"
-               alt="Animal health and nutrition products"
-               loading="lazy">
-        </div>
-
-        <div class="product-row-content">
-
-          <span class="business-feature-number">04 / LIVESTOCK PRODUCTION</span>
-
-          <h3>Animal Health &amp; Nutrition</h3>
-
-          <p>
-            Find veterinary products, feed supplements and nutritional
-            products for poultry, swine and ruminants.
-          </p>
-
-          <a href="product.com" class="editorial-link">
-            VIEW PRODUCTS <span>→</span>
-          </a>
-
-        </div>
-
-      </article>
-
-
-      <!-- FARM EQUIPMENT -->
-      <article class="product-row">
-
-        <div class="product-row-image">
-          <img src="farm-equipment.jpg"
-               alt="Poultry and swine farm equipment"
-               loading="lazy">
-        </div>
-
-        <div class="product-row-content">
-
-          <span class="business-feature-number">05 / FARM TECHNOLOGY</span>
-
-          <h3>Poultry &amp; Swine Equipment</h3>
-
-          <p>
-            Get practical farm equipment and systems for feeding,
-            watering, housing and everyday farm operations.
-          </p>
-
-          <a href="product.com" class="editorial-link">
-            VIEW PRODUCTS <span>→</span>
-          </a>
-
-        </div>
-
-      </article>
-
-    </div>
-
   </section>
 
+  <!-- EXPLORE TOPICS: COMPLETE, VALID SECTION WRAPPER -->
+  <section class="editorial-products" id="explore">
+    <div class="editorial-products-inner">
+      <div class="editorial-products-heading">
+        <p class="editorial-label">EXPLORE</p>
+        <h2>Explore</h2>
+        <p>Explore agricultural products, farming practices, animal health and farm technology — topics and solutions that support better agricultural production.</p>
+      </div>
+
+      <article class="product-row">
+        <div class="product-row-image"><img src="plant-nutrition.jpg" alt="Plant nutrition and fertilizer products" loading="lazy"></div>
+        <div class="product-row-content">
+          <span class="business-feature-number">01 / CROP PRODUCTION</span>
+          <h3>Plant Nutrition</h3>
+          <p>Give your crops the nutrients they need with fertilizers and plant nutrition products for different growth stages.</p>
+          <a href="products-a-z.html" class="editorial-link">EXPLORE PRODUCTS <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="product-row reverse">
+        <div class="product-row-image"><img src="seeds.jpg" alt="Vegetable and crop seeds" loading="lazy"></div>
+        <div class="product-row-content">
+          <span class="business-feature-number">02 / CROP PRODUCTION</span>
+          <h3>Seeds</h3>
+          <p>Explore vegetable and other crop seeds suited to your planting needs and production goals.</p>
+          <a href="products-a-z.html" class="editorial-link">EXPLORE PRODUCTS <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="product-row">
+        <div class="product-row-image"><img src="crop-protection.jpg" alt="Crop protection products and healthy crops" loading="lazy"></div>
+        <div class="product-row-content">
+          <span class="business-feature-number">03 / CROP PRODUCTION</span>
+          <h3>Crop Protection</h3>
+          <p>Find products to help you manage weeds, pests and crop diseases throughout the growing season.</p>
+          <a href="products-a-z.html" class="editorial-link">EXPLORE PRODUCTS <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="product-row reverse">
+        <div class="product-row-image"><img src="animal-health.jpg" alt="Animal health and nutrition products" loading="lazy"></div>
+        <div class="product-row-content">
+          <span class="business-feature-number">04 / LIVESTOCK PRODUCTION</span>
+          <h3>Animal Health &amp; Nutrition</h3>
+          <p>Find veterinary products, feed supplements and nutritional products for poultry, swine and ruminants.</p>
+          <a href="products-a-z.html" class="editorial-link">EXPLORE PRODUCTS <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="product-row">
+        <div class="product-row-image"><img src="farm-equipment.jpg" alt="Poultry and swine farm equipment" loading="lazy"></div>
+        <div class="product-row-content">
+          <span class="business-feature-number">05 / FARM TECHNOLOGY</span>
+          <h3>Poultry &amp; Swine Equipment</h3>
+          <p>Get practical farm equipment and systems for feeding, watering, housing and everyday farm operations.</p>
+          <a href="products-a-z.html" class="editorial-link">EXPLORE PRODUCTS <span>→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
 </main>
 
-
 <!-- SERVICES -->
-  <section class="editorial-services" id="services">
-
-    <div class="editorial-services-inner">
-
-      <div class="editorial-services-intro">
-
-        <p class="editorial-label">OUR SERVICES</p>
-
-        <h2>Practical expertise. Real farm solutions.</h2>
-
-        <p>
-          From planning and building farm facilities to installing equipment
-          and connecting agricultural businesses to markets, access practical
-          support for your farming and business operations.
-        </p>
-
-      </div>
-
-      <div class="service-list">
-
-        <article class="service-row">
-          <span class="service-row-number">01</span>
-          <div>
-            <h3>Poultry Farm Design &amp; Building</h3>
-            <p>
-              Plan and build poultry houses designed around your production
-              needs, available space and farm operations.
-            </p>
-          </div>
-        </article>
-
-        <article class="service-row">
-          <span class="service-row-number">02</span>
-          <div>
-            <h3>Equipment Automation &amp; Installation</h3>
-            <p>
-              Set up farm equipment and automated systems for feeding,
-              watering, ventilation, cooling and other essential operations.
-            </p>
-          </div>
-        </article>
-
-        <article class="service-row">
-          <span class="service-row-number">03</span>
-          <div>
-            <h3>Swine Farm Design &amp; Building</h3>
-            <p>
-              Design and build practical pig housing suited to breeding,
-              farrowing and different stages of swine production.
-            </p>
-          </div>
-        </article>
-
-        <article class="service-row">
-          <span class="service-row-number">04</span>
-          <div>
-            <h3>Market Connection &amp; Brokerage</h3>
-            <p>
-              Connect with produce buyers, source agricultural products
-              and establish useful business connections.
-            </p>
-          </div>
-        </article>
-
-      </div>
-
+<section class="editorial-services" id="services">
+  <div class="editorial-services-inner">
+    <div class="editorial-services-intro">
+      <p class="editorial-label">OUR SERVICES</p>
+      <h2>Practical expertise. Real farm solutions.</h2>
+      <p>From planning and building farm facilities to installing equipment and connecting agricultural businesses to markets, access practical support for your farming and business operations.</p>
     </div>
-
-  </section>
-  
+    <div class="service-list">
+      <article class="service-row"><span class="service-row-number">01</span><div><h3>Poultry Farm Design &amp; Building</h3><p>Plan and build poultry houses designed around your production needs, available space and farm operations.</p></div></article>
+      <article class="service-row"><span class="service-row-number">02</span><div><h3>Equipment Automation &amp; Installation</h3><p>Set up farm equipment and automated systems for feeding, watering, ventilation, cooling and other essential operations.</p></div></article>
+      <article class="service-row"><span class="service-row-number">03</span><div><h3>Swine Farm Design &amp; Building</h3><p>Design and build practical pig housing suited to breeding, farrowing and different stages of swine production.</p></div></article>
+      <article class="service-row"><span class="service-row-number">04</span><div><h3>Market Connection &amp; Brokerage</h3><p>Connect with produce buyers, source agricultural products and establish useful business connections.</p></div></article>
+    </div>
+  </div>
+</section>
 
 <!-- FOOTER -->
 <footer class="site-footer" id="footer-contact">
-
   <div class="footer-main">
-
     <div class="footer-brand">
-
-      <a href="index.html" class="footer-logo">
-        <img src="cg-okafor-logo.png" alt="C.G. Okafor Co.">
-      </a>
-
+      <a href="index.html" class="footer-logo"><img src="cg-okafor-logo.png" alt="C.G. Okafor Co."></a>
       <p>A food and agricultural solutions and technology company.</p>
-
     </div>
-
-
     <div class="footer-column">
-
       <h4>Company</h4>
-
       <a href="about.html">About Us</a>
       <a href="about.html#our-history">Our History</a>
       <a href="careers.html">Careers</a>
       <a href="contact.html">Contact Us</a>
-
     </div>
-
-
-   
-<div class="footer-column">
-
-  <h4>Portfolio</h4>
-
-  <a href="agriscience.html">Agricultural Solutions</a>
-  <a href="foods.html">Food</a>
-  <a href="soileva/">Soileva</a>
-
-  <a href="products-a-z.html">Products A–Z</a>
-
-</div>
-
-
+    <div class="footer-column">
+      <h4>Portfolio</h4>
+      <a href="agriscience.html">Agricultural Solutions</a>
+      <a href="foods.html">Food</a>
+      <a href="soileva/">Soileva</a>
+      <a href="products-a-z.html">Products A–Z</a>
+    </div>
   </div>
-
-
   <div class="footer-bottom">
-
     <span>© 2026 C.G. Okafor Co. All rights reserved.</span>
-
     <div class="footer-social-links">
-
-      <!-- WHATSAPP -->
-      <a href="https://wa.me/2349060485238"
-         class="social-link"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="Chat with us on WhatsApp"
-         title="WhatsApp">
-
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0C5.55 0 .24 5.31.24 11.84c0 2.09.55 4.13 1.59 5.93L.17 24l6.37-1.67a11.85 11.85 0 0 0 5.54 1.37h.01c6.53 0 11.84-5.31 11.84-11.84 0-3.16-1.23-6.13-3.41-8.38zM12.09 21.67h-.01a9.83 9.83 0 0 1-5.01-1.38l-.36-.21-3.78.99 1.01-3.68-.23-.38a9.82 9.82 0 0 1-1.51-5.17C2.2 6.42 6.62 2 12.08 2c2.65 0 5.14 1.03 7.01 2.9a9.84 9.84 0 0 1 2.91 7c0 5.45-4.43 9.77-9.91 9.77zM17.48 14.59c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.95 1.18-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.68-1.64-.93-2.25-.24-.59-.49-.51-.68-.52-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.07 4.48.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.07-.12-.27-.2-.57-.35z"/>
-        </svg>
-
+      <a href="https://wa.me/2349060485238" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" title="WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0C5.55 0 .24 5.31.24 11.84c0 2.09.55 4.13 1.59 5.93L.17 24l6.37-1.67a11.85 11.85 0 0 0 5.54 1.37h.01c6.53 0 11.84-5.31 11.84-11.84 0-3.16-1.23-6.13-3.41-8.38zM12.09 21.67h-.01a9.83 9.83 0 0 1-5.01-1.38l-.36-.21-3.78.99 1.01-3.68-.23-.38a9.82 9.82 0 0 1-1.51-5.17C2.2 6.42 6.62 2 12.08 2c2.65 0 5.14 1.03 7.01 2.9a9.84 9.84 0 0 1 2.91 7c0 5.45-4.43 9.77-9.91 9.77zM17.48 14.59c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.95 1.18-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.68-1.64-.93-2.25-.24-.59-.49-.51-.68-.52-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.07 4.48.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.07-.12-.27-.2-.57-.35z"/></svg>
       </a>
-
-
-      <!-- FACEBOOK -->
-      <a href="https://www.facebook.com/share/1BuxKzeTvz/"
-         class="social-link"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="C.G. Okafor Co. on Facebook"
-         title="Facebook">
-
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M14 8h3V4h-3c-3.31 0-5 1.69-5 5v3H6v4h3v8h4v-8h3.5l.5-4H13V9c0-.67.33-1 1-1z"/>
-        </svg>
-
+      <a href="https://www.facebook.com/share/1BuxKzeTvz/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="C.G. Okafor Co. on Facebook" title="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3.31 0-5 1.69-5 5v3H6v4h3v8h4v-8h3.5l.5-4H13V9c0-.67.33-1 1-1z"/></svg>
       </a>
-
     </div>
-
   </div>
-
 </footer>
 
-
 <script src="script.js"></script>
-
 </body>
 </html>
