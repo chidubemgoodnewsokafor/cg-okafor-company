@@ -68,13 +68,15 @@
     .division-card {
       position:relative; flex:0 0 100%; width:100%;
       display:flex; flex-direction:column; justify-content:flex-end;
-      min-height:620px; overflow:hidden; isolation:isolate;
+      min-height:620px; overflow:visible; isolation:isolate;
       scroll-snap-align:start;
-      color:#fff; text-decoration:none; background:var(--deep);
-      border-radius:52% 48% 44% 56% / 43% 46% 54% 57%;
+      color:#fff; text-decoration:none; background:transparent;
+      /* Organic, hand-drawn blob silhouette — not a rounded rectangle. */
+      border:0;
+      border-radius:53% 47% 43% 57% / 42% 48% 52% 58%;
     }
     .division-card:nth-child(2) {
-      border-radius:46% 54% 57% 43% / 49% 42% 58% 51%;
+      border-radius:45% 55% 58% 42% / 50% 40% 60% 50%;
     }
     .division-controls {
       display:flex; justify-content:flex-end; align-items:center;
@@ -89,15 +91,28 @@
     .division-arrow:hover { background:var(--deep); color:#fff; border-color:var(--deep); }
     .division-arrow:focus-visible { outline:3px solid var(--teal); outline-offset:3px; }
     .division-card::before {
-      content:""; position:absolute; inset:0; z-index:-2;
-      background-image:var(--division-image); background-size:cover; background-position:center;
+      /* Soft, offset organic shape behind the outlined photo shape. */
+      content:""; position:absolute; inset:9px -9px -9px 9px; z-index:-2;
+      background:#e7d8c6;
+      border-radius:47% 53% 58% 42% / 48% 42% 58% 52%;
+      transform:rotate(-2deg);
       transition:transform .7s ease;
     }
     .division-card::after {
+      /* Photo, dark text gradient and fine hand-drawn-style outline. */
       content:""; position:absolute; inset:0; z-index:-1;
-      background:linear-gradient(180deg,rgba(4,35,32,.02) 15%,rgba(4,35,32,.24) 43%,rgba(4,35,32,.91) 100%);
+      background-image:
+        linear-gradient(180deg,rgba(4,35,32,.02) 12%,rgba(4,35,32,.25) 43%,rgba(4,35,32,.91) 100%),
+        var(--division-image);
+      background-size:cover;
+      background-position:center;
+      border:2px solid rgba(42,43,39,.88);
+      border-radius:inherit;
+      transition:transform .7s ease;
     }
-    .division-card:hover::before { transform:scale(1.045); }
+    .division-card:nth-child(2)::before { transform:rotate(2.5deg); }
+    .division-card:hover::before { transform:rotate(0deg) scale(1.015); }
+    .division-card:hover::after { transform:scale(1.015); }
     .division-card-content { padding:42px clamp(25px,4vw,55px) 48px; }
     .division-card-kicker {
       display:block; margin-bottom:15px; color:#B8E9E0;
@@ -191,12 +206,71 @@
     }
     .footer-heading-link:hover { color:var(--teal); }
 
+    /* ORGANIC SECTION TREATMENT — applied everywhere except Explore Interesting Topics */
+    .company-numbers {
+      position:relative;
+      margin:34px 4% 24px;
+      padding:34px 5%;
+      border-radius:48% 52% 43% 57% / 28% 34% 66% 72%;
+      background:var(--deep);
+      color:#fff;
+      overflow:hidden;
+    }
+    .company-numbers .number-item { position:relative; z-index:1; }
+
+    .editorial-intro {
+      max-width:1250px;
+      margin:48px auto;
+      padding:clamp(65px,8vw,110px) 9%;
+      background:var(--soft);
+      border-radius:8% 4% 10% 5% / 8% 10% 5% 7%;
+      clip-path:polygon(2% 0,98% 1%,100% 8%,99% 91%,96% 100%,4% 98%,0 91%,1% 8%);
+    }
+
+    .division-section {
+      margin:35px 2.5%;
+      border-radius:7% 3% 8% 4% / 5% 7% 4% 8%;
+      overflow:hidden;
+    }
+
+    .farmers-section {
+      margin:44px 3%;
+      border-radius:6% 3% 7% 4% / 5% 8% 4% 7%;
+      overflow:hidden;
+      min-height:520px;
+    }
+    .farmers-section .farmers-image {
+      min-height:520px;
+      clip-path:polygon(0 0,94% 0,100% 8%,98% 92%,91% 100%,0 100%);
+    }
+    .farmers-section:nth-of-type(even) .farmers-image {
+      clip-path:polygon(6% 0,100% 0,100% 100%,9% 100%,0 91%,2% 8%);
+    }
+    .farmers-content { position:relative; z-index:1; }
+
+    .editorial-services {
+      margin:42px 3%;
+      padding:clamp(65px,8vw,105px) 6%;
+      background:#F4F9F7;
+      border-radius:5% 8% 4% 7% / 7% 4% 8% 5%;
+      overflow:hidden;
+    }
+
     /* RESPONSIVE */
     @media (max-width:760px) {
+      .company-numbers { margin:20px 3%; padding:30px 6%; border-radius:35px 55px 30px 50px / 35px 30px 55px 40px; }
+      .editorial-intro { margin:25px 3%; padding:65px 8%; clip-path:none; border-radius:42px 18px 48px 22px; }
+      .division-section { margin:22px 2%; border-radius:35px 18px 42px 20px; }
+      .farmers-section { margin:25px 2%; border-radius:35px 18px 42px 20px; }
+      .farmers-section .farmers-image,
+      .farmers-section:nth-of-type(even) .farmers-image { clip-path:none; }
+      .editorial-services { margin:25px 2%; padding:65px 7%; border-radius:38px 18px 44px 20px; }
       .editorial-intro { padding:75px 7%; }
       .division-section { padding:70px 7% 75px; }
       .division-heading { margin-bottom:32px; }
       .division-card { min-height:540px; }
+      .division-card::before { inset:7px -6px -7px 6px; }
+      .division-card::after { border-width:1.5px; }
       .division-card-content { padding:35px 7% 40px; }
       .division-controls { margin-top:18px; }
       .farmers-section { grid-template-columns:1fr; }
