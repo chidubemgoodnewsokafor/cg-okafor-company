@@ -111,7 +111,17 @@
   color: white;
   text-decoration: none;
   background: #074540;
-  border-radius: 48% 48% 22px 22px / 20% 20% 22px 22px;
+  border-radius: 0;
+}
+
+/* Agriscience card */
+.division-card:nth-child(1) {
+  background-color: #2E7D32;
+}
+
+/* Foods card */
+.division-card:nth-child(2) {
+  background-color: #01998E;
 }
 
 .division-card::after {
@@ -149,12 +159,58 @@
   padding: clamp(25px, 5vw, 55px);
 }
 
+.division-card-link span {
+  font-size: 1.2rem;
+  transition: transform .2s ease;
+}
+
+.division-card:hover .division-card-link span {
+  transform: translateX(6px);
+}
+
+/* MOBILE HORIZONTAL CARD CAROUSEL */
+
+@media (max-width: 760px) {
+  .editorial-businesses {
+    padding: 70px 7%;
+    overflow: hidden;
+  }
+
+  .editorial-heading {
+    margin-bottom: 35px;
+  }
+
+  .division-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 15px;
+  }
+
+  .division-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .division-card {
+    flex: 0 0 85%;
+    min-width: 0;
+    aspect-ratio: 4 / 5;
+    border-radius: 0;
+    scroll-snap-align: start;
+  }
+
+  .division-card-content {
+    padding: 30px;
+  }
 }
 
 
-
-
-    /* SERVICES */
+  /* SERVICES */
 
     .editorial-services {
       padding: 100px 8%;
