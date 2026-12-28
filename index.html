@@ -48,16 +48,46 @@
     }
     .division-heading p:not(.editorial-label) { color:var(--muted); line-height:1.85; max-width:650px; }
 
+    .division-carousel {
+      position:relative;
+      width:100%;
+    }
     .division-grid {
-      display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
-      gap:28px; align-items:stretch;
+      display:flex;
+      gap:0;
+      width:100%;
+      overflow-x:auto;
+      overflow-y:hidden;
+      scroll-snap-type:x mandatory;
+      scroll-behavior:smooth;
+      scrollbar-width:none;
+      -ms-overflow-style:none;
+      overscroll-behavior-x:contain;
     }
+    .division-grid::-webkit-scrollbar { display:none; }
     .division-card {
-      position:relative; display:flex; flex-direction:column; justify-content:flex-end;
+      position:relative; flex:0 0 100%; width:100%;
+      display:flex; flex-direction:column; justify-content:flex-end;
       min-height:620px; overflow:hidden; isolation:isolate;
+      scroll-snap-align:start;
       color:#fff; text-decoration:none; background:var(--deep);
-      border-radius:46% 46% 28px 28px / 17% 17% 28px 28px;
+      border-radius:52% 48% 44% 56% / 43% 46% 54% 57%;
     }
+    .division-card:nth-child(2) {
+      border-radius:46% 54% 57% 43% / 49% 42% 58% 51%;
+    }
+    .division-controls {
+      display:flex; justify-content:flex-end; align-items:center;
+      gap:12px; margin-top:24px;
+    }
+    .division-arrow {
+      width:48px; height:48px; border:1px solid rgba(7,69,64,.28);
+      border-radius:50%; background:transparent; color:var(--deep);
+      font:inherit; font-size:1.35rem; cursor:pointer;
+      transition:background .2s ease,color .2s ease,border-color .2s ease;
+    }
+    .division-arrow:hover { background:var(--deep); color:#fff; border-color:var(--deep); }
+    .division-arrow:focus-visible { outline:3px solid var(--teal); outline-offset:3px; }
     .division-card::before {
       content:""; position:absolute; inset:0; z-index:-2;
       background-image:var(--division-image); background-size:cover; background-position:center;
@@ -152,14 +182,23 @@
     .service-row h3 { margin:0 0 12px; font-size:1.15rem; }
     .service-row p { margin:0; max-width:570px; color:var(--muted); line-height:1.8; }
 
+    .footer-heading-link {
+      display:block;
+      margin:0 0 18px;
+      color:inherit;
+      font-weight:700;
+      text-decoration:none;
+    }
+    .footer-heading-link:hover { color:var(--teal); }
+
     /* RESPONSIVE */
     @media (max-width:760px) {
       .editorial-intro { padding:75px 7%; }
       .division-section { padding:70px 7% 75px; }
       .division-heading { margin-bottom:32px; }
-      .division-grid { grid-template-columns:1fr; gap:25px; }
-      .division-card { min-height:540px; border-radius:43% 43% 22px 22px / 13% 13% 22px 22px; }
+      .division-card { min-height:540px; }
       .division-card-content { padding:35px 7% 40px; }
+      .division-controls { margin-top:18px; }
       .farmers-section { grid-template-columns:1fr; }
       .farmers-image { min-height:300px; }
       .farmers-content { padding:55px 7%; }
@@ -302,7 +341,8 @@
         </p>
       </div>
 
-      <div class="division-grid">
+      <div class="division-carousel">
+      <div class="division-grid" id="division-track" aria-label="Our business divisions">
         <a class="division-card" href="agriscience.html"
            style="--division-image:url('agriscience.jpg');">
           <div class="division-card-content">
@@ -328,6 +368,11 @@
             <span class="division-card-link">EXPLORE FOODS <span>→</span></span>
           </div>
         </a>
+      </div>
+      <div class="division-controls" aria-label="Division navigation">
+        <button class="division-arrow" type="button" id="division-prev" aria-label="Show previous division">‹</button>
+        <button class="division-arrow" type="button" id="division-next" aria-label="Show next division">›</button>
+      </div>
       </div>
     </div>
   </section>
@@ -370,11 +415,12 @@
   <section class="editorial-products" id="topics">
     <div class="editorial-products-inner">
       <div class="editorial-products-heading">
-        <p class="editorial-label">EXPLORE</p>
-        <h2>Explore interesting topics.</h2>
+        <p class="editorial-label">IDEAS &amp; KNOW-HOW</p>
+        <h2>Good ideas grow here.</h2>
         <p>
-          Discover useful information, ideas and practical knowledge across
-          agriculture, food and the solutions that connect them.
+          Straightforward knowledge for better growing, healthier livestock
+          and smarter farm decisions. Explore the subjects that matter in
+          everyday agriculture.
         </p>
       </div>
 
@@ -383,11 +429,11 @@
           <img src="plant-nutrition.jpg" alt="Plant nutrition and fertilizer products" loading="lazy">
         </div>
         <div class="product-row-content">
-          <span class="business-feature-number">01 / CROP PRODUCTION</span>
-          <h3>Plant Nutrition</h3>
+          <span class="business-feature-number">01 / GROWING BETTER CROPS</span>
+          <h3>What helps crops grow well?</h3>
           <p>
-            Learn how balanced crop nutrition supports healthy growth,
-            stronger plants and productive harvests.
+            Understand the role of soil, nutrients and good crop care
+            from the first stages of growth to harvest.
           </p>
           <a href="topics/plant-nutrition.html" class="editorial-link">EXPLORE TOPIC <span>→</span></a>
         </div>
@@ -398,11 +444,11 @@
           <img src="seeds.jpg" alt="Vegetable and crop seeds" loading="lazy">
         </div>
         <div class="product-row-content">
-          <span class="business-feature-number">02 / CROP PRODUCTION</span>
-          <h3>Seeds</h3>
+          <span class="business-feature-number">02 / STARTING RIGHT</span>
+          <h3>From seed to strong seedling</h3>
           <p>
-            Explore seed selection, nursery practices, germination and
-            the decisions that shape a successful planting season.
+            Learn about choosing good seeds, successful germination and
+            raising healthy seedlings ready for the field.
           </p>
           <a href="topics/seeds.html" class="editorial-link">EXPLORE TOPIC <span>→</span></a>
         </div>
@@ -413,11 +459,11 @@
           <img src="crop-protection.jpg" alt="Crop protection products and healthy crops" loading="lazy">
         </div>
         <div class="product-row-content">
-          <span class="business-feature-number">03 / CROP PRODUCTION</span>
-          <h3>Crop Protection</h3>
+          <span class="business-feature-number">03 / PROTECTING YOUR HARVEST</span>
+          <h3>When pests and diseases strike</h3>
           <p>
-            Understand practical ways to identify and manage weeds, pests
-            and crop diseases throughout the growing season.
+            Recognise common crop problems and learn practical ways to
+            protect plants and reduce avoidable losses.
           </p>
           <a href="topics/crop-protection.html" class="editorial-link">EXPLORE TOPIC <span>→</span></a>
         </div>
@@ -428,11 +474,11 @@
           <img src="animal-health.jpg" alt="Animal health and nutrition" loading="lazy">
         </div>
         <div class="product-row-content">
-          <span class="business-feature-number">04 / LIVESTOCK</span>
-          <h3>Animal Health &amp; Nutrition</h3>
+          <span class="business-feature-number">04 / HEALTHIER LIVESTOCK</span>
+          <h3>Keeping farm animals healthy</h3>
           <p>
-            Explore livestock health, veterinary care and nutrition for
-            poultry, swine and ruminants.
+            Explore everyday animal care, good nutrition and the basics
+            of maintaining healthy poultry, pigs and ruminants.
           </p>
           <a href="topics/animal-health.html" class="editorial-link">EXPLORE TOPIC <span>→</span></a>
         </div>
@@ -443,11 +489,11 @@
           <img src="farm-equipment.jpg" alt="Farm equipment and technology" loading="lazy">
         </div>
         <div class="product-row-content">
-          <span class="business-feature-number">05 / FARM TECHNOLOGY</span>
-          <h3>Farm Design &amp; Technology</h3>
+          <span class="business-feature-number">05 / SMARTER FARMING</span>
+          <h3>Building a farm that works</h3>
           <p>
-            Discover farm planning, housing, equipment and automation
-            systems that help improve everyday farm operations.
+            See how thoughtful farm layouts, suitable equipment and
+            automation can make daily work more efficient.
           </p>
           <a href="topics/farm-technology.html" class="editorial-link">EXPLORE TOPIC <span>→</span></a>
         </div>
@@ -530,8 +576,7 @@
     </div>
 
     <div class="footer-column">
-      <h4>Products A–Z</h4>
-      <a href="products.html">Browse Products A–Z</a>
+      <a href="products.html" class="footer-heading-link">Products A–Z</a>
     </div>
   </div>
 
@@ -556,6 +601,26 @@
   </div>
 </footer>
 
+<script>
+  (function () {
+    const track = document.getElementById('division-track');
+    const previous = document.getElementById('division-prev');
+    const next = document.getElementById('division-next');
+    if (!track || !previous || !next) return;
+
+    function moveDivision(direction) {
+      const card = track.querySelector('.division-card');
+      if (!card) return;
+      track.scrollBy({
+        left: direction * (card.getBoundingClientRect().width + 1),
+        behavior: 'smooth'
+      });
+    }
+
+    previous.addEventListener('click', function () { moveDivision(-1); });
+    next.addEventListener('click', function () { moveDivision(1); });
+  })();
+</script>
 <script src="script.js"></script>
 </body>
 </html>
