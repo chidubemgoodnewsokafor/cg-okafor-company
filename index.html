@@ -65,110 +65,157 @@
       line-height: 1.9;
     }
 
-    /* BUSINESS DIVISIONS */
+    
+      
+/* TWO BUSINESS DIVISIONS */
 
-    .editorial-businesses {
-      padding: 80px 0;
-      background: #F7FAF9;
-    }
+.editorial-businesses {
+  padding: 90px 8%;
+  background: #F7FAF9;
+}
 
-    .editorial-heading {
-      max-width: 1250px;
-      margin: 0 auto 55px;
-      padding: 0 8%;
-    }
+.editorial-businesses-inner {
+  max-width: 1250px;
+  margin: auto;
+}
 
-    .editorial-heading h2 {
-      max-width: 750px;
-      margin: 18px 0;
-      font-size: clamp(2rem, 4vw, 3.4rem);
-      line-height: 1.25;
-    }
+.editorial-heading {
+  margin: 0 0 55px;
+}
 
-    .editorial-heading p:not(.editorial-label) {
-      max-width: 650px;
-      color: var(--muted);
-      line-height: 1.8;
-    }
+.editorial-heading h2 {
+  max-width: 750px;
+  margin: 18px 0;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.25;
+}
 
-    .business-feature {
-      width: 100%;
-      margin: 0;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: stretch;
-      gap: 0;
-      border-bottom: 1px solid var(--line);
-    }
+.editorial-heading p:not(.editorial-label) {
+  max-width: 650px;
+  color: #687572;
+  line-height: 1.8;
+}
 
-    .business-feature:last-child {
-      border-bottom: 0;
-    }
+.division-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
 
-    .business-feature.reverse .business-feature-image {
-      order: 2;
-    }
+.division-card {
+  position: relative;
+  display: block;
+  min-width: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  isolation: isolate;
+  color: white;
+  text-decoration: none;
+  background: #074540;
+  border-radius: 48% 48% 22px 22px / 20% 20% 22px 22px;
+}
 
-    .business-feature-image {
-      width: 100%;
-      height: 450px;
-      overflow: hidden;
-    }
+.division-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(4, 35, 32, .02) 25%,
+    rgba(4, 35, 32, .25) 48%,
+    rgba(4, 35, 32, .92) 100%
+  );
+}
 
-    .business-feature-image img {
-      transition: transform .6s ease;
-    }
+.division-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .7s ease;
+}
 
-    .business-feature-image:hover img {
-      transform: scale(1.04);
-    }
+.division-card:hover img {
+  transform: scale(1.045);
+}
 
-    .business-feature-content {
-      padding: clamp(35px, 7vw, 100px);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
+.division-card-content {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: clamp(25px, 5vw, 55px);
+}
 
-    .business-feature-number {
-      color: var(--teal);
-      font-size: .8rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-    }
+.division-card-index {
+  display: block;
+  margin-bottom: 15px;
+  color: #B8E9E0;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
 
-    .business-feature-content h3 {
-      margin: 18px 0;
-      font-size: clamp(1.7rem, 3vw, 2.6rem);
-      line-height: 1.35;
-    }
+.division-card h3 {
+  margin: 0 0 12px;
+  font-size: clamp(1.8rem, 3.5vw, 3.2rem);
+  line-height: 1.15;
+}
 
-    .business-feature-content p {
-      color: var(--muted);
-      line-height: 1.9;
-      max-width: 520px;
-    }
+.division-card p {
+  max-width: 420px;
+  margin: 0;
+  color: rgba(255,255,255,.88);
+  font-size: .9rem;
+  line-height: 1.8;
+}
 
-    .editorial-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      margin-top: 20px;
-      color: var(--deep);
-      font-size: .78rem;
-      font-weight: 700;
-      letter-spacing: .06em;
-      text-decoration: none;
-    }
+.division-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
 
-    .editorial-link span {
-      font-size: 1.2rem;
-      transition: transform .2s ease;
-    }
+.division-card-link span {
+  font-size: 1.2rem;
+  transition: transform .2s ease;
+}
 
-    .editorial-link:hover span {
-      transform: translateX(5px);
-    }
+.division-card:hover .division-card-link span {
+  transform: translateX(6px);
+}
+
+@media (max-width: 760px) {
+  .editorial-businesses {
+    padding: 70px 7%;
+  }
+
+  .editorial-heading {
+    margin-bottom: 35px;
+  }
+
+  .division-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .division-card {
+    aspect-ratio: 4 / 5;
+    border-radius: 46% 46% 18px 18px / 15% 15% 18px 18px;
+  }
+
+  .division-card-content {
+    padding: 30px;
+  }
+}
+
 
     /* SERVICES */
 
@@ -606,7 +653,7 @@
   </div>
 
   <div class="number-item">
-    <strong class="counter" data-target="5" data-suffix="+">0</strong>
+    <strong<h2> class="counter" data-target="5" data-suffix="+">0</strong>
     <span>States of Presence</span>
   </div>
 
@@ -620,17 +667,21 @@
 
     <p class="editorial-label">OUR COMPANY</p>
 
-    <h2>
-      Creating value for farmers and nourishing people through practical
-      agricultural solutions.
-    </h2>
+    
+      
+<h2>
+  Creating value for farmers and nourishing people through
+  agricultural science, technology and food.
+</h2>
 
-    <p>
-      C.G. Okafor Co. is a Nigerian agricultural solutions and technology
-      company providing agricultural inputs, animal health and nutrition
-      products, farm technology and services that support crop production
-      and livestock farming.
-    </p>
+<p>
+  C.G. Okafor Co. is a food and agricultural solutions and
+  technology company operating through two divisions:
+  Okafor Agriscience and Okafor Foods. We provide agricultural
+  inputs, animal health solutions, farm technology and food
+  products that support productive farming and nourish people.
+</p>
+
 
     <a href="about.html" class="editorial-link">
       EXPLORE ABOUT US <span>→</span>
@@ -639,6 +690,87 @@
   </section>
 
 
+
+<!-- OUR BUSINESS DIVISIONS -->
+<section class="editorial-businesses" id="businesses">
+
+  <div class="editorial-businesses-inner">
+
+    <div class="editorial-heading">
+
+      <p class="editorial-label">OUR BUSINESSES</p>
+
+      <h2>Two divisions. One shared purpose.</h2>
+
+      <p>
+        Through agricultural science, technology and food products,
+        we work to advance farming and contribute to food availability.
+      </p>
+
+    </div>
+
+    <div class="division-grid">
+
+      <!-- AGRISCIENCE -->
+      <a href="agriscience.html" class="division-card">
+
+        <img src="seeds.jpg"
+             alt="Agricultural production and crop science"
+             loading="lazy">
+
+        <div class="division-card-content">
+
+          <span class="division-card-index">01 / AGRICULTURE</span>
+
+          <h3>Okafor Agriscience</h3>
+
+          <p>
+            Seeds, crop protection, plant nutrition, animal health
+            and agricultural technology for productive farming.
+          </p>
+
+          <span class="division-card-link">
+            EXPLORE AGRISCIENCE <span>→</span>
+          </span>
+
+        </div>
+
+      </a>
+
+      <!-- FOODS -->
+      <a href="foods.html" class="division-card">
+
+        <img src="food.jpg"
+             alt="Food products and ingredients"
+             loading="lazy">
+
+        <div class="division-card-content">
+
+          <span class="division-card-index">02 / FOOD</span>
+
+          <h3>Okafor Foods</h3>
+
+          <p>
+            Food products, beverages and nutrition, connecting
+            quality products with consumers and markets.
+          </p>
+
+          <span class="division-card-link">
+            EXPLORE FOODS <span>→</span>
+          </span>
+
+        </div>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+  
+  
 <!-- OUR FARMERS -->
 <section class="farmers-section" id="our-farmers">
   <div class="farmers-image">
@@ -689,23 +821,21 @@
   </section>    
 
 
-  <!-- OUR PRODUCTS -->
-  <section class="editorial-products" id="products">
+ 
+<div class="editorial-products-heading">
 
-    <div class="editorial-products-inner">
+  <p class="editorial-label">EXPLORE</p>
 
-      <div class="editorial-products-heading">
+  <h2>Explore Interesting Topics.</h2>
 
-        <p class="editorial-label">OUR PRODUCTS</p>
+  <p>
+    Discover agricultural products, farming practices,
+    animal health, farm technology and solutions that
+    support better agricultural production.
+  </p>
 
-        <h2>Products for productive farms.</h2>
+</div>
 
-        <p>
-          Find agricultural inputs, animal health products and farm
-          equipment to support your crop production and livestock operations.
-        </p>
-
-      </div>
 
 
       <!-- PLANT NUTRITION -->
@@ -959,16 +1089,19 @@
     </div>
 
 
-    <div class="footer-column">
+   
+<div class="footer-column">
 
-      <h4>Our Businesses</h4>
+  <h4>Portfolio</h4>
 
-      <a href="agriscience.html">Okafor Agriscience</a>
-      <a href="farm-technology.html">Okafor Farm Technology</a>
-      <a href="animal-health.html">Okafor Animal Health</a>
-      <a href="soileva/">Soileva</a>
+  <a href="agriscience.html">Agricultural Solutions</a>
+  <a href="foods.html">Food</a>
+  <a href="soileva/">Soileva</a>
 
-    </div>
+  <a href="products-a-z.html">Products A–Z</a>
+
+</div>
+
 
   </div>
 
