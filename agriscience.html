@@ -1,176 +1,153 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#074540">
 
-  <title>About Us | C.G. Okafor Co.</title>
+  <title>C.G. Okafor Agriculture | C.G. Okafor Co.</title>
 
   <meta
     name="description"
-    content="Discover the story of C.G. Okafor Co., an agricultural solutions and technology company born from firsthand farming experience and a desire to solve agricultural challenges."
+    content="Explore C.G. Okafor Agriculture's areas of focus, including crop protection, seeds, animal health, fertilizer, farm technology and agricultural research."
   >
 
-  <!-- Comfortaa Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link
     href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap"
     rel="stylesheet"
   >
 
-  <!-- Shared Stylesheet -->
   <link rel="stylesheet" href="style.css">
-</head>
 
-<body>
+  <style>
+    .agriscience-page {
+      font-family: 'Comfortaa', sans-serif;
+      color: #1E292B;
+      width: 100%;
+      overflow-x: hidden;
+    }
 
-<!-- FLOATING MENU -->
+    .agriscience-page *,
+    .agriscience-page *::before,
+    .agriscience-page *::after {
+      box-sizing: border-box;
+    }
 
-<button
-  class="menu-button"
-  aria-label="Open menu"
-  aria-expanded="false"
-  type="button"
->
-  <img src="/cg-okafor-company/okafor-menu-logo.png" alt="Okafor">
+    .agriscience-page main,
+    .agriscience-page section {
+      width: 100%;
+      position: relative;
+    }
 
-  <span></span>
-  <span></span>
-  <span></span>
+    /* HEADER / HERO */
 
-  <span class="menu-label menu-label-menu">
-    MENU
-  </span>
+    .agriscience-page .about-header {
+      position: relative;
+      width: 100%;
+      min-height: 85vh;
+      min-height: 85svh;
+      display: flex;
+      align-items: flex-end;
+      padding: 100px 7% 110px;
+      overflow: hidden;
+      background: #074540;
+      color: #fff;
+      isolation: isolate;
+    }
 
-  <span class="menu-label menu-label-slogan">
-    <span>better farming,</span>
-    <span>Food for all</span>
-  </span>
-</button>
+    .agriscience-page .about-header-image {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+    }
 
+    .agriscience-page .about-header-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
 
-<!-- MAIN NAVIGATION -->
+    .agriscience-page .about-header-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(3, 43, 39, .88) 0%,
+          rgba(3, 43, 39, .57) 55%,
+          rgba(3, 43, 39, .20) 100%
+        ),
+        linear-gradient(
+          0deg,
+          rgba(3, 43, 39, .55),
+          transparent 65%
+        );
+    }
 
-<nav class="main-nav" aria-hidden="true">
+    .agriscience-page .about-header-content {
+      width: 100%;
+      max-width: 1100px;
+      color: #fff;
+    }
 
-  <div class="nav-header">
+    .agriscience-page .about-header .eyebrow {
+      color: #8ED7CE;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      line-height: 1.8;
+      margin: 0 0 22px;
+    }
 
-    <a
-      href="index.html"
-      class="nav-logo-link"
-      aria-label="Go to C.G. Okafor Co. homepage"
-    >
-      <img
-        src="okafor-menu-logo.png"
-        alt="C.G. Okafor Co."
-        class="nav-logo"
-      >
-    </a>
+    .agriscience-page .about-header h1 {
+      color: #fff;
+      font-size: clamp(42px, 7vw, 82px);
+      line-height: 1.15;
+      letter-spacing: -3px;
+      font-weight: 700;
+      max-width: 900px;
+      margin: 0 0 35px;
+    }
 
-    <button
-      class="nav-close"
-      type="button"
-      aria-label="Close menu"
-    >
-      ×
-    </button>
+    .agriscience-page .about-history-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 22px;
+      padding: 16px 22px;
+      border: 1px solid rgba(255,255,255,.75);
+      color: #fff;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 700;
+      transition: .25s ease;
+    }
 
-  </div>
+    .agriscience-page .about-history-button span {
+      font-size: 19px;
+      line-height: 1;
+    }
 
-  <div class="nav-panel nav-panel-main active">
-
-    <button
-      class="nav-item nav-has-children"
-      data-target="about-panel"
-      type="button"
-    >
-      <span>ABOUT US</span>
-      <span class="nav-arrow">›</span>
-    </button>
-
-    <div class="nav-divider"></div>
-
-    <a href="careers.html" class="nav-item nav-direct">
-      CAREERS
-    </a>
-
-    <a href="contact.html" class="nav-item nav-direct">
-      CONTACT US
-    </a>
-
-  </div>
-
-  <div class="nav-panel" id="about-panel">
-
-    <button
-      class="nav-back"
-      type="button"
-      data-back="main"
-    >
-      <span>←</span>
-      <span>ABOUT US</span>
-    </button>
-
-    <a href="about.html" class="nav-item nav-direct">
-      About Us Overview
-    </a>
-
-    <a href="about.html#our-history" class="nav-item nav-direct">
-      Our History
-    </a>
-
-  </div>
-
-</nav>
-
-
-<!-- ABOUT HEADER / HERO -->
-
-<section class="about-header">
-
-  <div class="about-header-image">
-
-    <img
-      src="images/about-hero.jpg"
-      alt="Agricultural work and farming"
-    >
-
-  </div>
-
-  <div class="about-header-overlay"></div>
-
-  <div class="about-header-content">
-
-    <p class="eyebrow">
-      C.G. OKAFOR CO.
-    </p>
-
-    <h1>
-      Driving Agriculture Forward
-    </h1>
-
-    <a href="#our-history" class="about-history-button">
-      Discover Our History
-      <span>↓</span>
-    </a>
-
-  </div>
-
-</section>
+    .agriscience-page .about-history-button:hover {
+      background: #01998E;
+      border-color: #01998E;
+      transform: translateY(-3px);
     }
 
     /* INTRODUCTION */
 
     .agriscience-page .agri-introduction {
-      padding: 110px 7%;
+      padding: 105px 7%;
       background: #F3F5F3;
     }
 
     .agriscience-page .agri-introduction-inner {
       max-width: 1100px;
+      margin: 0 auto;
     }
 
     .agriscience-page .agri-eyebrow {
@@ -249,26 +226,24 @@
       position: absolute;
       inset: 0;
       z-index: 1;
-      background:
-        linear-gradient(
-          180deg,
-          rgba(10,24,29,.65) 0%,
-          rgba(10,24,29,.08) 42%,
-          rgba(10,24,29,.12) 58%,
-          rgba(10,24,29,.78) 100%
-        );
+      background: linear-gradient(
+        180deg,
+        rgba(10,24,29,.65) 0%,
+        rgba(10,24,29,.08) 42%,
+        rgba(10,24,29,.12) 58%,
+        rgba(10,24,29,.78) 100%
+      );
       transition: background .35s ease;
     }
 
     .agriscience-page .agri-focus-card:hover::before {
-      background:
-        linear-gradient(
-          180deg,
-          rgba(7,69,64,.72) 0%,
-          rgba(7,69,64,.10) 45%,
-          rgba(7,69,64,.18) 60%,
-          rgba(7,69,64,.86) 100%
-        );
+      background: linear-gradient(
+        180deg,
+        rgba(7,69,64,.72) 0%,
+        rgba(7,69,64,.10) 45%,
+        rgba(7,69,64,.18) 60%,
+        rgba(7,69,64,.86) 100%
+      );
     }
 
     .agriscience-page .agri-focus-card-image {
@@ -288,7 +263,8 @@
       transition: transform .7s ease;
     }
 
-    .agriscience-page .agri-focus-card:hover .agri-focus-card-image img {
+    .agriscience-page .agri-focus-card:hover
+    .agri-focus-card-image img {
       transform: scale(1.055);
     }
 
@@ -341,77 +317,17 @@
       transition: background .3s ease, color .3s ease, transform .3s ease;
     }
 
-    .agriscience-page .agri-focus-card:hover .agri-focus-card-arrow {
+    .agriscience-page .agri-focus-card:hover
+    .agri-focus-card-arrow {
       background: #01998E;
       border-color: #01998E;
       color: #fff;
       transform: translateX(5px);
     }
 
-    /* RESEARCH FEATURE */
-
-    .agriscience-page .agri-research {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      background: #074540;
-      color: #fff;
-    }
-
-    .agriscience-page .agri-research-image {
-      min-height: 600px;
-      overflow: hidden;
-    }
-
-    .agriscience-page .agri-research-image img {
-      width: 100%;
-      height: 100%;
-      min-height: 600px;
-      object-fit: cover;
-      display: block;
-    }
-
-    .agriscience-page .agri-research-content {
-      padding: 100px 11%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-    }
-
-    .agriscience-page .agri-research-content .agri-eyebrow {
-      color: #8ED7CE;
-    }
-
-    .agriscience-page .agri-research-content h2 {
-      color: #fff;
-      font-size: clamp(32px, 4.2vw, 53px);
-      line-height: 1.25;
-      letter-spacing: -2px;
-      margin: 0 0 25px;
-    }
-
-    .agriscience-page .agri-research-content p:not(.agri-eyebrow) {
-      color: rgba(255,255,255,.78);
-      font-size: 13px;
-      line-height: 2.1;
-      margin: 0 0 20px;
-    }
-
-    .agriscience-page .agri-research-points {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px 22px;
-      margin-top: 20px;
-      width: 100%;
-    }
-
-    .agriscience-page .agri-research-point {
-      border-left: 2px solid #01998E;
-      padding: 5px 0 5px 14px;
-      color: #fff;
-      font-size: 11px;
-      line-height: 1.8;
-      font-weight: 700;
+    .agriscience-page .agri-focus-card:focus-visible {
+      outline: 3px solid #01998E;
+      outline-offset: 4px;
     }
 
     /* CLOSING SECTION */
@@ -423,6 +339,7 @@
 
     .agriscience-page .agri-closing-inner {
       max-width: 1000px;
+      margin: 0 auto;
     }
 
     .agriscience-page .agri-closing h2 {
@@ -482,34 +399,25 @@
         right: 28px;
         bottom: 28px;
       }
-
-      .agriscience-page .agri-research-content {
-        padding: 75px 8%;
-      }
     }
 
     @media (max-width: 700px) {
-      .agriscience-page .agriscience-page-hero {
-        min-height: 90vh;
-        min-height: 90svh;
-        padding: 100px 7%;
-        background-position: center;
+      .agriscience-page .about-header {
+        min-height: 75vh;
+        min-height: 75svh;
+        padding: 90px 7% 100px;
       }
 
-      .agriscience-page .agriscience-page-hero h1 {
-        letter-spacing: -2.5px;
+      .agriscience-page .about-header h1 {
+        letter-spacing: -2px;
       }
 
-      .agriscience-page .agriscience-page-hero::before {
-        width: 300px;
-        height: 300px;
-        right: -180px;
-      }
-
-      .agriscience-page .agriscience-page-hero::after {
-        width: 220px;
-        height: 220px;
-        right: -140px;
+      .agriscience-page .about-header-overlay {
+        background: linear-gradient(
+          90deg,
+          rgba(3,43,39,.82),
+          rgba(3,43,39,.35)
+        );
       }
 
       .agriscience-page .agri-introduction {
@@ -550,35 +458,14 @@
         font-size: 17px;
       }
 
-      .agriscience-page .agri-research {
-        grid-template-columns: 1fr;
-      }
-
-      .agriscience-page .agri-research-image,
-      .agriscience-page .agri-research-image img {
-        min-height: 350px;
-        height: 350px;
-      }
-
-      .agriscience-page .agri-research-content {
-        padding: 65px 7%;
-      }
-
       .agriscience-page .agri-closing {
         padding: 75px 7%;
       }
     }
 
     @media (max-width: 450px) {
-      .agriscience-page .agriscience-page-hero h1 {
+      .agriscience-page .about-header h1 {
         font-size: 43px;
-      }
-
-      .agriscience-page .agriscience-hero-bottom {
-        left: 7%;
-        right: 7%;
-        font-size: 8px;
-        letter-spacing: 1.2px;
       }
 
       .agriscience-page .agri-focus-card {
@@ -602,16 +489,6 @@
         height: 43px;
         flex-basis: 43px;
       }
-
-      .agriscience-page .agri-research-image,
-      .agriscience-page .agri-research-image img {
-        height: 290px;
-        min-height: 290px;
-      }
-
-      .agriscience-page .agri-research-points {
-        grid-template-columns: 1fr;
-      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -626,38 +503,173 @@
 
 <body class="agriscience-page">
 
- 
+  <!-- FLOATING CORPORATE MENU -->
 
-    
+  <button
+    class="menu-button"
+    aria-label="Open menu"
+    aria-expanded="false"
+    type="button"
+  >
+    <img src="okafor-menu-logo.png" alt="Okafor">
+
+    <span></span>
+    <span></span>
+    <span></span>
+
+    <span class="menu-label menu-label-menu">
+      MENU
+    </span>
+
+    <span class="menu-label menu-label-slogan">
+      <span>better farming,</span>
+      <span>Food for all</span>
+    </span>
+  </button>
+
+
+  <!-- SHARED CORPORATE NAVIGATION -->
+
+  <nav class="main-nav" aria-hidden="true">
+
+    <div class="nav-header">
+
+      <a
+        href="index.html"
+        class="nav-logo-link"
+        aria-label="Go to C.G. Okafor Co. homepage"
+      >
+        <img
+          src="okafor-menu-logo.png"
+          alt="C.G. Okafor Co."
+          class="nav-logo"
+        >
+      </a>
+
+      <button
+        class="nav-close"
+        type="button"
+        aria-label="Close menu"
+      >
+        ×
+      </button>
+
+    </div>
+
+    <div class="nav-panel nav-panel-main active">
+
+      <button
+        class="nav-item nav-has-children"
+        data-target="about-panel"
+        type="button"
+      >
+        <span>ABOUT US</span>
+        <span class="nav-arrow">›</span>
+      </button>
+
+      <div class="nav-divider"></div>
+
+      <a href="careers.html" class="nav-item nav-direct">
+        CAREERS
+      </a>
+
+      <a href="contact.html" class="nav-item nav-direct">
+        CONTACT US
+      </a>
+
+    </div>
+
+    <div class="nav-panel" id="about-panel">
+
+      <button
+        class="nav-back"
+        type="button"
+        data-back="main"
+      >
+        <span>←</span>
+        <span>ABOUT US</span>
+      </button>
+
+      <a href="about.html" class="nav-item nav-direct">
+        About Us Overview
+      </a>
+
+      <a href="about.html#our-history" class="nav-item nav-direct">
+        Our History
+      </a>
+
+    </div>
+
+  </nav>
+
+
+  <main>
+
+    <!-- HEADER / HERO -->
+
+    <section class="about-header">
+
+      <div class="about-header-image">
+        <img
+          src="images/about-hero.jpg"
+          alt="Agricultural production and farming"
+        >
+      </div>
+
+      <div class="about-header-overlay"></div>
+
+      <div class="about-header-content">
+
+        <p class="eyebrow">
+          C.G. OKAFOR CO.
+        </p>
+
+        <h1>
+          Driving Agriculture Forward
+        </h1>
+
+        <a href="#areas-of-focus" class="about-history-button">
+          Explore Our Agriculture Business
+          <span>↓</span>
+        </a>
+
+      </div>
+
+    </section>
+
 
     <!-- INTRODUCTION -->
+
     <section class="agri-introduction">
 
       <div class="agri-introduction-inner">
 
         <p class="agri-eyebrow">
-          AGRICULTURAL SOLUTIONS
+          C.G. OKAFOR AGRICULTURE
         </p>
 
         <h2 class="agri-section-heading">
-          Supporting every part of agricultural production.
+          Supporting the people and processes behind better farming.
         </h2>
 
         <p class="agri-introduction-description">
-          Agriculture requires more than seeds and fertilizers.
-          It takes effective crop protection, healthy livestock,
-          suitable technology and continuous research to support
-          productive farming. C.G. Okafor Agriculture brings
-          these areas together through agricultural products,
-          solutions and technology designed around the needs
-          of farmers and the agricultural sector.
+          Successful agriculture depends on the right products,
+          knowledge and practical solutions. From protecting crops
+          and improving plant nutrition to supporting livestock
+          health and developing farm technology, we bring together
+          important areas of agricultural production. Through
+          C.G. Okafor Agriculture, we work to make useful agricultural
+          products, solutions and technology more accessible to
+          farmers and businesses across the agricultural sector.
         </p>
 
       </div>
 
     </section>
 
+
     <!-- AREAS OF FOCUS -->
+
     <section class="agri-focus" id="areas-of-focus">
 
       <div class="agri-focus-heading">
@@ -671,131 +683,209 @@
         </h2>
 
         <p class="agri-focus-intro">
-          Our agricultural business covers six important areas,
-          bringing together the products, services and knowledge
-          needed to support modern farming.
+          Our agricultural business is built around six areas
+          that address essential needs in crop and livestock
+          production, farm development and agricultural progress.
         </p>
 
       </div>
 
+
       <div class="agri-focus-grid">
 
         <!-- 01 CROP PROTECTION -->
-        <a class="agri-focus-card" id="crop-protection"
-           href="contact.html" aria-label="Learn more about Crop Protection">
+
+        <a
+          class="agri-focus-card"
+          id="crop-protection"
+          href="contact.html"
+          aria-label="Learn more about Crop Protection"
+        >
 
           <div class="agri-focus-card-image">
             <img
               src="product-crop-protection.jpg"
               alt="Crop protection in agricultural production"
-              loading="lazy">
+              loading="lazy"
+            >
           </div>
 
-          <h3 class="agri-focus-card-title">Crop Protection</h3>
+          <h3 class="agri-focus-card-title">
+            Crop Protection
+          </h3>
 
           <div class="agri-focus-card-bottom">
-            <span class="agri-focus-card-link">Learn More</span>
-            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
+            <span class="agri-focus-card-link">
+              Learn More
+            </span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">
+              ›
+            </span>
           </div>
 
         </a>
 
+
         <!-- 02 SEEDS -->
-        <a class="agri-focus-card" id="seeds"
-           href="contact.html" aria-label="Learn more about Seeds">
+
+        <a
+          class="agri-focus-card"
+          id="seeds"
+          href="contact.html"
+          aria-label="Learn more about Seeds"
+        >
 
           <div class="agri-focus-card-image">
             <img
               src="product-seeds.jpg"
               alt="Agricultural and vegetable seeds"
-              loading="lazy">
+              loading="lazy"
+            >
           </div>
 
-          <h3 class="agri-focus-card-title">Seeds</h3>
+          <h3 class="agri-focus-card-title">
+            Seeds
+          </h3>
 
           <div class="agri-focus-card-bottom">
-            <span class="agri-focus-card-link">Learn More</span>
-            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
+            <span class="agri-focus-card-link">
+              Learn More
+            </span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">
+              ›
+            </span>
           </div>
 
         </a>
 
+
         <!-- 03 ANIMAL HEALTH -->
-        <a class="agri-focus-card" id="animal-health"
-           href="animal-health.html" aria-label="Learn more about Animal Health">
+
+        <a
+          class="agri-focus-card"
+          id="animal-health"
+          href="animal-health.html"
+          aria-label="Learn more about Animal Health"
+        >
 
           <div class="agri-focus-card-image">
             <img
               src="animal-health.jpg"
               alt="Livestock production and animal health"
-              loading="lazy">
+              loading="lazy"
+            >
           </div>
 
-          <h3 class="agri-focus-card-title">Animal Health</h3>
+          <h3 class="agri-focus-card-title">
+            Animal Health
+          </h3>
 
           <div class="agri-focus-card-bottom">
-            <span class="agri-focus-card-link">Learn More</span>
-            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
+            <span class="agri-focus-card-link">
+              Learn More
+            </span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">
+              ›
+            </span>
           </div>
 
         </a>
 
+
         <!-- 04 FERTILIZER -->
-        <a class="agri-focus-card" id="fertilizer"
-           href="contact.html" aria-label="Learn more about Fertilizer">
+
+        <a
+          class="agri-focus-card"
+          id="fertilizer"
+          href="contact.html"
+          aria-label="Learn more about Fertilizer"
+        >
 
           <div class="agri-focus-card-image">
             <img
               src="product-plant-nutrition.jpg"
-              alt="Fertilizer and plant nutrition for crop production"
-              loading="lazy">
+              alt="Fertilizer and plant nutrition"
+              loading="lazy"
+            >
           </div>
 
-          <h3 class="agri-focus-card-title">Fertilizer</h3>
+          <h3 class="agri-focus-card-title">
+            Fertilizer
+          </h3>
 
           <div class="agri-focus-card-bottom">
-            <span class="agri-focus-card-link">Learn More</span>
-            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
+            <span class="agri-focus-card-link">
+              Learn More
+            </span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">
+              ›
+            </span>
           </div>
 
         </a>
 
+
         <!-- 05 FARM TECHNOLOGY -->
-        <a class="agri-focus-card" id="farm-technology"
-           href="farm-technology.html" aria-label="Learn more about Farm Technology">
+
+        <a
+          class="agri-focus-card"
+          id="farm-technology"
+          href="farm-technology.html"
+          aria-label="Learn more about Farm Technology"
+        >
 
           <div class="agri-focus-card-image">
             <img
               src="farm-technology.jpg"
               alt="Agricultural equipment and farm technology"
-              loading="lazy">
+              loading="lazy"
+            >
           </div>
 
-          <h3 class="agri-focus-card-title">Farm Technology</h3>
+          <h3 class="agri-focus-card-title">
+            Farm Technology
+          </h3>
 
           <div class="agri-focus-card-bottom">
-            <span class="agri-focus-card-link">Learn More</span>
-            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
+            <span class="agri-focus-card-link">
+              Learn More
+            </span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">
+              ›
+            </span>
           </div>
 
         </a>
 
+
         <!-- 06 AGRICULTURAL RESEARCH -->
-        <a class="agri-focus-card" id="agricultural-research"
-           href="#research-feature" aria-label="Learn more about Agricultural Research">
+
+        <a
+          class="agri-focus-card"
+          id="agricultural-research"
+          href="#agricultural-research"
+          aria-label="Explore Agricultural Research"
+        >
 
           <div class="agri-focus-card-image">
             <img
               src="agricultural-research.jpg"
               alt="Agricultural research and crop development"
-              loading="lazy">
+              loading="lazy"
+            >
           </div>
 
-          <h3 class="agri-focus-card-title">Agricultural Research</h3>
+          <h3 class="agri-focus-card-title">
+            Agricultural Research
+          </h3>
 
           <div class="agri-focus-card-bottom">
-            <span class="agri-focus-card-link">Learn More</span>
-            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
+            <span class="agri-focus-card-link">
+              Explore
+            </span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">
+              ›
+            </span>
           </div>
 
         </a>
@@ -804,9 +894,10 @@
 
     </section>
 
-    
+
     <!-- CLOSING -->
-    <section class="agri-closing">
+
+    <section class="agri-closing" id="research-feature">
 
       <div class="agri-closing-inner">
 
@@ -819,14 +910,16 @@
         </h2>
 
         <p>
-          Whether you are a farmer, agricultural business,
-          distributor or industry partner, we welcome opportunities
-          to work together towards a more productive agricultural
-          sector.
+          We believe agricultural progress comes from understanding
+          the needs of farmers and responding with practical
+          solutions. We welcome opportunities to work with farmers,
+          distributors, agricultural businesses and industry
+          partners to support a more productive agricultural sector.
         </p>
 
         <a href="contact.html" class="agri-contact-link">
-          Talk to Our Team <span>→</span>
+          Talk to Our Team
+          <span>→</span>
         </a>
 
       </div>
@@ -834,6 +927,7 @@
     </section>
 
   </main>
+
 
   <!-- FOOTER -->
 
@@ -880,7 +974,8 @@
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat with us on WhatsApp"
-          title="WhatsApp">
+          title="WhatsApp"
+        >
 
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0
@@ -929,7 +1024,8 @@
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Visit us on Facebook"
-          title="Facebook">
+          title="Facebook"
+        >
 
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M14 8h3V4h-3c-3.31 0-5 1.69-5 5v3H6v4h3v8h4v-8h3.5l.5-4H13V9c0-.67.33-1 1-1z"/>
