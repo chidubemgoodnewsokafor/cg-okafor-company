@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#074540">
 
-  <title>Okafor Agriscience | C.G. Okafor Co.</title>
+  <title>C.G. Okafor Agriculture | C.G. Okafor Co.</title>
 
-  <meta name="description" content="Okafor Agriscience provides crop protection products, plant nutrition solutions and quality seeds to support farmers and crop production.">
+  <meta name="description" content="C.G. Okafor Agriculture provides agricultural products, animal health solutions, farm technology and research to support better farming.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,16 +16,11 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
-    /* =====================================================
-       OKAFOR AGRISCIENCE — FULL WIDTH DESIGN
-       Based on the Animal Health page layout
-       ===================================================== */
-
     .agriscience-page {
       font-family: 'Comfortaa', sans-serif;
       color: #1E292B;
-      overflow-x: hidden;
       width: 100%;
+      overflow-x: hidden;
     }
 
     .agriscience-page *,
@@ -35,34 +29,29 @@
       box-sizing: border-box;
     }
 
-    .agriscience-page main {
-      width: 100%;
-    }
-
+    .agriscience-page main,
     .agriscience-page section {
-      position: relative;
       width: 100%;
+      position: relative;
     }
 
-    /* =====================================================
-       HERO
-       ===================================================== */
+    /* HERO */
 
     .agriscience-page .agriscience-page-hero {
       min-height: 100vh;
       min-height: 100svh;
-      background:
-        linear-gradient(
-          90deg,
-          rgba(3,43,39,.94) 0%,
-          rgba(3,43,39,.76) 48%,
-          rgba(3,43,39,.30) 100%
-        ),
-        url("hero-agriscience.jpg") center 45% / cover no-repeat;
-      color: #ffffff;
       display: flex;
       align-items: center;
       padding: 120px 7% 110px;
+      color: #fff;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(3,43,39,.94),
+          rgba(3,43,39,.76) 48%,
+          rgba(3,43,39,.30)
+        ),
+        url("hero-agriscience.jpg") center 45% / cover no-repeat;
       isolation: isolate;
     }
 
@@ -105,13 +94,13 @@
     }
 
     .agriscience-page .agriscience-page-hero h1 {
-      font-size: clamp(48px, 8vw, 105px);
-      line-height: 1.08;
+      font-size: clamp(43px, 8vw, 100px);
+      line-height: 1.12;
       letter-spacing: -4px;
       font-weight: 700;
-      max-width: 1100px;
+      max-width: 1000px;
       margin: 0;
-      color: #ffffff;
+      color: #fff;
     }
 
     .agriscience-page .agriscience-hero-bottom {
@@ -134,10 +123,16 @@
       background: #01998E;
     }
 
+    /* INTRODUCTION */
 
-    /* =====================================================
-       SECTION TYPOGRAPHY
-       ===================================================== */
+    .agriscience-page .agri-introduction {
+      padding: 110px 7%;
+      background: #F3F5F3;
+    }
+
+    .agriscience-page .agri-introduction-inner {
+      max-width: 1100px;
+    }
 
     .agriscience-page .agri-eyebrow {
       color: #2E7D32;
@@ -152,512 +147,251 @@
       font-size: clamp(32px, 4.5vw, 58px);
       line-height: 1.2;
       letter-spacing: -2px;
-      margin: 0 0 24px;
+      margin: 0 0 25px;
       color: #1E292B;
+      max-width: 950px;
     }
 
-    .agriscience-page .agri-section-intro {
+    .agriscience-page .agri-introduction-description {
       color: #647174;
       font-size: 14px;
-      line-height: 2;
+      line-height: 2.1;
       max-width: 850px;
       margin: 0;
     }
 
+    /* AREAS OF FOCUS */
 
-    /* =====================================================
-       FARMER CHALLENGES
-       Full-width layout, no centred container
-       ===================================================== */
-
-    .agriscience-page .agri-challenges {
-      padding: 110px 7%;
-      background: #F3F5F3;
+    .agriscience-page .agri-focus {
+      padding: 110px 0 0;
+      background: #fff;
     }
 
-    .agriscience-page .agri-challenges-layout {
-      width: 100%;
-      display: grid;
-      grid-template-columns: .85fr 1.15fr;
-      gap: 9%;
-      align-items: center;
-      margin: 0;
+    .agriscience-page .agri-focus-heading {
+      padding: 0 7%;
+      margin-bottom: 60px;
     }
 
-    .agriscience-page .agri-challenges-copy {
-      width: 100%;
-      max-width: 600px;
+    .agriscience-page .agri-focus-heading .agri-section-heading {
+      max-width: 850px;
     }
 
-    .agriscience-page .agri-challenges-copy .agri-section-heading {
-      max-width: 600px;
-    }
-
-    .agriscience-page .agri-challenge-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0;
-      border-top: 1px solid rgba(30,41,43,.16);
-    }
-
-    .agriscience-page .agri-challenge-card {
-      padding: 30px 30px 30px 0;
-      border-bottom: 1px solid rgba(30,41,43,.16);
-      background: transparent;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-      min-height: 210px;
-    }
-
-    .agriscience-page .agri-challenge-card:nth-child(even) {
-      padding-left: 30px;
-      border-left: 1px solid rgba(30,41,43,.16);
-    }
-
-    .agriscience-page .agri-challenge-number {
-      display: block;
-      color: #2E7D32;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      margin-bottom: 16px;
-    }
-
-    .agriscience-page .agri-challenge-card h3 {
-      color: #1E292B;
-      font-size: 18px;
-      line-height: 1.5;
-      margin: 0 0 12px;
-    }
-
-    .agriscience-page .agri-challenge-card p {
-      color: #647174;
-      font-size: 12px;
-      line-height: 1.9;
-      margin: 0;
-    }
-
-
-    /* =====================================================
-       OUR RESPONSE
-       Full-width image and text
-       ===================================================== */
-
-    .agriscience-page .agri-response {
-      padding: 0;
-      background: #ffffff;
-      color: #1E292B;
-    }
-
-    .agriscience-page .agri-response-layout {
-      width: 100%;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0;
-      align-items: stretch;
-      margin: 0;
-    }
-
-    .agriscience-page .agri-response-image {
-      min-height: 650px;
-      overflow: hidden;
-      position: relative;
-    }
-
-    .agriscience-page .agri-response-image img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      min-height: 650px;
-      object-fit: cover;
-    }
-
-    .agriscience-page .agri-response-copy {
-      width: 100%;
-      max-width: none;
-      padding: 100px 11%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background: #ffffff;
-    }
-
-    .agriscience-page .agri-response-copy h2 {
-      color: #1E292B;
-      font-size: clamp(32px, 4.2vw, 55px);
-      line-height: 1.2;
-      letter-spacing: -2px;
-      margin: 0 0 25px;
-    }
-
-    .agriscience-page .agri-response-copy p {
+    .agriscience-page .agri-focus-intro {
       color: #647174;
       font-size: 13px;
       line-height: 2;
-      margin: 0 0 18px;
-    }
-
-    .agriscience-page .agri-response-points {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px 25px;
-      margin-top: 30px;
-    }
-
-    .agriscience-page .agri-response-point {
-      border-left: 3px solid #2E7D32;
-      padding: 7px 0 7px 15px;
-      color: #1E292B;
-      font-size: 12px;
-      font-weight: 700;
-      line-height: 1.7;
-    }
-
-
-    /* =====================================================
-       PRODUCT CATEGORIES
-       Large edge-to-edge image panels
-       ===================================================== */
-
-    .agriscience-page .agri-solutions {
-      padding: 100px 0 0;
-      background: #F3F5F3;
-    }
-
-    .agriscience-page .agri-solutions-heading {
-      padding: 0 7%;
-      margin: 0 0 65px;
-    }
-
-    .agriscience-page .agri-solutions-heading .agri-section-heading {
-      max-width: 950px;
-    }
-
-    .agriscience-page .agri-solutions-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0;
-      width: 100%;
+      max-width: 750px;
       margin: 0;
     }
 
-    .agriscience-page .agri-solution-card {
-      background: #1E292B;
-      overflow: hidden;
-      position: relative;
-      min-width: 0;
-      color: #ffffff;
-    }
-
-    .agriscience-page .agri-solution-image {
+    .agriscience-page .agri-focus-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       width: 100%;
-      height: 440px;
+      gap: 1px;
+      background: #E1E7E3;
+    }
+
+    .agriscience-page .agri-focus-card {
+      background: #fff;
+      min-width: 0;
       overflow: hidden;
     }
 
-    .agriscience-page .agri-solution-image img {
-      display: block;
+    .agriscience-page .agri-focus-image {
+      height: 390px;
+      width: 100%;
+      overflow: hidden;
+      background: #E8EEEA;
+    }
+
+    .agriscience-page .agri-focus-image img {
       width: 100%;
       height: 100%;
+      display: block;
       object-fit: cover;
       transition: transform .6s ease;
     }
 
-    .agriscience-page .agri-solution-card:hover .agri-solution-image img {
+    .agriscience-page .agri-focus-card:hover .agri-focus-image img {
       transform: scale(1.035);
     }
 
-    .agriscience-page .agri-solution-content {
-      padding: 55px 9%;
-      min-height: 390px;
-      background: #ffffff;
-      color: #1E292B;
+    .agriscience-page .agri-focus-content {
+      padding: 45px 9% 55px;
+      min-height: 310px;
       display: flex;
       flex-direction: column;
       align-items: flex-start;
     }
 
-    .agriscience-page .agri-solution-number {
-      display: block;
+    .agriscience-page .agri-focus-number {
       color: #2E7D32;
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 700;
       letter-spacing: 2px;
-      margin-bottom: 20px;
+      margin-bottom: 19px;
     }
 
-    .agriscience-page .agri-solution-content h3 {
+    .agriscience-page .agri-focus-content h3 {
       color: #1E292B;
-      font-size: clamp(25px, 3.2vw, 40px);
-      line-height: 1.25;
-      letter-spacing: -1px;
-      margin: 0 0 20px;
+      font-size: clamp(25px, 3vw, 37px);
+      line-height: 1.3;
+      letter-spacing: -1.5px;
+      margin: 0 0 18px;
     }
 
-    .agriscience-page .agri-solution-content > p {
+    .agriscience-page .agri-focus-content p {
       color: #647174;
-      font-size: 13px;
+      font-size: 12px;
       line-height: 2;
       margin: 0;
-      max-width: 650px;
+      max-width: 600px;
     }
 
-    .agriscience-page .agri-product-list {
+    .agriscience-page .agri-focus-line {
+      width: 42px;
+      height: 3px;
+      background: #01998E;
+      margin-top: 28px;
+    }
+
+    /* RESEARCH FEATURE */
+
+    .agriscience-page .agri-research {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px 25px;
-      margin: 30px 0;
-      padding-top: 25px;
-      width: 100%;
-      border-top: 1px solid rgba(30,41,43,.12);
+      background: #074540;
+      color: #fff;
     }
 
-    .agriscience-page .agri-product-list span {
-      color: #1E292B;
-      font-size: 11px;
-      line-height: 1.7;
-      font-weight: 700;
-      padding-left: 15px;
-      position: relative;
-      background: transparent;
-      border-radius: 0;
-    }
-
-    .agriscience-page .agri-product-list span::before {
-      content: "";
-      position: absolute;
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #2E7D32;
-      left: 0;
-      top: 6px;
-    }
-
-    .agriscience-page .agri-text-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #078F80;
-      font-size: 11px;
-      font-weight: 700;
-      text-decoration: none;
-      transition: gap .3s ease;
-      margin-top: auto;
-    }
-
-    .agriscience-page .agri-text-link:hover {
-      gap: 19px;
-    }
-
-
-    /* =====================================================
-       SEEDS
-       Full-width image and text
-       ===================================================== */
-
-    .agriscience-page .agri-seeds {
-      padding: 0;
-      background: #153E2E;
-      color: #ffffff;
-    }
-
-    .agriscience-page .agri-seeds-layout {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      width: 100%;
-      gap: 0;
-      align-items: stretch;
-    }
-
-    .agriscience-page .agri-seeds-image {
-      min-height: 650px;
+    .agriscience-page .agri-research-image {
+      min-height: 600px;
       overflow: hidden;
     }
 
-    .agriscience-page .agri-seeds-image img {
-      display: block;
+    .agriscience-page .agri-research-image img {
       width: 100%;
       height: 100%;
-      min-height: 650px;
+      min-height: 600px;
       object-fit: cover;
+      display: block;
     }
 
-    .agriscience-page .agri-seeds-content {
+    .agriscience-page .agri-research-content {
+      padding: 100px 11%;
       display: flex;
       flex-direction: column;
-      align-items: flex-start;
       justify-content: center;
-      padding: 100px 11%;
+      align-items: flex-start;
     }
 
-    .agriscience-page .agri-seeds-content .agri-eyebrow {
-      color: #9ADDB8;
+    .agriscience-page .agri-research-content .agri-eyebrow {
+      color: #8ED7CE;
     }
 
-    .agriscience-page .agri-seeds-content h2 {
-      color: #ffffff;
-      font-size: clamp(32px, 4.2vw, 55px);
-      line-height: 1.2;
+    .agriscience-page .agri-research-content h2 {
+      color: #fff;
+      font-size: clamp(32px, 4.2vw, 53px);
+      line-height: 1.25;
       letter-spacing: -2px;
       margin: 0 0 25px;
     }
 
-    .agriscience-page .agri-seeds-content p:not(.agri-eyebrow) {
-      color: rgba(255,255,255,.75);
+    .agriscience-page .agri-research-content p:not(.agri-eyebrow) {
+      color: rgba(255,255,255,.78);
       font-size: 13px;
-      line-height: 2;
-      margin: 0 0 30px;
-      max-width: 650px;
-    }
-
-    .agriscience-page .agri-seeds-content .agri-text-link {
-      color: #9ADDB8;
-      margin-top: 0;
-    }
-
-
-    /* =====================================================
-       SOILEVA FARMCARE
-       ===================================================== */
-
-    .agriscience-page .agriscience-store {
-      background: #074540;
-      color: #ffffff;
-      padding: 115px 7%;
-      text-align: left;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-    }
-
-    .agriscience-page .agriscience-store .eyebrow {
-      color: #8ED7CE;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      line-height: 1.7;
+      line-height: 2.1;
       margin: 0 0 20px;
     }
 
-    .agriscience-page .agriscience-store h2 {
-      color: #ffffff;
-      font-size: clamp(34px, 5vw, 65px);
-      line-height: 1.2;
-      letter-spacing: -2px;
+    .agriscience-page .agri-research-points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px 22px;
+      margin-top: 20px;
+      width: 100%;
+    }
+
+    .agriscience-page .agri-research-point {
+      border-left: 2px solid #01998E;
+      padding: 5px 0 5px 14px;
+      color: #fff;
+      font-size: 11px;
+      line-height: 1.8;
+      font-weight: 700;
+    }
+
+    /* CLOSING SECTION */
+
+    .agriscience-page .agri-closing {
+      background: #F3F5F3;
+      padding: 105px 7%;
+    }
+
+    .agriscience-page .agri-closing-inner {
       max-width: 1000px;
-      margin: 0 0 25px;
     }
 
-    .agriscience-page .agriscience-store p:not(.eyebrow) {
-      color: rgba(255,255,255,.78);
+    .agriscience-page .agri-closing h2 {
+      color: #1E292B;
+      font-size: clamp(32px, 4.5vw, 55px);
+      line-height: 1.25;
+      letter-spacing: -2px;
+      margin: 0 0 22px;
+    }
+
+    .agriscience-page .agri-closing p:not(.agri-eyebrow) {
+      color: #647174;
       font-size: 13px;
-      max-width: 750px;
       line-height: 2;
-      margin: 0 0 35px;
+      max-width: 750px;
+      margin: 0 0 30px;
     }
 
-    .agriscience-page .agriscience-store .primary-button {
+    .agriscience-page .agri-contact-link {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 12px;
-      padding: 18px 30px;
-      border-radius: 0;
-      background: #2E7D32;
-      color: #ffffff;
-      font-size: 12px;
-      font-weight: 700;
+      gap: 14px;
+      padding: 17px 25px;
+      background: #074540;
+      color: #fff;
       text-decoration: none;
+      font-size: 11px;
+      font-weight: 700;
       transition: .25s ease;
     }
 
-    .agriscience-page .agriscience-store .primary-button:hover {
-      background: #ffffff;
-      color: #1E292B;
+    .agriscience-page .agri-contact-link:hover {
+      background: #01998E;
       transform: translateY(-3px);
     }
 
-
-    /* =====================================================
-       RESPONSIVE
-       ===================================================== */
+    /* RESPONSIVE */
 
     @media (max-width: 900px) {
-
-      .agriscience-page .agri-challenges-layout {
-        gap: 45px;
+      .agriscience-page .agri-focus-image {
+        height: 320px;
       }
 
-      .agriscience-page .agri-response-copy,
-      .agriscience-page .agri-seeds-content {
+      .agriscience-page .agri-focus-content {
+        padding: 38px 8%;
+      }
+
+      .agriscience-page .agri-research-content {
         padding: 75px 8%;
       }
-
-      .agriscience-page .agri-solution-image {
-        height: 350px;
-      }
-
     }
-
 
     @media (max-width: 700px) {
-
-      .agriscience-page .agri-challenges-layout {
-        grid-template-columns: 1fr;
-        gap: 45px;
-      }
-
-      .agriscience-page .agri-response-layout,
-      .agriscience-page .agri-seeds-layout {
-        grid-template-columns: 1fr;
-      }
-
-      .agriscience-page .agri-response-image,
-      .agriscience-page .agri-response-image img {
-        min-height: 390px;
-        height: 390px;
-      }
-
-      .agriscience-page .agri-response-copy,
-      .agriscience-page .agri-seeds-content {
-        padding: 70px 7%;
-      }
-
-      .agriscience-page .agri-solutions-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .agriscience-page .agri-solution-image {
-        height: 340px;
-      }
-
-      .agriscience-page .agri-solution-content {
-        min-height: auto;
-        padding: 40px 7%;
-      }
-
-      .agriscience-page .agri-seeds-image,
-      .agriscience-page .agri-seeds-image img {
-        min-height: 390px;
-        height: 390px;
-      }
-
-    }
-
-
-    @media (max-width: 600px) {
-
       .agriscience-page .agriscience-page-hero {
         min-height: 90vh;
         min-height: 90svh;
         padding: 100px 7%;
-        background-position: center center;
+        background-position: center;
       }
 
       .agriscience-page .agriscience-page-hero h1 {
-        font-size: clamp(42px, 12vw, 62px);
         letter-spacing: -2.5px;
       }
 
@@ -673,84 +407,76 @@
         right: -140px;
       }
 
-      .agriscience-page .agriscience-hero-bottom {
-        left: 7%;
-        right: 7%;
-        font-size: 9px;
-        letter-spacing: 1.3px;
-      }
-
-      .agriscience-page .agri-challenges {
+      .agriscience-page .agri-introduction {
         padding: 75px 7%;
       }
 
-      .agriscience-page .agri-challenge-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .agriscience-page .agri-challenge-card,
-      .agriscience-page .agri-challenge-card:nth-child(even) {
-        min-height: auto;
-        padding: 24px 0;
-        border-left: 0;
-      }
-
-      .agriscience-page .agri-response-image,
-      .agriscience-page .agri-response-image img {
-        min-height: 310px;
-        height: 310px;
-      }
-
-      .agriscience-page .agri-response-copy,
-      .agriscience-page .agri-seeds-content {
-        padding: 65px 7%;
-      }
-
-      .agriscience-page .agri-response-points {
-        gap: 16px;
-      }
-
-      .agriscience-page .agri-solutions {
+      .agriscience-page .agri-focus {
         padding-top: 75px;
       }
 
-      .agriscience-page .agri-solutions-heading {
-        padding: 0 7%;
+      .agriscience-page .agri-focus-heading {
         margin-bottom: 40px;
       }
 
-      .agriscience-page .agri-solution-image {
-        height: 270px;
+      .agriscience-page .agri-focus-grid {
+        grid-template-columns: 1fr;
       }
 
-      .agriscience-page .agri-solution-content {
-        padding: 35px 7%;
-      }
-
-      .agriscience-page .agri-solution-content h3 {
-        font-size: 32px;
-      }
-
-      .agriscience-page .agri-product-list {
-        gap: 14px 15px;
-      }
-
-      .agriscience-page .agri-seeds-image,
-      .agriscience-page .agri-seeds-image img {
-        min-height: 310px;
+      .agriscience-page .agri-focus-image {
         height: 310px;
       }
 
-      .agriscience-page .agri-seeds-content h2 {
-        font-size: 38px;
+      .agriscience-page .agri-focus-content {
+        min-height: auto;
+        padding: 35px 7% 45px;
       }
 
-      .agriscience-page .agriscience-store {
-        padding: 80px 7%;
+      .agriscience-page .agri-research {
+        grid-template-columns: 1fr;
       }
 
+      .agriscience-page .agri-research-image,
+      .agriscience-page .agri-research-image img {
+        min-height: 350px;
+        height: 350px;
+      }
+
+      .agriscience-page .agri-research-content {
+        padding: 65px 7%;
+      }
+
+      .agriscience-page .agri-closing {
+        padding: 75px 7%;
+      }
     }
 
+    @media (max-width: 450px) {
+      .agriscience-page .agriscience-page-hero h1 {
+        font-size: 43px;
+      }
+
+      .agriscience-page .agriscience-hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+        letter-spacing: 1.2px;
+      }
+
+      .agriscience-page .agri-focus-image {
+        height: 260px;
+      }
+
+      .agriscience-page .agri-research-image,
+      .agriscience-page .agri-research-image img {
+        height: 290px;
+        min-height: 290px;
+      }
+
+      .agriscience-page .agri-research-points {
+        grid-template-columns: 1fr;
+      }
+    }
 
     @media (prefers-reduced-motion: reduce) {
       .agriscience-page *,
@@ -759,7 +485,6 @@
         transition-duration: .01ms !important;
       }
     }
-
   </style>
 </head>
 
@@ -780,16 +505,12 @@
     </span>
   </button>
 
-
   <!-- SHARED CORPORATE NAVIGATION -->
   <nav class="main-nav" aria-hidden="true">
 
     <div class="nav-header">
-
-      <a href="index.html"
-         class="nav-logo-link"
+      <a href="index.html" class="nav-logo-link"
          aria-label="Go to C.G. Okafor Co. homepage">
-
         <img src="okafor-menu-logo.png"
              alt="C.G. Okafor Co."
              class="nav-logo">
@@ -798,28 +519,20 @@
       <button class="nav-close" type="button" aria-label="Close menu">
         ×
       </button>
-
     </div>
 
     <div class="nav-panel nav-panel-main active">
 
       <button class="nav-item nav-has-children"
-              data-target="about-panel"
-              type="button">
-
+              data-target="about-panel" type="button">
         <span>ABOUT US</span>
         <span class="nav-arrow">›</span>
       </button>
 
       <div class="nav-divider"></div>
 
-      <a href="careers.html" class="nav-item nav-direct">
-        CAREERS
-      </a>
-
-      <a href="contact.html" class="nav-item nav-direct">
-        CONTACT US
-      </a>
+      <a href="careers.html" class="nav-item nav-direct">CAREERS</a>
+      <a href="contact.html" class="nav-item nav-direct">CONTACT US</a>
 
     </div>
 
@@ -839,13 +552,11 @@
       </a>
 
     </div>
-
   </nav>
-
 
   <main>
 
-    <!-- AGRISCIENCE HERO -->
+    <!-- HERO -->
     <section class="agriscience-page-hero" id="top">
 
       <div class="agriscience-hero-content">
@@ -855,330 +566,329 @@
         </p>
 
         <h1>
-          Okafor Agriscience
+          C.G. Okafor Agriculture
         </h1>
 
       </div>
 
       <div class="agriscience-hero-bottom">
         <span></span>
-        SEED · CROP PROTECTION · PLANT PERFORMANCE
+        AGRICULTURAL PRODUCTS · SOLUTIONS · TECHNOLOGY
       </div>
 
     </section>
 
+    <!-- INTRODUCTION -->
+    <section class="agri-introduction">
 
-    <!-- FARMER CHALLENGES -->
-    <section class="agri-challenges" id="challenges">
-
-      <div class="agri-challenges-layout">
-
-        <div class="agri-challenges-copy">
-
-          <p class="agri-eyebrow">
-            THE CHALLENGE
-          </p>
-
-          <h2 class="agri-section-heading">
-            Every growing season comes with a fight.
-          </h2>
-
-          <p class="agri-section-intro">
-            From weeds competing for nutrients and pests attacking crops
-            to diseases and inadequate plant nutrition, farmers face
-            challenges that can compromise crop performance and harvests.
-            Getting the right seed and agricultural inputs matters.
-          </p>
-
-        </div>
-
-        <div class="agri-challenge-grid">
-
-          <article class="agri-challenge-card">
-
-            <span class="agri-challenge-number">01 / WEEDS</span>
-
-            <h3>Weeds compete.</h3>
-
-            <p>
-              Uncontrolled weeds compete with crops for water,
-              nutrients, sunlight and growing space.
-            </p>
-
-          </article>
-
-          <article class="agri-challenge-card">
-
-            <span class="agri-challenge-number">02 / PESTS</span>
-
-            <h3>Pests attack.</h3>
-
-            <p>
-              Insect pests can damage plants, destroy produce
-              and threaten crop development.
-            </p>
-
-          </article>
-
-          <article class="agri-challenge-card">
-
-            <span class="agri-challenge-number">03 / DISEASES</span>
-
-            <h3>Diseases spread.</h3>
-
-            <p>
-              Crop diseases can affect plant health,
-              growth and the quality of harvested produce.
-            </p>
-
-          </article>
-
-          <article class="agri-challenge-card">
-
-            <span class="agri-challenge-number">04 / NUTRITION</span>
-
-            <h3>Nutrition matters.</h3>
-
-            <p>
-              Poor nutrient availability can limit crop growth,
-              development and productive potential.
-            </p>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- OKAFOR AGRISCIENCE RESPONSE -->
-    <section class="agri-response" id="solutions">
-
-      <div class="agri-response-layout">
-
-        <div class="agri-response-image">
-
-          <img
-            src="hero-agriscience.jpg"
-            alt="Crop production and agricultural field"
-            loading="lazy">
-
-        </div>
-
-        <div class="agri-response-copy">
-
-          <p class="agri-eyebrow">
-            OUR RESPONSE
-          </p>
-
-          <h2>
-            We equip farmers to grow better.
-          </h2>
-
-          <p>
-            At Okafor Agriscience, we work to provide farmers with
-            agricultural products that address important crop
-            production needs. From protecting crops against weeds,
-            pests and diseases to supporting plant nutrition and
-            providing quality seeds, our focus is on helping farmers
-            make better growing decisions.
-          </p>
-
-          <div class="agri-response-points">
-
-            <div class="agri-response-point">
-              Protect the crop.
-            </div>
-
-            <div class="agri-response-point">
-              Improve plant performance.
-            </div>
-
-            <div class="agri-response-point">
-              Start with quality seed.
-            </div>
-
-            <div class="agri-response-point">
-              Support productive growing.
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- PRODUCT PORTFOLIO -->
-    <section class="agri-solutions" id="products">
-
-      <div class="agri-solutions-heading">
+      <div class="agri-introduction-inner">
 
         <p class="agri-eyebrow">
-          OUR PRODUCT PORTFOLIO
+          AGRICULTURAL SOLUTIONS
         </p>
 
         <h2 class="agri-section-heading">
-          The right inputs. For every stage of growth.
+          Supporting every part of agricultural production.
         </h2>
 
-        <p class="agri-section-intro">
-          Explore our agricultural product categories, organised
-          around the practical needs of crop production.
+        <p class="agri-introduction-description">
+          Agriculture requires more than seeds and fertilizers.
+          It takes effective crop protection, healthy livestock,
+          suitable technology and continuous research to support
+          productive farming. C.G. Okafor Agriculture brings
+          these areas together through agricultural products,
+          solutions and technology designed around the needs
+          of farmers and the agricultural sector.
         </p>
 
       </div>
 
-      <div class="agri-solutions-grid">
+    </section>
 
-        <!-- CROP PROTECTION -->
-        <article class="agri-solution-card">
+    <!-- AREAS OF FOCUS -->
+    <section class="agri-focus" id="areas-of-focus">
 
-          <div class="agri-solution-image">
+      <div class="agri-focus-heading">
 
+        <p class="agri-eyebrow">
+          WHAT WE DO
+        </p>
+
+        <h2 class="agri-section-heading">
+          Our Areas of Focus
+        </h2>
+
+        <p class="agri-focus-intro">
+          Our agricultural business covers six important areas,
+          bringing together the products, services and knowledge
+          needed to support modern farming.
+        </p>
+
+      </div>
+
+      <div class="agri-focus-grid">
+
+        <!-- 01 CROP PROTECTION -->
+        <article class="agri-focus-card" id="crop-protection">
+
+          <div class="agri-focus-image">
             <img
               src="product-crop-protection.jpg"
-              alt="Crop protection products for agricultural production"
+              alt="Crop protection in agricultural production"
               loading="lazy">
-
           </div>
 
-          <div class="agri-solution-content">
+          <div class="agri-focus-content">
 
-            <span class="agri-solution-number">
+            <span class="agri-focus-number">
               01 / CROP PROTECTION
             </span>
 
-            <h3>
-              Defend Your Crop.
-            </h3>
+            <h3>Protecting Crops.</h3>
 
             <p>
-              Protecting crop health begins with managing the threats
-              that affect production. We provide crop protection
-              products to help farmers manage weeds, insect pests
-              and crop diseases.
+              Helping farmers manage weeds, insect pests and crop
+              diseases through crop protection products and solutions.
+              Our focus includes herbicides, insecticides, fungicides
+              and other crop protection technologies.
             </p>
 
-            <div class="agri-product-list">
-
-              <span>Herbicides</span>
-              <span>Insecticides</span>
-              <span>Fungicides</span>
-
-            </div>
-
-            <a
-              href="https://flutterwave.com/store/soilevafarmcare"
-              class="agri-text-link">
-
-              Explore Crop Protection <span>→</span>
-
-            </a>
+            <span class="agri-focus-line"></span>
 
           </div>
-
         </article>
 
+        <!-- 02 SEEDS -->
+        <article class="agri-focus-card" id="seeds">
 
-        <!-- PLANT NUTRITION -->
-        <article class="agri-solution-card">
-
-          <div class="agri-solution-image">
-
+          <div class="agri-focus-image">
             <img
-              src="product-plant-nutrition.jpg"
-              alt="Fertilizers and plant nutrition products"
+              src="product-seeds.jpg"
+              alt="Quality agricultural and vegetable seeds"
               loading="lazy">
-
           </div>
 
-          <div class="agri-solution-content">
+          <div class="agri-focus-content">
 
-            <span class="agri-solution-number">
-              02 / PLANT PERFORMANCE
+            <span class="agri-focus-number">
+              02 / SEEDS
             </span>
 
-            <h3>
-              Feed Your Potential.
-            </h3>
+            <h3>Starting with Quality Seeds.</h3>
 
             <p>
-              Healthy crop development requires the right nutrients.
-              Our plant nutrition portfolio focuses on providing
-              fertilizers that support crop growth, nutrient
-              availability and productive performance.
+              Providing farmers with seed varieties for different
+              crops, production systems and growing conditions.
+              We focus on helping growers make informed seed choices
+              for successful crop establishment and production.
             </p>
 
-            <div class="agri-product-list">
-
-              <span>Foliar Fertilizers</span>
-              <span>NPK Fertilizers</span>
-              <span>Specialty Fertilizers</span>
-
-            </div>
-
-            <a
-              href="https://flutterwave.com/store/soilevafarmcare"
-              class="agri-text-link">
-
-              Explore Plant Nutrition <span>→</span>
-
-            </a>
+            <span class="agri-focus-line"></span>
 
           </div>
+        </article>
 
+        <!-- 03 ANIMAL HEALTH -->
+        <article class="agri-focus-card" id="animal-health">
+
+          <div class="agri-focus-image">
+            <img
+              src="animal-health.jpg"
+              alt="Livestock production and animal health"
+              loading="lazy">
+          </div>
+
+          <div class="agri-focus-content">
+
+            <span class="agri-focus-number">
+              03 / ANIMAL HEALTH
+            </span>
+
+            <h3>Supporting Healthy Livestock.</h3>
+
+            <p>
+              Supporting livestock farmers with animal health
+              products and solutions covering veterinary care,
+              disease management and animal nutrition for
+              healthier and more productive animals.
+            </p>
+
+            <span class="agri-focus-line"></span>
+
+          </div>
+        </article>
+
+        <!-- 04 FERTILIZER -->
+        <article class="agri-focus-card" id="fertilizer">
+
+          <div class="agri-focus-image">
+            <img
+              src="product-plant-nutrition.jpg"
+              alt="Fertilizer and plant nutrition for crop production"
+              loading="lazy">
+          </div>
+
+          <div class="agri-focus-content">
+
+            <span class="agri-focus-number">
+              04 / FERTILIZER
+            </span>
+
+            <h3>Feeding Crop Performance.</h3>
+
+            <p>
+              Providing fertilizer and plant nutrition solutions
+              that support crop growth, soil fertility and nutrient
+              availability. Our focus includes NPK fertilizers,
+              foliar fertilizers and specialty plant nutrients.
+            </p>
+
+            <span class="agri-focus-line"></span>
+
+          </div>
+        </article>
+
+        <!-- 05 FARM TECHNOLOGY -->
+        <article class="agri-focus-card" id="farm-technology">
+
+          <div class="agri-focus-image">
+            <img
+              src="farm-technology.jpg"
+              alt="Agricultural equipment and farm technology"
+              loading="lazy">
+          </div>
+
+          <div class="agri-focus-content">
+
+            <span class="agri-focus-number">
+              05 / FARM TECHNOLOGY
+            </span>
+
+            <h3>Making Farming Work Better.</h3>
+
+            <p>
+              Supporting the planning, development and operation
+              of farms through farm design, infrastructure,
+              agricultural equipment, automation and practical
+              technology solutions.
+            </p>
+
+            <span class="agri-focus-line"></span>
+
+          </div>
+        </article>
+
+        <!-- 06 AGRICULTURAL RESEARCH -->
+        <article class="agri-focus-card" id="agricultural-research">
+
+          <div class="agri-focus-image">
+            <img
+              src="agricultural-research.jpg"
+              alt="Agricultural research and crop development"
+              loading="lazy">
+          </div>
+
+          <div class="agri-focus-content">
+
+            <span class="agri-focus-number">
+              06 / AGRICULTURAL RESEARCH
+            </span>
+
+            <h3>Finding Better Ways to Farm.</h3>
+
+            <p>
+              Exploring agricultural challenges, evaluating
+              production methods and developing practical
+              solutions that improve farming practices,
+              product performance and agricultural productivity.
+            </p>
+
+            <span class="agri-focus-line"></span>
+
+          </div>
         </article>
 
       </div>
 
     </section>
 
+    <!-- AGRICULTURAL RESEARCH FEATURE -->
+    <section class="agri-research">
 
-    <!-- SEEDS -->
-    <section class="agri-seeds" id="seeds">
+      <div class="agri-research-image">
 
-      <div class="agri-seeds-layout">
+        <img
+          src="agricultural-research.jpg"
+          alt="Agricultural research and practical farm innovation"
+          loading="lazy">
 
-        <div class="agri-seeds-image">
+      </div>
 
-          <img
-            src="product-seeds.jpg"
-            alt="Quality vegetable seeds for crop production"
-            loading="lazy">
+      <div class="agri-research-content">
+
+        <p class="agri-eyebrow">
+          RESEARCH AND DEVELOPMENT
+        </p>
+
+        <h2>
+          Better solutions begin with understanding agriculture.
+        </h2>
+
+        <p>
+          We believe agricultural progress comes from understanding
+          the real challenges of farming. Our research interest
+          focuses on exploring practical ways to improve production,
+          evaluate agricultural solutions and address problems
+          experienced by farmers.
+        </p>
+
+        <div class="agri-research-points">
+
+          <div class="agri-research-point">
+            Crop production research
+          </div>
+
+          <div class="agri-research-point">
+            Product evaluation
+          </div>
+
+          <div class="agri-research-point">
+            Farming systems
+          </div>
+
+          <div class="agri-research-point">
+            Practical farm solutions
+          </div>
 
         </div>
 
-        <div class="agri-seeds-content">
+      </div>
 
-          <p class="agri-eyebrow">
-            03 / SEEDS
-          </p>
+    </section>
 
-          <h2>
-            Start Strong. Grow Better.
-          </h2>
+    <!-- CLOSING -->
+    <section class="agri-closing">
 
-          <p>
-            Every successful crop begins with a seed. We provide
-            vegetable seed varieties selected to give growers
-            dependable options for their production goals and
-            growing conditions.
-          </p>
+      <div class="agri-closing-inner">
 
-          <a
-            href="https://flutterwave.com/store/soilevafarmcare"
-            class="agri-text-link">
+        <p class="agri-eyebrow">
+          C.G. OKAFOR AGRICULTURE
+        </p>
 
-            Explore Seed Products <span>→</span>
+        <h2>
+          Better farming starts with better solutions.
+        </h2>
 
-          </a>
+        <p>
+          Whether you are a farmer, agricultural business,
+          distributor or industry partner, we welcome opportunities
+          to work together towards a more productive agricultural
+          sector.
+        </p>
 
-        </div>
+        <a href="contact.html" class="agri-contact-link">
+          Talk to Our Team <span>→</span>
+        </a>
 
       </div>
 
@@ -1186,8 +896,7 @@
 
   </main>
 
-
-  <!-- SHARED C.G. OKAFOR CO. FOOTER -->
+  <!-- SHARED CORPORATE FOOTER -->
   <footer class="site-footer" id="footer-contact">
 
     <div class="footer-main">
@@ -1195,11 +904,9 @@
       <div class="footer-brand">
 
         <a href="index.html" class="footer-logo">
-
           <img
             src="cg-okafor-logo.png"
             alt="C.G. Okafor Co.">
-
         </a>
 
         <p>
@@ -1223,7 +930,7 @@
 
         <h4>Our Businesses</h4>
 
-        <a href="agriscience.html">Okafor Agriscience</a>
+        <a href="agriscience.html">C.G. Okafor Agriculture</a>
         <a href="animal-health.html">Okafor Animal Health</a>
         <a href="farm-technology.html">Okafor Farm Technology</a>
         <a href="soileva/">Soileva</a>
@@ -1249,7 +956,6 @@
           title="WhatsApp">
 
           <svg viewBox="0 0 24 24" aria-hidden="true">
-
             <path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0
             C5.55 0 .24 5.31.24 11.84
             c0 2.09.55 4.13 1.59 5.93L.17 24
@@ -1286,7 +992,6 @@
             .57-.08 1.78-.73 2.03-1.43
             .25-.7.25-1.3.17-1.43
             -.07-.12-.27-.2-.57-.35z"/>
-
           </svg>
 
         </a>
@@ -1300,9 +1005,7 @@
           title="Facebook">
 
           <svg viewBox="0 0 24 24" aria-hidden="true">
-
             <path d="M14 8h3V4h-3c-3.31 0-5 1.69-5 5v3H6v4h3v8h4v-8h3.5l.5-4H13V9c0-.67.33-1 1-1z"/>
-
           </svg>
 
         </a>
