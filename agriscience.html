@@ -45,53 +45,24 @@
 
     .agriscience-page .about-header {
       position: relative;
-      width: 100%;
-      min-height: 85vh;
-      min-height: 85svh;
       display: flex;
-      align-items: flex-end;
-      padding: 100px 7% 110px;
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+      padding: 0;
+      min-height: auto;
       overflow: hidden;
       background: #074540;
       color: #fff;
-      isolation: isolate;
-    }
-
-    .agriscience-page .about-header-image {
-      position: absolute;
-      inset: 0;
-      z-index: -2;
-    }
-
-    .agriscience-page .about-header-image img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
-
-    .agriscience-page .about-header-overlay {
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      background:
-        linear-gradient(
-          90deg,
-          rgba(3, 43, 39, .88) 0%,
-          rgba(3, 43, 39, .57) 55%,
-          rgba(3, 43, 39, .20) 100%
-        ),
-        linear-gradient(
-          0deg,
-          rgba(3, 43, 39, .55),
-          transparent 65%
-        );
     }
 
     .agriscience-page .about-header-content {
+      position: relative;
+      z-index: 1;
       width: 100%;
-      max-width: 1100px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 115px 7% 90px;
       color: #fff;
     }
 
@@ -136,6 +107,26 @@
       background: #01998E;
       border-color: #01998E;
       transform: translateY(-3px);
+    }
+
+    .agriscience-page .about-header-image {
+      position: relative;
+      width: 100%;
+      height: 520px;
+      overflow: hidden;
+      background: #1E292B;
+    }
+
+    .agriscience-page .about-header-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .agriscience-page .about-header-overlay {
+      display: none;
     }
 
     /* INTRODUCTION */
@@ -379,6 +370,14 @@
     /* RESPONSIVE */
 
     @media (max-width: 900px) {
+      .agriscience-page .about-header-content {
+        padding: 100px 6% 75px;
+      }
+
+      .agriscience-page .about-header-image {
+        height: 430px;
+      }
+
       .agriscience-page .agri-focus {
         padding-left: 4%;
         padding-right: 4%;
@@ -402,22 +401,16 @@
     }
 
     @media (max-width: 700px) {
-      .agriscience-page .about-header {
-        min-height: 75vh;
-        min-height: 75svh;
-        padding: 90px 7% 100px;
+      .agriscience-page .about-header-content {
+        padding: 90px 7% 65px;
       }
 
       .agriscience-page .about-header h1 {
         letter-spacing: -2px;
       }
 
-      .agriscience-page .about-header-overlay {
-        background: linear-gradient(
-          90deg,
-          rgba(3,43,39,.82),
-          rgba(3,43,39,.35)
-        );
+      .agriscience-page .about-header-image {
+        height: 350px;
       }
 
       .agriscience-page .agri-introduction {
@@ -464,8 +457,16 @@
     }
 
     @media (max-width: 450px) {
+      .agriscience-page .about-header-content {
+        padding: 80px 7% 55px;
+      }
+
       .agriscience-page .about-header h1 {
         font-size: 43px;
+      }
+
+      .agriscience-page .about-header-image {
+        height: 280px;
       }
 
       .agriscience-page .agri-focus-card {
@@ -609,15 +610,6 @@
 
     <section class="about-header">
 
-      <div class="about-header-image">
-        <img
-          src="images/about-hero.jpg"
-          alt="Agricultural production and farming"
-        >
-      </div>
-
-      <div class="about-header-overlay"></div>
-
       <div class="about-header-content">
 
         <p class="eyebrow">
@@ -633,6 +625,13 @@
           <span>↓</span>
         </a>
 
+      </div>
+
+      <div class="about-header-image">
+        <img
+          src="images/about-hero.jpg"
+          alt="Agricultural production and farming"
+        >
       </div>
 
     </section>
@@ -863,7 +862,7 @@
         <a
           class="agri-focus-card"
           id="agricultural-research"
-          href="#agricultural-research"
+          href="#research-feature"
           aria-label="Explore Agricultural Research"
         >
 
