@@ -163,17 +163,17 @@
     /* AREAS OF FOCUS */
 
     .agriscience-page .agri-focus {
-      padding: 110px 0 0;
+      padding: 110px 5% 100px;
       background: #fff;
     }
 
     .agriscience-page .agri-focus-heading {
-      padding: 0 7%;
-      margin-bottom: 60px;
+      max-width: 1100px;
+      margin: 0 auto 55px;
     }
 
     .agriscience-page .agri-focus-heading .agri-section-heading {
-      max-width: 850px;
+      margin-bottom: 20px;
     }
 
     .agriscience-page .agri-focus-intro {
@@ -187,73 +187,126 @@
     .agriscience-page .agri-focus-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      width: 100%;
-      gap: 1px;
-      background: #E1E7E3;
+      gap: 22px;
+      max-width: 1400px;
+      margin: 0 auto;
     }
 
     .agriscience-page .agri-focus-card {
-      background: #fff;
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 500px;
       min-width: 0;
       overflow: hidden;
+      color: #fff;
+      text-decoration: none;
+      background: #1E292B;
+      isolation: isolate;
     }
 
-    .agriscience-page .agri-focus-image {
-      height: 390px;
-      width: 100%;
-      overflow: hidden;
-      background: #E8EEEA;
+    .agriscience-page .agri-focus-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(
+          180deg,
+          rgba(10,24,29,.65) 0%,
+          rgba(10,24,29,.08) 42%,
+          rgba(10,24,29,.12) 58%,
+          rgba(10,24,29,.78) 100%
+        );
+      transition: background .35s ease;
     }
 
-    .agriscience-page .agri-focus-image img {
+    .agriscience-page .agri-focus-card:hover::before {
+      background:
+        linear-gradient(
+          180deg,
+          rgba(7,69,64,.72) 0%,
+          rgba(7,69,64,.10) 45%,
+          rgba(7,69,64,.18) 60%,
+          rgba(7,69,64,.86) 100%
+        );
+    }
+
+    .agriscience-page .agri-focus-card-image {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
       width: 100%;
       height: 100%;
+      overflow: hidden;
+    }
+
+    .agriscience-page .agri-focus-card-image img {
       display: block;
+      width: 100%;
+      height: 100%;
       object-fit: cover;
-      transition: transform .6s ease;
+      transition: transform .7s ease;
     }
 
-    .agriscience-page .agri-focus-card:hover .agri-focus-image img {
-      transform: scale(1.035);
+    .agriscience-page .agri-focus-card:hover .agri-focus-card-image img {
+      transform: scale(1.055);
     }
 
-    .agriscience-page .agri-focus-content {
-      padding: 45px 9% 55px;
-      min-height: 310px;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-    }
-
-    .agriscience-page .agri-focus-number {
-      color: #2E7D32;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      margin-bottom: 19px;
-    }
-
-    .agriscience-page .agri-focus-content h3 {
-      color: #1E292B;
-      font-size: clamp(25px, 3vw, 37px);
-      line-height: 1.3;
-      letter-spacing: -1.5px;
-      margin: 0 0 18px;
-    }
-
-    .agriscience-page .agri-focus-content p {
-      color: #647174;
-      font-size: 12px;
-      line-height: 2;
+    .agriscience-page .agri-focus-card-title {
+      position: absolute;
+      z-index: 2;
+      top: 38px;
+      left: 38px;
+      right: 30px;
       margin: 0;
-      max-width: 600px;
+      color: #fff;
+      font-size: clamp(23px, 3vw, 36px);
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -1.2px;
     }
 
-    .agriscience-page .agri-focus-line {
-      width: 42px;
-      height: 3px;
+    .agriscience-page .agri-focus-card-bottom {
+      position: absolute;
+      z-index: 2;
+      left: 38px;
+      right: 38px;
+      bottom: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      color: #fff;
+    }
+
+    .agriscience-page .agri-focus-card-link {
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    .agriscience-page .agri-focus-card-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: 50%;
+      font-family: Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 1;
+      transition: background .3s ease, color .3s ease, transform .3s ease;
+    }
+
+    .agriscience-page .agri-focus-card:hover .agri-focus-card-arrow {
       background: #01998E;
-      margin-top: 28px;
+      border-color: #01998E;
+      color: #fff;
+      transform: translateX(5px);
     }
 
     /* RESEARCH FEATURE */
@@ -370,12 +423,25 @@
     /* RESPONSIVE */
 
     @media (max-width: 900px) {
-      .agriscience-page .agri-focus-image {
-        height: 320px;
+      .agriscience-page .agri-focus {
+        padding-left: 4%;
+        padding-right: 4%;
       }
 
-      .agriscience-page .agri-focus-content {
-        padding: 38px 8%;
+      .agriscience-page .agri-focus-card {
+        height: 430px;
+      }
+
+      .agriscience-page .agri-focus-card-title {
+        top: 30px;
+        left: 28px;
+        right: 25px;
+      }
+
+      .agriscience-page .agri-focus-card-bottom {
+        left: 28px;
+        right: 28px;
+        bottom: 28px;
       }
 
       .agriscience-page .agri-research-content {
@@ -412,24 +478,37 @@
       }
 
       .agriscience-page .agri-focus {
-        padding-top: 75px;
+        padding: 75px 5% 70px;
       }
 
       .agriscience-page .agri-focus-heading {
-        margin-bottom: 40px;
+        margin-bottom: 35px;
       }
 
       .agriscience-page .agri-focus-grid {
         grid-template-columns: 1fr;
+        gap: 18px;
       }
 
-      .agriscience-page .agri-focus-image {
-        height: 310px;
+      .agriscience-page .agri-focus-card {
+        height: 480px;
       }
 
-      .agriscience-page .agri-focus-content {
-        min-height: auto;
-        padding: 35px 7% 45px;
+      .agriscience-page .agri-focus-card-title {
+        top: 35px;
+        left: 32px;
+        right: 25px;
+        font-size: clamp(25px, 6vw, 34px);
+      }
+
+      .agriscience-page .agri-focus-card-bottom {
+        left: 32px;
+        right: 32px;
+        bottom: 30px;
+      }
+
+      .agriscience-page .agri-focus-card-link {
+        font-size: 17px;
       }
 
       .agriscience-page .agri-research {
@@ -463,8 +542,26 @@
         letter-spacing: 1.2px;
       }
 
-      .agriscience-page .agri-focus-image {
-        height: 260px;
+      .agriscience-page .agri-focus-card {
+        height: 440px;
+      }
+
+      .agriscience-page .agri-focus-card-title {
+        top: 30px;
+        left: 25px;
+        right: 20px;
+      }
+
+      .agriscience-page .agri-focus-card-bottom {
+        left: 25px;
+        right: 25px;
+        bottom: 25px;
+      }
+
+      .agriscience-page .agri-focus-card-arrow {
+        width: 43px;
+        height: 43px;
+        flex-basis: 43px;
       }
 
       .agriscience-page .agri-research-image,
@@ -629,191 +726,131 @@
       <div class="agri-focus-grid">
 
         <!-- 01 CROP PROTECTION -->
-        <article class="agri-focus-card" id="crop-protection">
+        <a class="agri-focus-card" id="crop-protection"
+           href="contact.html" aria-label="Learn more about Crop Protection">
 
-          <div class="agri-focus-image">
+          <div class="agri-focus-card-image">
             <img
               src="product-crop-protection.jpg"
               alt="Crop protection in agricultural production"
               loading="lazy">
           </div>
 
-          <div class="agri-focus-content">
+          <h3 class="agri-focus-card-title">Crop Protection</h3>
 
-            <span class="agri-focus-number">
-              01 / CROP PROTECTION
-            </span>
-
-            <h3>Protecting Crops.</h3>
-
-            <p>
-              Helping farmers manage weeds, insect pests and crop
-              diseases through crop protection products and solutions.
-              Our focus includes herbicides, insecticides, fungicides
-              and other crop protection technologies.
-            </p>
-
-            <span class="agri-focus-line"></span>
-
+          <div class="agri-focus-card-bottom">
+            <span class="agri-focus-card-link">Learn More</span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
           </div>
-        </article>
+
+        </a>
 
         <!-- 02 SEEDS -->
-        <article class="agri-focus-card" id="seeds">
+        <a class="agri-focus-card" id="seeds"
+           href="contact.html" aria-label="Learn more about Seeds">
 
-          <div class="agri-focus-image">
+          <div class="agri-focus-card-image">
             <img
               src="product-seeds.jpg"
-              alt="Quality agricultural and vegetable seeds"
+              alt="Agricultural and vegetable seeds"
               loading="lazy">
           </div>
 
-          <div class="agri-focus-content">
+          <h3 class="agri-focus-card-title">Seeds</h3>
 
-            <span class="agri-focus-number">
-              02 / SEEDS
-            </span>
-
-            <h3>Starting with Quality Seeds.</h3>
-
-            <p>
-              Providing farmers with seed varieties for different
-              crops, production systems and growing conditions.
-              We focus on helping growers make informed seed choices
-              for successful crop establishment and production.
-            </p>
-
-            <span class="agri-focus-line"></span>
-
+          <div class="agri-focus-card-bottom">
+            <span class="agri-focus-card-link">Learn More</span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
           </div>
-        </article>
+
+        </a>
 
         <!-- 03 ANIMAL HEALTH -->
-        <article class="agri-focus-card" id="animal-health">
+        <a class="agri-focus-card" id="animal-health"
+           href="animal-health.html" aria-label="Learn more about Animal Health">
 
-          <div class="agri-focus-image">
+          <div class="agri-focus-card-image">
             <img
               src="animal-health.jpg"
               alt="Livestock production and animal health"
               loading="lazy">
           </div>
 
-          <div class="agri-focus-content">
+          <h3 class="agri-focus-card-title">Animal Health</h3>
 
-            <span class="agri-focus-number">
-              03 / ANIMAL HEALTH
-            </span>
-
-            <h3>Supporting Healthy Livestock.</h3>
-
-            <p>
-              Supporting livestock farmers with animal health
-              products and solutions covering veterinary care,
-              disease management and animal nutrition for
-              healthier and more productive animals.
-            </p>
-
-            <span class="agri-focus-line"></span>
-
+          <div class="agri-focus-card-bottom">
+            <span class="agri-focus-card-link">Learn More</span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
           </div>
-        </article>
+
+        </a>
 
         <!-- 04 FERTILIZER -->
-        <article class="agri-focus-card" id="fertilizer">
+        <a class="agri-focus-card" id="fertilizer"
+           href="contact.html" aria-label="Learn more about Fertilizer">
 
-          <div class="agri-focus-image">
+          <div class="agri-focus-card-image">
             <img
               src="product-plant-nutrition.jpg"
               alt="Fertilizer and plant nutrition for crop production"
               loading="lazy">
           </div>
 
-          <div class="agri-focus-content">
+          <h3 class="agri-focus-card-title">Fertilizer</h3>
 
-            <span class="agri-focus-number">
-              04 / FERTILIZER
-            </span>
-
-            <h3>Feeding Crop Performance.</h3>
-
-            <p>
-              Providing fertilizer and plant nutrition solutions
-              that support crop growth, soil fertility and nutrient
-              availability. Our focus includes NPK fertilizers,
-              foliar fertilizers and specialty plant nutrients.
-            </p>
-
-            <span class="agri-focus-line"></span>
-
+          <div class="agri-focus-card-bottom">
+            <span class="agri-focus-card-link">Learn More</span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
           </div>
-        </article>
+
+        </a>
 
         <!-- 05 FARM TECHNOLOGY -->
-        <article class="agri-focus-card" id="farm-technology">
+        <a class="agri-focus-card" id="farm-technology"
+           href="farm-technology.html" aria-label="Learn more about Farm Technology">
 
-          <div class="agri-focus-image">
+          <div class="agri-focus-card-image">
             <img
               src="farm-technology.jpg"
               alt="Agricultural equipment and farm technology"
               loading="lazy">
           </div>
 
-          <div class="agri-focus-content">
+          <h3 class="agri-focus-card-title">Farm Technology</h3>
 
-            <span class="agri-focus-number">
-              05 / FARM TECHNOLOGY
-            </span>
-
-            <h3>Making Farming Work Better.</h3>
-
-            <p>
-              Supporting the planning, development and operation
-              of farms through farm design, infrastructure,
-              agricultural equipment, automation and practical
-              technology solutions.
-            </p>
-
-            <span class="agri-focus-line"></span>
-
+          <div class="agri-focus-card-bottom">
+            <span class="agri-focus-card-link">Learn More</span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
           </div>
-        </article>
+
+        </a>
 
         <!-- 06 AGRICULTURAL RESEARCH -->
-        <article class="agri-focus-card" id="agricultural-research">
+        <a class="agri-focus-card" id="agricultural-research"
+           href="#research-feature" aria-label="Learn more about Agricultural Research">
 
-          <div class="agri-focus-image">
+          <div class="agri-focus-card-image">
             <img
               src="agricultural-research.jpg"
               alt="Agricultural research and crop development"
               loading="lazy">
           </div>
 
-          <div class="agri-focus-content">
+          <h3 class="agri-focus-card-title">Agricultural Research</h3>
 
-            <span class="agri-focus-number">
-              06 / AGRICULTURAL RESEARCH
-            </span>
-
-            <h3>Finding Better Ways to Farm.</h3>
-
-            <p>
-              Exploring agricultural challenges, evaluating
-              production methods and developing practical
-              solutions that improve farming practices,
-              product performance and agricultural productivity.
-            </p>
-
-            <span class="agri-focus-line"></span>
-
+          <div class="agri-focus-card-bottom">
+            <span class="agri-focus-card-link">Learn More</span>
+            <span class="agri-focus-card-arrow" aria-hidden="true">›</span>
           </div>
-        </article>
+
+        </a>
 
       </div>
 
     </section>
 
     <!-- AGRICULTURAL RESEARCH FEATURE -->
-    <section class="agri-research">
+    <section class="agri-research" id="research-feature">
 
       <div class="agri-research-image">
 
@@ -898,32 +935,32 @@
 
   <!-- FOOTER -->
 
-<footer class="site-footer" id="footer-contact">
+  <footer class="site-footer" id="footer-contact">
 
-  <div class="footer-main">
+    <div class="footer-main">
 
-    <div class="footer-brand">
-      <a href="index.html" class="footer-logo">
-        <img src="cg-okafor-logo.png" alt="C.G. Okafor Co.">
-      </a>
-      <p>A food and agricultural solutions and technology company.</p>
-    </div>
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">
+          <img src="cg-okafor-logo.png" alt="C.G. Okafor Co.">
+        </a>
+        <p>A food and agricultural solutions and technology company.</p>
+      </div>
 
-    <div class="footer-column">
-      <h4>Company</h4>
-      <a href="about.html">About Us</a>
-      <a href="about.html#our-history">Our History</a>
-      <a href="careers.html">Careers</a>
-      <a href="contact.html">Contact Us</a>
-    </div>
+      <div class="footer-column">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="about.html#our-history">Our History</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
 
-    <div class="footer-column">
-      <h4>Portfolio</h4>
-      <a href="agriscience.html">Agricultural Solutions</a>
-      <a href="foods.html">Food</a>
-      <a href="soileva/">Soileva</a>
-      <a href="products-a-z.html">Products A–Z</a>
-    </div>
+      <div class="footer-column">
+        <h4>Portfolio</h4>
+        <a href="agriscience.html">Agricultural Solutions</a>
+        <a href="foods.html">Food</a>
+        <a href="soileva/">Soileva</a>
+        <a href="products-a-z.html">Products A–Z</a>
+      </div>
 
     </div>
 
