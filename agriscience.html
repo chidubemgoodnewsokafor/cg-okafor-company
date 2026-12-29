@@ -1,126 +1,165 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#074540">
 
-  <title>C.G. Okafor Agriculture | C.G. Okafor Co.</title>
+  <title>About Us | C.G. Okafor Co.</title>
 
-  <meta name="description" content="C.G. Okafor Agriculture provides agricultural products, animal health solutions, farm technology and research to support better farming.">
+  <meta
+    name="description"
+    content="Discover the story of C.G. Okafor Co., an agricultural solutions and technology company born from firsthand farming experience and a desire to solve agricultural challenges."
+  >
 
+  <!-- Comfortaa Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
 
+  <link
+    href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Shared Stylesheet -->
   <link rel="stylesheet" href="style.css">
+</head>
 
-  <style>
-    .agriscience-page {
-      font-family: 'Comfortaa', sans-serif;
-      color: #1E292B;
-      width: 100%;
-      overflow-x: hidden;
-    }
+<body>
 
-    .agriscience-page *,
-    .agriscience-page *::before,
-    .agriscience-page *::after {
-      box-sizing: border-box;
-    }
+<!-- FLOATING MENU -->
 
-    .agriscience-page main,
-    .agriscience-page section {
-      width: 100%;
-      position: relative;
-    }
+<button
+  class="menu-button"
+  aria-label="Open menu"
+  aria-expanded="false"
+  type="button"
+>
+  <img src="/cg-okafor-company/okafor-menu-logo.png" alt="Okafor">
 
-    /* HERO */
+  <span></span>
+  <span></span>
+  <span></span>
 
-    .agriscience-page .agriscience-page-hero {
-      min-height: 100vh;
-      min-height: 100svh;
-      display: flex;
-      align-items: center;
-      padding: 120px 7% 110px;
-      color: #fff;
-      background:
-        linear-gradient(
-          90deg,
-          rgba(3,43,39,.94),
-          rgba(3,43,39,.76) 48%,
-          rgba(3,43,39,.30)
-        ),
-        url("hero-agriscience.jpg") center 45% / cover no-repeat;
-      isolation: isolate;
-    }
+  <span class="menu-label menu-label-menu">
+    MENU
+  </span>
 
-    .agriscience-page .agriscience-page-hero::before,
-    .agriscience-page .agriscience-page-hero::after {
-      content: "";
-      position: absolute;
-      border: 1px solid rgba(255,255,255,.12);
-      border-radius: 50%;
-      right: -100px;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: -1;
-      pointer-events: none;
-    }
+  <span class="menu-label menu-label-slogan">
+    <span>better farming,</span>
+    <span>Food for all</span>
+  </span>
+</button>
 
-    .agriscience-page .agriscience-page-hero::before {
-      width: 480px;
-      height: 480px;
-    }
 
-    .agriscience-page .agriscience-page-hero::after {
-      width: 340px;
-      height: 340px;
-      right: -30px;
-    }
+<!-- MAIN NAVIGATION -->
 
-    .agriscience-page .agriscience-hero-content {
-      width: 100%;
-      max-width: 1100px;
-    }
+<nav class="main-nav" aria-hidden="true">
 
-    .agriscience-page .agriscience-hero-eyebrow {
-      color: #8ED7CE;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      line-height: 1.7;
-      margin: 0 0 24px;
-    }
+  <div class="nav-header">
 
-    .agriscience-page .agriscience-page-hero h1 {
-      font-size: clamp(43px, 8vw, 100px);
-      line-height: 1.12;
-      letter-spacing: -4px;
-      font-weight: 700;
-      max-width: 1000px;
-      margin: 0;
-      color: #fff;
-    }
+    <a
+      href="index.html"
+      class="nav-logo-link"
+      aria-label="Go to C.G. Okafor Co. homepage"
+    >
+      <img
+        src="okafor-menu-logo.png"
+        alt="C.G. Okafor Co."
+        class="nav-logo"
+      >
+    </a>
 
-    .agriscience-page .agriscience-hero-bottom {
-      position: absolute;
-      bottom: 42px;
-      left: 7%;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      font-size: 10px;
-      letter-spacing: 2px;
-      font-weight: 700;
-      color: rgba(255,255,255,.85);
-    }
+    <button
+      class="nav-close"
+      type="button"
+      aria-label="Close menu"
+    >
+      ×
+    </button>
 
-    .agriscience-page .agriscience-hero-bottom span {
-      display: block;
-      width: 45px;
-      height: 1px;
-      background: #01998E;
+  </div>
+
+  <div class="nav-panel nav-panel-main active">
+
+    <button
+      class="nav-item nav-has-children"
+      data-target="about-panel"
+      type="button"
+    >
+      <span>ABOUT US</span>
+      <span class="nav-arrow">›</span>
+    </button>
+
+    <div class="nav-divider"></div>
+
+    <a href="careers.html" class="nav-item nav-direct">
+      CAREERS
+    </a>
+
+    <a href="contact.html" class="nav-item nav-direct">
+      CONTACT US
+    </a>
+
+  </div>
+
+  <div class="nav-panel" id="about-panel">
+
+    <button
+      class="nav-back"
+      type="button"
+      data-back="main"
+    >
+      <span>←</span>
+      <span>ABOUT US</span>
+    </button>
+
+    <a href="about.html" class="nav-item nav-direct">
+      About Us Overview
+    </a>
+
+    <a href="about.html#our-history" class="nav-item nav-direct">
+      Our History
+    </a>
+
+  </div>
+
+</nav>
+
+
+<!-- ABOUT HEADER / HERO -->
+
+<section class="about-header">
+
+  <div class="about-header-image">
+
+    <img
+      src="images/about-hero.jpg"
+      alt="Agricultural work and farming"
+    >
+
+  </div>
+
+  <div class="about-header-overlay"></div>
+
+  <div class="about-header-content">
+
+    <p class="eyebrow">
+      C.G. OKAFOR CO.
+    </p>
+
+    <h1>
+      Driving Agriculture Forward
+    </h1>
+
+    <a href="#our-history" class="about-history-button">
+      Discover Our History
+      <span>↓</span>
+    </a>
+
+  </div>
+
+</section>
     }
 
     /* INTRODUCTION */
@@ -587,93 +626,9 @@
 
 <body class="agriscience-page">
 
-  <!-- FLOATING CORPORATE MENU -->
-  <button class="menu-button" aria-label="Open menu" aria-expanded="false" type="button">
-    <img src="okafor-menu-logo.png" alt="Okafor">
-    <span></span>
-    <span></span>
-    <span></span>
+ 
 
-    <span class="menu-label menu-label-menu">MENU</span>
-
-    <span class="menu-label menu-label-slogan">
-      <span>better farming,</span>
-      <span>Food for all</span>
-    </span>
-  </button>
-
-  <!-- SHARED CORPORATE NAVIGATION -->
-  <nav class="main-nav" aria-hidden="true">
-
-    <div class="nav-header">
-      <a href="index.html" class="nav-logo-link"
-         aria-label="Go to C.G. Okafor Co. homepage">
-        <img src="okafor-menu-logo.png"
-             alt="C.G. Okafor Co."
-             class="nav-logo">
-      </a>
-
-      <button class="nav-close" type="button" aria-label="Close menu">
-        ×
-      </button>
-    </div>
-
-    <div class="nav-panel nav-panel-main active">
-
-      <button class="nav-item nav-has-children"
-              data-target="about-panel" type="button">
-        <span>ABOUT US</span>
-        <span class="nav-arrow">›</span>
-      </button>
-
-      <div class="nav-divider"></div>
-
-      <a href="careers.html" class="nav-item nav-direct">CAREERS</a>
-      <a href="contact.html" class="nav-item nav-direct">CONTACT US</a>
-
-    </div>
-
-    <div class="nav-panel" id="about-panel">
-
-      <button class="nav-back" type="button" data-back="main">
-        <span>←</span>
-        <span>ABOUT US</span>
-      </button>
-
-      <a href="about.html" class="nav-item nav-direct">
-        About Us Overview
-      </a>
-
-      <a href="about.html#our-history" class="nav-item nav-direct">
-        Our History
-      </a>
-
-    </div>
-  </nav>
-
-  <main>
-
-    <!-- HERO -->
-    <section class="agriscience-page-hero" id="top">
-
-      <div class="agriscience-hero-content">
-
-        <p class="agriscience-hero-eyebrow">
-          C.G. OKAFOR CO. BUSINESS
-        </p>
-
-        <h1>
-          C.G. Okafor Agriculture
-        </h1>
-
-      </div>
-
-      <div class="agriscience-hero-bottom">
-        <span></span>
-        AGRICULTURAL PRODUCTS · SOLUTIONS · TECHNOLOGY
-      </div>
-
-    </section>
+    
 
     <!-- INTRODUCTION -->
     <section class="agri-introduction">
